@@ -1,13 +1,12 @@
 project:
   type: website
-  output-dir: docs
 
 website:
   search: false
   title: "Moka Kaleji"
   site-url: "https://mokakaleji.github.io"
   description: "Moka Kaleji, PhD student in Economics at the University of Manchester. Research in time-varying econometrics, identification and forecast uncertainty."
-  favicon: images/profile.jpg
+  favicon: profile.jpg
   navbar:
     left:
       - text: Home
@@ -15,7 +14,7 @@ website:
       - text: Research
         href: research.qmd
       - text: CV
-        href: files/CV_Moka_Kaleji.pdf
+        href: CV_Moka_Kaleji.pdf
         target: _blank
     right:
       - icon: envelope

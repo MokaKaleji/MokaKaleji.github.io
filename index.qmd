@@ -4,7 +4,7 @@ pagetitle: "Moka Kaleji"
 ---
 
 ::: {.hero}
-<img src="images/profile.jpg" class="portrait" alt="Moka Kaleji">
+<img src="profile.jpg" class="portrait" alt="Moka Kaleji">
 
 # Moka Kaleji {.unnumbered .unlisted}
 
@@ -12,7 +12,7 @@ pagetitle: "Moka Kaleji"
 
 <p class="links">
 <a href="mailto:mo.kaleji@postgrad.manchester.ac.uk"><i class="bi bi-envelope"></i> Email</a>
-<a href="files/CV_Moka_Kaleji.pdf" target="_blank"><i class="bi bi-file-earmark-text"></i> CV</a>
+<a href="CV_Moka_Kaleji.pdf" target="_blank"><i class="bi bi-file-earmark-text"></i> CV</a>
 <a href="https://github.com/MokaKaleji"><i class="bi bi-github"></i> GitHub</a>
 <a href="https://orcid.org/0009-0008-7939-9785">ORCID</a>
 </p>
@@ -25,5 +25,5 @@ My research is in econometrics. I work on models where the parameters move over 
 
 Before Manchester I did my MSc at the University of Bologna, where my thesis developed estimators for dynamic factor models with time-varying parameters.
 
-My CV is [here](files/CV_Moka_Kaleji.pdf){target="_blank"}, and my code is on [GitHub](https://github.com/MokaKaleji).
+My CV is [here](CV_Moka_Kaleji.pdf){target="_blank"}, and my code is on [GitHub](https://github.com/MokaKaleji).
 :::
