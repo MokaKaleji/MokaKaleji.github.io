@@ -13,8 +13,8 @@ $primary: $wine;
 $navbar-bg: $navy;
 $navbar-fg: #E9ECF3;
 $navbar-hl: #FFFFFF;
-$footer-bg: $paper;
-$footer-fg: $grey;
+$footer-bg: $navy;
+$footer-fg: #C9CEDA;
 
 $font-family-sans-serif: "Inter", system-ui, sans-serif;
 $font-family-serif: "Crimson Pro", Georgia, serif;
@@ -95,4 +95,14 @@ h2 {
 
 #title-block-header { display: none; }
 @media (min-width: 992px) { .hero { margin-top: -1.75rem; } }
-.nav-footer { font-family: "Inter", system-ui, sans-serif; font-size: 0.75rem; }
+.nav-footer {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.75rem;
+  padding: 1.1rem 1.5rem;
+  border-top: none;
+}
+.nav-footer a { color: #E8B4BC; }
+.nav-footer a:hover { color: #FFFFFF; }
+.nav-footer i { margin-right: 0.2rem; }
+.nav-footer strong { color: #FFFFFF; font-weight: 600; }
+footer.footer { margin-top: 4rem; }

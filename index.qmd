@@ -14,7 +14,7 @@ pagetitle: "Moka Kaleji"
 <a href="mailto:mo.kaleji@postgrad.manchester.ac.uk"><i class="bi bi-envelope"></i> Email</a>
 <a href="CV_Moka_Kaleji.pdf" target="_blank"><i class="bi bi-file-earmark-text"></i> CV</a>
 <a href="https://github.com/MokaKaleji"><i class="bi bi-github"></i> GitHub</a>
-<a href="https://orcid.org/0009-0008-7939-9785">ORCID</a>
+<a href="https://orcid.org/0009-0008-7939-9785"><i class="ai ai-orcid"></i> ORCID</a>
 </p>
 :::
 

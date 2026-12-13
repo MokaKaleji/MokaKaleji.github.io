@@ -26,10 +26,16 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/moka-kaleji
         aria-label: LinkedIn
-      - text: ORCID
+      - text: '<i class="ai ai-orcid" style="font-size:1.15rem"></i>'
         href: https://orcid.org/0009-0008-7939-9785
+        aria-label: ORCID
   page-footer:
-    center: "© 2026 Moka Kaleji"
+    left: |
+      <i class="bi bi-c-circle"></i> 2026 Moka Kaleji
+    center: |
+      <a href="https://orcid.org/0009-0008-7939-9785"><i class="ai ai-orcid"></i> <strong>ORCID</strong> 0009-0008-7939-9785</a>
+    right: |
+      <a href="https://github.com/MokaKaleji/MokaKaleji.github.io"><i class="bi bi-github"></i> View the source on GitHub</a>
 
 format:
   html:
@@ -37,3 +43,5 @@ format:
     toc: false
     smooth-scroll: true
     page-layout: article
+    include-in-header:
+      text: '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">'
