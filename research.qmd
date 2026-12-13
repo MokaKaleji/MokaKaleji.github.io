@@ -1,0 +1,47 @@
+---
+title: "Research"
+---
+
+::: {.bio}
+
+## Research interests
+
+Time-varying econometrics, identification, forecast uncertainty, dynamic factor models, state-space methods.
+
+## MSc thesis
+
+::: {.project}
+[Time-Varying Dynamic Factor Models: Estimation and Forecasting]{.title}
+
+[MSc thesis, University of Bologna, 2025]{.meta}
+
+Kernel-smoothed EM and QML estimators for dynamic factor models whose parameters change over time, compared with PCA and locally stationary factor models in macroeconomic forecasting. Code in MATLAB.
+:::
+
+## Other projects
+
+::: {.project}
+[Explaining U.S. Unemployment with High-Dimensional Macroeconomic Data]{.title}
+
+[2025]{.meta}
+
+Principal component regression on FRED-QD: 226 quarterly series from 1959 to 2024, with Kalman filter imputation and a full cleaning pipeline in R.
+:::
+
+::: {.project}
+[Machine Learning Models for Forecasting Macroeconomic Indicators: How COVID-19 Betrayed Expectations]{.title}
+
+[2024 to 2025]{.meta}
+
+Machine learning forecasts of key macroeconomic series before and during COVID-19, and how expectations broke down.
+:::
+
+::: {.project}
+[Factor and Cluster Analysis of High-Dimensional Rental Market Data]{.title}
+
+[2025]{.meta}
+
+PCA, factor analysis and clustering to find latent structure and city typologies in housing data.
+:::
+
+:::

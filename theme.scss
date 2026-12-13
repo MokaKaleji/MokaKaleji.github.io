@@ -1,0 +1,98 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
+
+$navy: #1F2A44;
+$wine: #7A2E3A;
+$grey: #5A5F6B;
+$paper: #FBFAF7;
+
+$body-bg: $paper;
+$body-color: #22252C;
+$link-color: $wine;
+$primary: $wine;
+$navbar-bg: $navy;
+$navbar-fg: #E9ECF3;
+$navbar-hl: #FFFFFF;
+$footer-bg: $paper;
+$footer-fg: $grey;
+
+$font-family-sans-serif: "Inter", system-ui, sans-serif;
+$font-family-serif: "Crimson Pro", Georgia, serif;
+$font-family-base: $font-family-serif;
+$headings-font-family: "Inter", system-ui, sans-serif;
+$headings-font-weight: 600;
+$headings-color: $navy;
+$font-size-root: 19px;
+
+/*-- scss:rules --*/
+.navbar {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0.01em;
+}
+.navbar-brand { font-weight: 600; }
+
+a { text-decoration: none; border-bottom: 1px solid rgba($wine, 0.3); }
+a:hover { border-bottom-color: $wine; }
+.navbar a, .hero a, .nav-footer a { border-bottom: none; }
+
+/* banner behind the photo, the "D" touch */
+.hero {
+  position: relative;
+  text-align: center;
+  margin: -1rem calc(50% - 50vw) 2.2rem;
+  padding-top: 70px;
+  background: linear-gradient(to bottom, $wine 0, $wine 160px, transparent 160px);
+}
+.hero img.portrait {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid $paper;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+.hero h1 {
+  margin: 0.9rem 0 0.15rem;
+  font-size: 2.1rem;
+  border: none;
+}
+.hero .role {
+  font-family: "Inter", system-ui, sans-serif;
+  color: $grey;
+  font-size: 0.9rem;
+  margin: 0;
+}
+.hero .links {
+  margin-top: 0.8rem;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.85rem;
+}
+.hero .links a {
+  color: $navy;
+  margin: 0 0.55rem;
+}
+.hero .links a:hover { color: $wine; }
+
+.bio { max-width: 640px; margin: 0 auto; }
+.bio p { line-height: 1.6; }
+
+h2 {
+  font-size: 1.15rem;
+  color: $wine;
+  border-bottom: 1px solid rgba($wine, 0.35);
+  padding-bottom: 0.3rem;
+  margin-top: 2.2rem;
+}
+.project { margin-bottom: 1.3rem; }
+.project .title { font-weight: 600; color: $navy; }
+.project .meta {
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.8rem;
+  color: $grey;
+}
+.project p { margin: 0.2rem 0 0; }
+
+#title-block-header { display: none; }
+@media (min-width: 992px) { .hero { margin-top: -1.75rem; } }
+.nav-footer { font-family: "Inter", system-ui, sans-serif; font-size: 0.75rem; }

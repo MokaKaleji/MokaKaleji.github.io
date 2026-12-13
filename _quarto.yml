@@ -1,0 +1,40 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  search: false
+  title: "Moka Kaleji"
+  site-url: "https://mokakaleji.github.io"
+  description: "Moka Kaleji, PhD student in Economics at the University of Manchester. Research in time-varying econometrics, identification and forecast uncertainty."
+  favicon: images/profile.jpg
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: CV
+        href: files/CV_Moka_Kaleji.pdf
+        target: _blank
+    right:
+      - icon: envelope
+        href: mailto:mo.kaleji@postgrad.manchester.ac.uk
+        aria-label: Email
+      - icon: github
+        href: https://github.com/MokaKaleji
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/moka-kaleji
+        aria-label: LinkedIn
+      - text: ORCID
+        href: https://orcid.org/0009-0008-7939-9785
+  page-footer:
+    center: "© 2026 Moka Kaleji"
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: false
+    smooth-scroll: true
+    page-layout: article
