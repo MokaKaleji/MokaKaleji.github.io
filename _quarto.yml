@@ -44,4 +44,6 @@ format:
     smooth-scroll: true
     page-layout: article
     include-in-header:
-      text: '<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">'
+      text: |
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+        <script data-goatcounter="https://mokakaleji.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
