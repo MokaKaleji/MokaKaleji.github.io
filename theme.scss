@@ -45,8 +45,8 @@ a:hover { border-bottom-color: $wine; }
   background: linear-gradient(to bottom, $wine 0, $wine 160px, transparent 160px);
 }
 .hero img.portrait {
-  width: 190px;
-  height: 190px;
+  width: 230px;
+  height: 230px;
   border-radius: 50%;
   object-fit: cover;
   border: 5px solid $paper;
@@ -95,6 +95,7 @@ h2 {
 
 #title-block-header { display: none; }
 @media (min-width: 992px) { .hero { margin-top: -1.75rem; } }
+@media (max-width: 576px) { .hero img.portrait { width: 170px; height: 170px; } }
 .nav-footer {
   font-family: "Inter", system-ui, sans-serif;
   font-size: 0.75rem;
