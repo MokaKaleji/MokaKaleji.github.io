@@ -4,6 +4,8 @@ pagetitle: "Moka Kaleji"
 ---
 
 ::: {.hero}
+<svg class="walk" viewBox="0 0 1000 160" preserveAspectRatio="none" aria-hidden="true"><title>A parameter that moves over time. Redrawn on every visit.</title><path class="band" d=""/><path class="line" d=""/></svg>
+
 <img src="profile.jpg" class="portrait" alt="Moka Kaleji">
 
 # Moka Kaleji {.unnumbered .unlisted}
@@ -26,4 +28,55 @@ My research is in econometrics. I work on models where the parameters move over 
 Before Manchester I did my MSc at the University of Bologna, where my thesis developed estimators for dynamic factor models with time-varying parameters.
 
 My CV is [here](CV_Moka_Kaleji.pdf){target="_blank"}, and my code is on [GitHub](https://github.com/MokaKaleji).
+
+<div class="thinking">
+<span class="label">Currently thinking about</span>
+<p>How to build credible counterfactuals with factor models when a big shock reshapes the factor structure around treatment.</p>
+</div>
 :::
+
+```{=html}
+<script>
+(function () {
+  var svg = document.querySelector('.hero svg.walk');
+  if (!svg) return;
+  var n = 160, W = 1000, H = 160;
+  function gauss() {
+    var u = 1 - Math.random(), v = Math.random();
+    return Math.sqrt(-2 * Math.log(u)) * Math.cos(2 * Math.PI * v);
+  }
+  // a random walk for the parameter, and a slowly moving uncertainty
+  var y = [0], s = [0];
+  for (var t = 1; t < n; t++) {
+    y.push(y[t - 1] + gauss());
+    s.push(0.85 * s[t - 1] + 0.35 * gauss());
+  }
+  // light smoothing so the line reads as a path, not noise
+  var k = 3, ys = [];
+  for (var t = 0; t < n; t++) {
+    var a = 0, c = 0;
+    for (var j = -k; j <= k; j++) {
+      if (t + j >= 0 && t + j < n) { a += y[t + j]; c++; }
+    }
+    ys.push(a / c);
+  }
+  var lo = Math.min.apply(null, ys), hi = Math.max.apply(null, ys);
+  var span = (hi - lo) || 1;
+  function X(t) { return t * W / (n - 1); }
+  function Y(v) { return 0.22 * H + (1 - (v - lo) / span) * 0.56 * H; }
+  var line = '', up = [], dn = [];
+  for (var t = 0; t < n; t++) {
+    var sw = 0, sc = 0;
+    for (var j = -6; j <= 6; j++) {
+      if (t + j >= 0 && t + j < n) { sw += Math.abs(s[t + j]); sc++; }
+    }
+    var w = 8 + 9 * sw / sc;
+    line += (t ? 'L' : 'M') + X(t).toFixed(1) + ',' + Y(ys[t]).toFixed(1);
+    up.push(X(t).toFixed(1) + ',' + (Y(ys[t]) - w).toFixed(1));
+    dn.unshift(X(t).toFixed(1) + ',' + (Y(ys[t]) + w).toFixed(1));
+  }
+  svg.querySelector('path.line').setAttribute('d', line);
+  svg.querySelector('path.band').setAttribute('d', 'M' + up.join('L') + 'L' + dn.join('L') + 'Z');
+})();
+</script>
+```
