@@ -36,9 +36,9 @@ My CV is [here](CV_Moka_Kaleji.pdf){target="_blank"}, and my code is on [GitHub]
 :::
 
 ::: {.verse}
-<div class="fa" lang="fa" dir="rtl"><span>خُنک آن قماربازی که بباخت آن چه بودش</span><span>بِنَماند هیچَش اِلّا، هوس قمار دیگر</span></div>
-<p class="en">Blessed the gambler who lost all he had,<br>and was left with nothing but the lust for one more game.</p>
-<p class="who">Rumi, Divan-e Shams</p>
+<div class="fa" lang="fa" dir="rtl"><span>کف به حس بینی و دریا از دلیل</span><span>فکر پنهان آشکارا قال و قیل</span></div>
+<p class="en">You see the foam with your senses, and the sea by inference;<br>the thought is hidden, only the talk is seen.</p>
+<p class="who">Rumi, Masnavi</p>
 :::
 
 ```{=html}
