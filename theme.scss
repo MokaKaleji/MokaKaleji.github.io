@@ -1,5 +1,5 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Amiri&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Inter:wght@400;500;600&display=swap');
 
 $navy: #1F2A44;
 $wine: #7A2E3A;
@@ -146,4 +146,40 @@ footer.footer { margin-top: 4rem; }
 .thinking p {
   margin: 0.25rem 0 0;
   font-style: italic;
+}
+
+/* Rumi at the bottom of the home page */
+.verse {
+  max-width: 640px;
+  margin: 3.5rem auto 0;
+  padding-top: 1.6rem;
+  border-top: 1px solid rgba($wine, 0.25);
+  text-align: center;
+}
+.verse .fa {
+  font-family: "Amiri", "Noto Naskh Arabic", serif;
+  font-size: 1.35rem;
+  line-height: 1.9;
+  color: $navy;
+}
+.verse .fa span { display: block; }
+.verse .en {
+  margin: 0.9rem 0 0;
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: #3b3f48;
+}
+.verse .who {
+  margin: 0.5rem 0 0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $grey;
+}
+@media (max-width: 576px) {
+  .verse .fa { font-size: clamp(0.85rem, 5vw, 1.05rem); }
+  .verse .fa span { white-space: nowrap; }
+  .verse .en { font-size: 0.88rem; }
 }
