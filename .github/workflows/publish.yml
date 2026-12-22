@@ -3,6 +3,8 @@ name: Publish website
 on:
   push:
     branches: [main]
+  schedule:
+    - cron: '17 6 * * *'   # every morning, for the fantasy team
   workflow_dispatch:
 
 permissions:
@@ -20,6 +22,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Update the fantasy team
+        run: python3 scripts/fpl.py
       - name: Render
         run: quarto render
       - name: Remove generator tags

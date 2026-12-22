@@ -1,6 +1,7 @@
 project:
   type: website
   resources:
+    - fpl.json
     - football/dashboard.html
     - football/United_full_study.pdf
     - football/january_united.csv
@@ -20,6 +21,8 @@ website:
         href: index.qmd
       - text: Research
         href: research.qmd
+      - text: For fun
+        href: fun.qmd
       - text: CV
         href: CV_Moka_Kaleji.pdf
         target: _blank

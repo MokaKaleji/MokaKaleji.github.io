@@ -1,0 +1,54 @@
+---
+title: "For fun"
+description: "Statistics for fun: why Manchester United failed, and my Fantasy Premier League team."
+---
+
+```{=html}
+<style>
+@font-face { font-family: "PT Sans Narrow"; font-weight: 400; src: url(football/fonts/text.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "PT Sans Narrow"; font-weight: 700; src: url(football/fonts/bold.woff2) format("woff2"); font-display: swap; }
+.fun .meta { font-family: Inter, system-ui, sans-serif; font-size: .78rem; color: #5A5F6B; }
+.fun .go { font-family: Inter, system-ui, sans-serif; font-size: .85rem; margin: .8rem 0 0; }
+.fun .go a { display: inline-block; margin-right: 1rem; }
+.fun .cover { display: block; border: 1px solid #cfcfcf; margin: 1.2rem 0 1rem; } .fun .cover img { display: block; width: 100%; height: auto; }
+.fun .fig, .four { font-family: "PT Sans Narrow", "Arial Narrow", sans-serif; font-kerning: none; color: #161616; line-height: 1.32; }
+.fun .fig { margin: 1.9rem 0; border-top: 1.5px solid #161616; padding-top: .5rem; }
+.fun .fig p { margin: 0; line-height: 1.32; }
+.fun .fig .ft { font-weight: 700; font-size: 1.2rem; margin-bottom: .7rem; }
+.fun .fig .fc { color: #5c5c5c; font-size: .98rem; margin-top: .55rem; }
+.fun .fig svg { display: block; width: 100%; height: auto; } .fun .fig svg text { font-family: "PT Sans Narrow", "Arial Narrow", sans-serif; }
+.fun .slim { display: none; }
+.four { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.2rem 28px; margin: 1.7rem 0; }
+.four > * { border-top: 1.5px solid #161616; padding-top: .4rem; font-size: 1.05rem; }
+.four b, .four span { display: block; } .four b { font-size: 1.15rem; } .four span { color: #5c5c5c; }
+.four strong { display: block; font-size: 2.5rem; line-height: 1.1; color: #C4161C; }
+.fun table { width: 100%; border-collapse: collapse; margin: 0; font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.fun th, .fun td { padding: .22rem .5rem .22rem 0; border-bottom: 1px solid #d9d9d6; text-align: left; vertical-align: baseline; } .fun th { color: #5c5c5c; font-weight: 400; }
+.fun .r { text-align: right; padding-right: 0; padding-left: .5rem; white-space: nowrap; } .fun tr.h td { font-weight: 700; padding-top: .7rem; border-bottom-color: #161616; }
+@media (max-width: 576px) { .four { grid-template-columns: 1fr; } .fun .pr { display: none; } .fun table { font-size: 1rem; } .fun .wide { display: none; } .fun .slim { display: block; } }
+</style>
+```
+
+::: {.bio .fun}
+
+When I don't do econometrics, I do statistics for fun. Both of these are football, so please don't judge my free time.
+
+## Why Manchester United failed {#united}
+
+```{=html}
+<a class="cover" href="football/"><img src="football/cover.png" alt="Is it the coach or the signings? Why Manchester United failed. Coaches: 19% of what is left between big clubs with the same money. Signing rules: 35% or 84% got worse. Why United failed: 16 of 16 from teams with more of the ball got worse. My predictions: 85% chance that United stay up."></a>
+```
+
+Every United fan has this discussion: is it the coach, or the players we buy? I took 25,981 matches of the five big leagues to answer it. There are also two predictions for this season, so you can check in May if I was wrong.
+
+[[The study](football/index.qmd) [All the numbers](football/dashboard.html) [January at United, any player](football/dashboard.html#january) [Full PDF](football/United_full_study.pdf)]{.go}
+
+## My fantasy team {#fantasy}
+
+This is my ninth season of Fantasy Premier League. There is a model behind the team, in Python. It predicts the points of every player for the next gameweeks (XGBoost, with small samples pulled back to the average), and then an optimizer plans the transfers of several weeks together. I don't follow it blindly. It shows me the best players, and when to use the chips I decide myself.
+
+{{< include _fpl.qmd >}}
+
+[[My team on the FPL website](https://fantasy.premierleague.com/entry/1134895/history)]{.go}
+
+:::

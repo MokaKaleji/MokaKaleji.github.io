@@ -29,6 +29,8 @@ Before Manchester I did my MSc at the University of Bologna, where my thesis dev
 
 My CV is [here](CV_Moka_Kaleji.pdf){target="_blank"}, and my code is on [GitHub](https://github.com/MokaKaleji).
 
+When I don't do econometrics, I do statistics for fun, on [Manchester United](fun.qmd#united) and on [my fantasy team](fun.qmd#fantasy).
+
 <div class="thinking">
 <span class="label">Currently thinking about</span>
 <p>How to build credible counterfactuals with factor models when a big shock reshapes the factor structure around treatment.</p>
