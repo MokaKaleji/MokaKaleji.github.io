@@ -36,7 +36,7 @@ When I don't do econometrics, I do statistics for fun. Both of these are footbal
 ## Why Manchester United failed {#united}
 
 ```{=html}
-<a class="cover" href="football/"><img src="football/cover.png" alt="Is it the coach or the signings? Why Manchester United failed. Coaches: 19% of what is left between big clubs with the same money. Signing rules: 35% or 84% got worse. Why United failed: 16 of 16 from teams with more of the ball got worse. My predictions: 85% chance that United stay up."></a>
+<a class="cover" href="football/"><img src="football/cover.png" alt="Is it the coach or the signings? Why Manchester United failed. Coaches: 19% of what is left between big clubs with the same money. Signing rules: 35% or 84% got worse. Why United failed: 16 of 16 from teams with more of the ball got worse. My predictions: 85% chance that United stay up, or 89% with three signings."></a>
 ```
 
 Every United fan has this discussion: is it the coach, or the players we buy? I took 25,981 matches of the five big leagues to answer it. There are also two predictions for this season, so you can check in May if I was wrong.

@@ -66,7 +66,7 @@ It is only a hobby, for my favourite club. But I study econometrics, so I know h
 It took around a week, because every answer needed another one first. I had to start from the coaches, then go to the signings, and then to United and why it went wrong. At the end there are two predictions, so you can also laugh at me in May.
 
 ```{=html}
-<div class="four"><a href="#coaches"><b>1. Coaches</b><strong>19%</strong><span>of what is left between big clubs with the same money goes with the coach and his fit</span></a><a href="#rules"><b>2. Signing rules</b><strong>35% or 84%</strong><span>of signings got worse, with all three of my rules kept or with none</span></a><a href="#why"><b>3. Why United failed</b><strong>16 of 16</strong><span>signings who came from a team with more of the ball than ours got worse</span></a><a href="#predictions"><b>4. My predictions</b><strong>85%</strong><span>is the chance that United stay up, from the last place. With three of my signings, up to 89%</span></a></div>
+<div class="four"><a href="#coaches"><b>1. Coaches</b><strong>19%</strong><span>of what is left between big clubs with the same money goes with the coach and his fit</span></a><a href="#rules"><b>2. Signing rules</b><strong>35% or 84%</strong><span>of signings got worse, with all three of my rules kept or with none</span></a><a href="#why"><b>3. Why United failed</b><strong>16 of 16</strong><span>signings who came from a team with more of the ball than ours got worse</span></a><a href="#predictions"><b>4. My predictions</b><strong>85% or 89%</strong><span>is the chance that United stay up from the last place, as we are or with three of my signings</span></a></div>
 ```
 
 ## [1]{.pn} Coaches {#coaches}
@@ -151,7 +151,9 @@ The reason is that our results are very far from what our money buys, and such a
 
 That we do better than until now has a chance of 99%. To stay up is harder, and 85% also means that in one of six or seven cases we go down. I tested the same rule on 64 past league seasons: of the 97 teams with a chance between 10% and 20%, 15% really ended in the last three.
 
-And if we buy in January? With three players from my list below, Gabriel, García and Mittelstädt, it goes up to **89%**. This is the optimistic number, and it means less than 2 points more. In the careful one it stays 85%, because the same teams did not do much better in matches with better players on the pitch. Past teams who got new regulars in January also did not beat their forecast. So my bet stays 85%.
+### With three signings: 89%
+
+If we sign three players from my list below, Gabriel, García and Mittelstädt, the chance to stay up goes to **89%**. This is the optimistic number, and it means less than 2 points more. In the careful one it stays 85%, because the same teams did not do much better in matches with better players on the pitch. Past teams who got new regulars in January also did not beat their forecast. So my bet stays 85%.
 
 ```{=html}
 <figure class="fig "><p class="ft">The same with Gabriel, García and Mittelstädt at United</p><picture><source media="(max-width: 576px)" srcset="figures/table_three_phone.svg"><img src="figures/table_three.svg" alt="Everton 47 points, 4%, Nottingham Forest 47 points, 4%, Manchester United 43 points, 11%, Sunderland 37 points, 35%, Crystal Palace 37 points, 39%, Fulham 36 points, 42%, Coventry City 31 points, 80%, Ipswich Town 30 points, 81%"></picture><p class="fc">The optimistic number. The hollow dot is United without them, with 42 points and 15% to end in the last three.</p></figure>
