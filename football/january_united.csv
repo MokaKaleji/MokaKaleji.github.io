@@ -1,0 +1,1426 @@
+player,club,role,age,last_two_years,expected_at_united,change,chance_worse_pct,chance_above_average_pct,rules_kept,expected_raw_in_locked_file
+Lamine Yamal,FC Barcelona,Winger,19,3.08,2.23,-0.85,88.8,99.9,1 of 3,1.843
+Arda Güler,Real Madrid,Winger,21,2.83,2.18,-0.65,82.5,99.9,1 of 3,1.79
+Dani Ceballos,Real Betis,Central midfield,30,3.16,2.02,-1.14,94.9,99.8,1 of 3,1.942
+Rodri,FC Barcelona,Defensive midfield,30,3.98,1.97,-2.01,99.8,99.8,1 of 3,2.094
+Frenkie de Jong,FC Barcelona,Central midfield,29,2.86,1.75,-1.11,94.5,99.4,1 of 3,1.674
+Pedri,FC Barcelona,Central midfield,24,3.08,1.72,-1.36,97.4,99.3,2 of 3,1.643
+Kylian Mbappé,Real Madrid,Striker,28,2.92,1.67,-1.25,96.3,99.2,1 of 3,1.362
+Aleix García,Bayer 04 Leverkusen,Central midfield,29,2.25,1.54,-0.71,84.5,98.7,1 of 3,1.468
+Virgil van Dijk,Liverpool FC,Centre back,35,2.43,1.52,-0.91,90.3,98.6,1 of 3,1.314
+Exequiel Palacios,Ipswich Town,Central midfield,28,1.53,1.51,-0.02,51.1,98.5,2 of 3,1.436
+Michael Olise,FC Bayern München,Winger,25,2.49,1.48,-1.0,92.5,98.3,2 of 3,1.094
+Isco,Real Betis,Attacking midfield,34,2.32,1.46,-0.86,89.2,98.2,2 of 3,1.506
+Maximilian Mittelstädt,VfB Stuttgart,Full back,29,2.44,1.4,-1.04,93.3,97.8,0 of 3,0.758
+Reece James,Chelsea,Full back,27,1.8,1.38,-0.42,72.6,97.6,1 of 3,0.74
+Harry Kane,FC Bayern München,Striker,33,2.52,1.35,-1.18,95.4,97.3,1 of 3,1.035
+Jack Grealish,Everton,Winger,31,1.18,1.33,0.15,41.6,97.2,2 of 3,0.943
+Phil Foden,Manchester City,Winger,26,1.86,1.32,-0.55,78.4,97.1,2 of 3,0.93
+Jérémy Doku,Manchester City,Winger,24,1.67,1.31,-0.36,69.8,97.0,2 of 3,0.922
+Jude Bellingham,Real Madrid,Central midfield,23,1.73,1.29,-0.44,73.5,96.8,2 of 3,1.219
+Aurélien Tchouaméni,Real Madrid,Defensive midfield,26,1.98,1.28,-0.7,84.4,96.6,2 of 3,1.396
+João Neves,Paris Saint-Germain,Central midfield,22,1.45,1.23,-0.22,62.4,96.1,2 of 3,1.151
+Tom Cairney,Fulham,Central midfield,35,2.09,1.22,-0.86,89.2,96.0,1 of 3,1.15
+Ousmane Dembélé,Paris Saint-Germain,Striker,29,2.27,1.22,-1.05,93.4,95.9,0 of 3,0.904
+Moisés Caicedo,Chelsea,Defensive midfield,25,1.65,1.21,-0.43,73.4,95.9,2 of 3,1.33
+Cristian Romero,Atlético Madrid,Centre back,28,1.2,1.18,-0.02,51.2,95.5,1 of 3,0.97
+Eduardo Camavinga,Real Madrid,Central midfield,24,1.62,1.17,-0.45,74.0,95.3,2 of 3,1.095
+Rayan Cherki,Manchester City,Winger,23,2.0,1.17,-0.83,88.3,95.3,1 of 3,0.779
+Raphinha,FC Barcelona,Winger,30,1.87,1.14,-0.73,85.3,94.9,1 of 3,0.754
+Manuel Locatelli,Juventus,Defensive midfield,28,2.06,1.12,-0.93,91.0,94.7,0 of 3,1.245
+Wesley Fofana,Chelsea,Centre back,26,1.84,1.11,-0.72,85.1,94.5,1 of 3,0.905
+Federico Valverde,Real Madrid,Central midfield,28,1.59,1.11,-0.48,75.4,94.4,1 of 3,1.032
+Yan Diomande,Real Madrid,Winger,20,1.19,1.11,-0.08,54.7,94.4,2 of 3,0.718
+Vitinha,Paris Saint-Germain,Defensive midfield,26,3.02,1.1,-1.91,99.7,94.3,1 of 3,1.225
+Tiago Gabriel,Lecce,Centre back,21,0.22,1.09,0.87,10.6,94.1,3 of 3,0.881
+Declan Rice,Arsenal,Central midfield,27,1.78,1.09,-0.7,84.1,94.0,1 of 3,1.011
+Bukayo Saka,Arsenal,Winger,25,1.47,1.07,-0.4,71.5,93.8,2 of 3,0.686
+Fabián Ruiz,Paris Saint-Germain,Central midfield,30,1.72,1.04,-0.68,83.3,93.3,0 of 3,0.969
+Kenan Yıldız,Juventus,Winger,21,1.39,1.04,-0.36,69.6,93.1,1 of 3,0.649
+Granit Xhaka,Sunderland,Defensive midfield,34,1.17,1.04,-0.14,57.7,93.1,2 of 3,1.157
+Kim Min-jae,FC Bayern München,Centre back,30,2.31,1.03,-1.28,96.7,93.1,1 of 3,0.825
+Joshua Kimmich,FC Bayern München,Defensive midfield,31,2.66,1.03,-1.63,99.0,93.0,1 of 3,1.147
+Désiré Doué,Paris Saint-Germain,Winger,21,1.57,1.01,-0.56,78.9,92.6,1 of 3,0.62
+Dean Huijsen,Real Madrid,Centre back,21,1.56,0.98,-0.58,79.7,92.1,2 of 3,0.774
+Paulo Dybala,AS Roma,Striker,33,1.83,0.98,-0.85,88.8,92.1,1 of 3,0.671
+Sven Botman,Newcastle United,Centre back,26,1.26,0.98,-0.28,65.8,91.9,2 of 3,0.766
+Leo Østigård,Genoa,Centre back,27,0.76,0.97,0.21,38.0,91.9,2 of 3,0.765
+Lautaro Martínez,Inter,Striker,29,1.47,0.96,-0.51,76.8,91.7,0 of 3,0.653
+Tom Bischof,FC Bayern München,Central midfield,21,0.93,0.95,0.01,49.4,91.3,1 of 3,0.871
+Jon Martin,Real Sociedad,Centre back,20,0.92,0.94,0.02,48.7,91.1,2 of 3,0.731
+Nuno Mendes,Paris Saint-Germain,Full back,24,2.19,0.92,-1.26,96.5,90.7,1 of 3,0.28
+Pau Cubarsí,FC Barcelona,Centre back,19,2.16,0.92,-1.24,96.2,90.7,1 of 3,0.714
+Julián Alvarez,Atlético Madrid,Striker,26,1.19,0.92,-0.27,65.2,90.6,1 of 3,0.606
+Luka Modrić,AC Milan,Defensive midfield,41,1.84,0.92,-0.93,90.8,90.6,1 of 3,1.037
+Lewis Hall,Newcastle United,Full back,22,0.78,0.89,0.11,43.8,89.9,3 of 3,0.247
+Koke,Atlético Madrid,Central midfield,34,1.57,0.88,-0.68,83.6,89.7,1 of 3,0.807
+Kang-in Lee,Atlético Madrid,Winger,25,1.67,0.87,-0.8,87.4,89.5,2 of 3,0.487
+Dominik Szoboszlai,Liverpool FC,Attacking midfield,26,1.17,0.87,-0.3,66.8,89.4,2 of 3,0.916
+Álvaro Carreras,Real Madrid,Full back,23,1.66,0.86,-0.8,87.3,89.2,1 of 3,0.219
+Leon Goretzka,Aston Villa,Central midfield,31,1.28,0.85,-0.43,73.2,88.8,2 of 3,0.773
+Erling Haaland,Manchester City,Striker,26,1.43,0.84,-0.59,80.3,88.5,2 of 3,0.526
+Hugo Sotelo,Levante UD,Central midfield,23,0.96,0.83,-0.13,57.4,88.4,3 of 3,0.758
+Dani Raba,Valencia,Winger,31,0.9,0.82,-0.07,54.2,88.2,2 of 3,0.437
+Benoît Badiashile,SSC Napoli,Centre back,25,0.9,0.82,-0.08,54.4,88.1,2 of 3,0.615
+Mattia Zaccagni,Lazio,Winger,31,1.16,0.81,-0.35,69.4,87.6,1 of 3,0.419
+Juan Miranda,Bologna,Full back,26,0.86,0.81,-0.05,52.9,87.6,3 of 3,0.163
+João Pedro,Chelsea,Striker,25,0.83,0.8,-0.02,51.4,87.6,2 of 3,0.493
+Giovani Lo Celso,Real Betis,Attacking midfield,30,1.34,0.8,-0.53,77.7,87.6,2 of 3,0.852
+Aleksandar Pavlović,FC Bayern München,Defensive midfield,22,2.04,0.8,-1.24,96.2,87.4,2 of 3,0.92
+James Maddison,Tottenham Hotspur,Attacking midfield,30,1.12,0.8,-0.32,67.6,87.4,1 of 3,0.847
+Vinícius Júnior,Real Madrid,Winger,26,1.22,0.8,-0.42,72.6,87.4,2 of 3,0.411
+Curtis Jones,Inter,Central midfield,25,1.28,0.8,-0.48,75.5,87.4,1 of 3,0.723
+Khvicha Kvaratskhelia,Paris Saint-Germain,Winger,25,1.64,0.79,-0.85,88.8,87.2,2 of 3,0.404
+Abdukodir Khusanov,Manchester City,Centre back,22,1.94,0.79,-1.16,95.1,87.0,1 of 3,0.577
+Antony,Real Betis,Winger,26,1.22,0.78,-0.44,73.5,86.8,3 of 3,0.392
+Gianluca Scamacca,Atalanta,Striker,27,0.99,0.77,-0.21,62.1,86.7,2 of 3,0.463
+Jérémy Jacquet,Liverpool FC,Centre back,21,0.82,0.77,-0.04,52.5,86.6,1 of 3,0.562
+Adrián Bernabé,Parma,Central midfield,25,0.53,0.76,0.24,36.7,86.3,3 of 3,0.689
+Elliot Anderson,Manchester City,Central midfield,24,1.05,0.76,-0.29,66.0,86.3,1 of 3,0.689
+Roméo Lavia,Chelsea,Defensive midfield,22,1.07,0.76,-0.31,67.4,86.1,1 of 3,0.877
+Cole Palmer,Chelsea,Attacking midfield,24,0.66,0.75,0.1,44.4,86.0,2 of 3,0.802
+Ibrahima Konaté,Real Madrid,Centre back,27,1.37,0.75,-0.62,81.4,85.7,1 of 3,0.536
+Jonathan Rowe,Atalanta,Winger,23,0.52,0.74,0.22,37.7,85.6,3 of 3,0.354
+Abdelhamid Ait Boudlal,Stade Rennais,Centre back,20,0.32,0.74,0.42,27.2,85.6,1 of 2,0.531
+Azor Matusiwa,Ipswich Town,Defensive midfield,28,0.9,0.74,-0.17,59.6,85.4,2 of 3,0.856
+Federico Dimarco,Inter,Winger,29,1.16,0.73,-0.43,73.0,85.3,1 of 3,0.343
+Mamadou Sangare,Brentford,Central midfield,24,0.84,0.72,-0.12,56.7,84.9,2 of 3,0.646
+Lewis Miley,Newcastle United,Central midfield,20,0.71,0.72,0.01,49.6,84.8,3 of 3,0.642
+Myles Lewis-Skelly,Arsenal,Full back,20,1.04,0.71,-0.33,68.3,84.6,2 of 3,0.068
+Nicolò Rovella,Lazio,Defensive midfield,25,1.26,0.7,-0.56,78.9,84.2,2 of 3,0.819
+Amir Rrahmani,SSC Napoli,Centre back,32,1.38,0.69,-0.69,83.8,83.9,1 of 3,0.48
+Jan Paul van Hecke,Tottenham Hotspur,Centre back,26,1.4,0.69,-0.71,84.7,83.8,2 of 3,0.479
+Nico Paz,Como,Attacking midfield,22,0.84,0.69,-0.15,58.7,83.8,2 of 3,0.734
+Florian Wirtz,Liverpool FC,Attacking midfield,23,0.6,0.68,0.09,45.0,83.7,2 of 3,0.731
+Juan Foyth,Villarreal,Centre back,28,0.92,0.68,-0.24,63.3,83.5,0 of 3,0.47
+Yuri Berchiche,Athletic Club,Full back,36,1.42,0.68,-0.74,85.7,83.4,1 of 3,0.034
+Kenny Tete,Fulham,Full back,31,1.2,0.68,-0.52,77.3,83.4,1 of 3,0.034
+Jorrel Hato,Chelsea,Full back,20,0.65,0.68,0.02,48.8,83.4,1 of 2,0.033
+Adama Traoré,Deportivo de A Coruña,Winger,30,0.73,0.67,-0.06,53.2,83.3,2 of 3,0.286
+Mohammed Salisu,AS Monaco,Centre back,27,1.2,0.67,-0.53,77.6,83.3,2 of 3,0.464
+Warren Zaïre-Emery,Paris Saint-Germain,Central midfield,20,0.82,0.67,-0.16,58.9,83.1,2 of 3,0.592
+Nico Schlotterbeck,Borussia Dortmund,Centre back,27,0.86,0.67,-0.2,61.1,83.0,1 of 3,0.457
+Darryl Bakola,Sassuolo,Winger,19,0.62,0.66,0.04,47.7,82.9,2 of 2,0.276
+Pierre Ekwah,AJ Auxerre,Defensive midfield,24,0.41,0.66,0.25,36.0,82.8,3 of 3,0.78
+Loïc Badé,Bayer 04 Leverkusen,Centre back,26,1.33,0.66,-0.68,83.4,82.7,1 of 3,0.448
+Trent Alexander-Arnold,Real Madrid,Full back,28,1.24,0.65,-0.59,80.0,82.4,1 of 3,0.005
+Carl Starfelt,Celta Vigo,Centre back,31,0.77,0.65,-0.12,56.6,82.4,2 of 3,0.439
+Jacobo Ramón,Como,Centre back,21,1.18,0.65,-0.53,77.6,82.3,2 of 3,0.438
+Malick Thiaw,Newcastle United,Centre back,25,0.86,0.65,-0.21,61.9,82.3,3 of 3,0.436
+Cody Gakpo,Liverpool FC,Winger,27,1.0,0.64,-0.36,69.9,82.1,1 of 3,0.253
+Harry Wilson,Leeds United,Winger,29,0.98,0.64,-0.34,68.6,82.1,2 of 3,0.253
+Enzo Fernández,Manchester City,Central midfield,25,0.66,0.64,-0.02,51.2,82.0,2 of 3,0.564
+Nico González,Newcastle United,Defensive midfield,24,1.03,0.64,-0.39,71.4,81.9,3 of 3,0.756
+David Affengruber,Fulham,Centre back,25,0.91,0.63,-0.28,65.5,81.7,2 of 3,0.42
+Arnau Martínez,Valencia,Full back,23,0.5,0.63,0.13,42.5,81.6,3 of 3,-0.015
+Kevin De Bruyne,SSC Napoli,Attacking midfield,35,0.46,0.62,0.15,41.2,81.3,1 of 3,0.667
+James Tarkowski,Everton,Centre back,34,0.84,0.61,-0.22,62.6,81.1,1 of 3,0.405
+Pablo Barrios,Atlético Madrid,Central midfield,23,0.85,0.61,-0.23,63.1,81.1,1 of 3,0.539
+Ilan Kebbal,Paris FC,Winger,28,0.93,0.61,-0.31,67.3,81.1,1 of 3,0.226
+Alex Baena,Atlético Madrid,Winger,25,0.74,0.61,-0.13,57.5,80.9,2 of 3,0.223
+Endrick,Real Madrid,Striker,20,0.5,0.6,0.1,44.4,80.6,1 of 2,0.29
+Lamine Camara,AS Monaco,Central midfield,22,0.94,0.6,-0.34,68.7,80.6,2 of 3,0.526
+Aïssa Mandi,Levante UD,Centre back,35,0.86,0.6,-0.27,64.8,80.4,2 of 3,0.388
+Amos Pieper,SV Werder Bremen,Centre back,28,0.6,0.6,-0.01,50.4,80.4,1 of 3,0.387
+Marco Palestra,Chelsea,Winger,21,0.47,0.6,0.13,42.7,80.4,2 of 3,0.208
+Manuel Akanji,Inter,Centre back,31,1.34,0.59,-0.74,85.7,80.1,0 of 3,0.381
+Jarrad Branthwaite,Everton,Centre back,24,0.56,0.59,0.02,48.6,80.1,2 of 3,0.38
+Jacob Greaves,Ipswich Town,Centre back,26,0.46,0.59,0.13,42.7,80.1,3 of 3,0.38
+Pape Matar Sarr,Juventus,Central midfield,24,0.09,0.59,0.49,23.9,80.0,1 of 3,0.513
+Jeff Chabot,VfB Stuttgart,Centre back,28,1.41,0.58,-0.83,88.3,79.9,1 of 3,0.375
+Mateus Fernandes,Tottenham Hotspur,Central midfield,22,0.78,0.58,-0.2,61.3,79.8,1 of 3,0.508
+Nikola Krstović,Atalanta,Striker,26,0.85,0.58,-0.27,64.9,79.8,2 of 3,0.271
+Joey Veerman,Borussia Dortmund,Central midfield,28,1.4,0.58,-0.82,88.0,79.7,0 of 2,0.504
+Mateo Kovačić,Manchester City,Defensive midfield,32,2.01,0.58,-1.44,98.0,79.6,0 of 3,0.698
+Abdulai Juma Bah,FC Augsburg,Centre back,20,0.22,0.57,0.35,30.5,79.5,3 of 3,0.364
+Valentin Rongier,Stade Rennais,Central midfield,32,0.97,0.57,-0.4,71.8,79.4,1 of 3,0.496
+Nicolò Cambiaghi,Bologna,Winger,25,0.97,0.57,-0.4,71.7,79.3,3 of 3,0.182
+Tarik Muharemović,Leeds United,Centre back,23,0.63,0.57,-0.07,53.7,79.2,3 of 3,0.358
+Nicolas Pépé,Villarreal,Winger,31,1.23,0.56,-0.66,82.9,79.0,1 of 3,0.175
+Jérémie Boga,Juventus,Winger,29,0.66,0.56,-0.09,55.4,79.0,0 of 3,0.175
+Koki Machida,TSG Hoffenheim,Centre back,29,1.31,0.56,-0.75,85.8,79.0,0 of 2,0.353
+Sepp van den Berg,Brentford,Centre back,25,0.38,0.56,0.18,39.6,78.9,2 of 3,0.351
+Arthur Avom Ebong,Lorient,Central midfield,22,0.39,0.55,0.16,40.8,78.7,3 of 3,0.48
+Gerard Moreno,Villarreal,Striker,34,1.32,0.55,-0.76,86.3,78.7,1 of 3,0.243
+Tino Livramento,Newcastle United,Full back,24,0.67,0.55,-0.11,56.5,78.7,3 of 3,-0.089
+Takefusa Kubo,Real Sociedad,Winger,25,0.82,0.55,-0.27,65.1,78.6,2 of 3,0.166
+Matías Soulé,AS Roma,Winger,23,0.99,0.55,-0.44,73.6,78.4,2 of 3,0.16
+Chris Rigg,Sunderland,Winger,19,0.08,0.55,0.47,25.3,78.4,2 of 2,0.16
+Alysson,Aston Villa,Winger,20,0.54,0.54,0.01,49.6,78.2,2 of 2,0.156
+Luka Vušković,Brighton & Hove Albion,Centre back,19,0.87,0.54,-0.33,68.1,78.2,2 of 3,0.334
+Nelson Deossa,Real Betis,Central midfield,26,0.83,0.54,-0.28,65.9,78.2,2 of 2,0.468
+Lucas Da Cunha,Como,Central midfield,25,0.88,0.54,-0.34,68.8,78.1,2 of 3,0.466
+Dani Olmo,FC Barcelona,Attacking midfield,28,1.45,0.54,-0.91,90.3,78.0,0 of 3,0.587
+Lewis Dunk,Brighton & Hove Albion,Centre back,35,1.12,0.54,-0.58,79.9,78.0,1 of 3,0.329
+Giacomo Raspadori,Atalanta,Striker,26,0.93,0.54,-0.39,71.4,77.9,3 of 3,0.225
+John Stones,Inter,Centre back,32,1.67,0.54,-1.13,94.8,77.9,1 of 3,0.326
+Marco Friedl,SV Werder Bremen,Centre back,28,0.54,0.53,0.0,50.2,77.8,2 of 3,0.325
+Gerard Martín,FC Barcelona,Full back,24,2.02,0.53,-1.49,98.3,77.7,2 of 3,-0.112
+Nikola Moro,Bologna,Defensive midfield,28,0.43,0.53,0.1,44.4,77.7,2 of 3,0.651
+Armel Bella-Kotchap,Venezia,Centre back,25,0.33,0.53,0.2,38.5,77.6,3 of 3,0.319
+Lewis Ferguson,Bologna,Central midfield,27,0.7,0.52,-0.18,60.0,77.2,1 of 3,0.446
+Donyell Malen,AS Roma,Striker,27,1.07,0.52,-0.55,78.6,77.2,0 of 3,0.207
+Dani Carvajal,Getafe,Full back,34,0.2,0.52,0.31,32.8,77.1,2 of 3,-0.127
+Nicolas Jackson,Aston Villa,Striker,25,0.23,0.51,0.29,34.0,77.0,2 of 3,0.203
+Johan Manzambi,Aston Villa,Central midfield,21,0.39,0.51,0.12,43.3,76.9,3 of 3,0.437
+Alexis Mac Allister,Liverpool FC,Central midfield,27,0.51,0.51,0.0,50.0,76.9,1 of 3,0.437
+Rúben Dias,Manchester City,Centre back,29,1.29,0.51,-0.78,86.9,76.7,1 of 3,0.299
+Douglas Luiz,Juventus,Defensive midfield,28,1.02,0.51,-0.51,76.8,76.6,1 of 3,0.627
+Corentin Tolisso,Olympique Lyonnais,Central midfield,32,0.8,0.51,-0.3,66.6,76.6,1 of 3,0.431
+Marc Cucurella,Real Madrid,Full back,28,0.99,0.51,-0.49,75.8,76.6,1 of 3,-0.138
+Can Uzun,Eintracht Frankfurt,Attacking midfield,21,0.39,0.5,0.12,43.4,76.5,2 of 3,0.551
+Romain Faivre,AJ Auxerre,Winger,28,0.62,0.5,-0.12,56.6,76.5,2 of 3,0.115
+Hakan Çalhanoğlu,Inter,Defensive midfield,32,1.4,0.5,-0.9,90.2,76.3,1 of 3,0.619
+Ronald Araújo,Liverpool FC,Centre back,27,1.02,0.5,-0.52,77.2,76.2,1 of 3,0.287
+Mathías Olivera,SSC Napoli,Full back,29,0.62,0.5,-0.12,56.9,76.1,1 of 3,-0.148
+Lucas Hernández,Paris Saint-Germain,Full back,30,1.81,0.5,-1.32,97.1,76.1,1 of 3,-0.148
+Marc Pubill,Atlético Madrid,Full back,23,1.71,0.5,-1.22,95.9,76.1,1 of 3,-0.148
+Eric García,FC Barcelona,Centre back,25,1.76,0.5,-1.27,96.5,76.1,1 of 3,0.286
+Antonio Nusa,RB Leipzig,Winger,21,0.76,0.49,-0.27,65.0,76.0,1 of 3,0.104
+Medon Berisha,Lecce,Central midfield,23,0.3,0.49,0.19,39.5,75.9,3 of 3,0.415
+Cristian Cásseres Jr.,Toulouse,Central midfield,26,0.78,0.49,-0.29,66.1,75.9,2 of 3,0.415
+Piotr Zieliński,Inter,Central midfield,32,1.11,0.49,-0.62,81.3,75.8,1 of 3,0.413
+Martin Ødegaard,Arsenal,Attacking midfield,28,0.82,0.49,-0.33,68.1,75.8,1 of 3,0.535
+Gavi,FC Barcelona,Central midfield,22,0.91,0.49,-0.43,73.0,75.7,2 of 3,0.411
+Kialonda Gaspar,Lecce,Centre back,29,-0.25,0.48,0.73,14.6,75.6,2 of 3,0.274
+Marcus Thuram,Inter,Striker,29,0.85,0.48,-0.37,70.0,75.6,0 of 3,0.171
+António Silva,Bournemouth,Centre back,23,0.92,0.48,-0.43,73.4,75.5,2 of 2,0.272
+Matheus Nunes,Manchester City,Full back,28,1.71,0.48,-1.23,96.1,75.5,0 of 3,-0.163
+Levi Colwill,Chelsea,Centre back,23,0.5,0.48,-0.02,51.1,75.4,2 of 3,0.269
+James Garner,Everton,Defensive midfield,25,0.56,0.48,-0.08,54.7,75.3,2 of 3,0.598
+Álvaro Núñez,Celta Vigo,Full back,26,0.76,0.48,-0.28,65.6,75.3,3 of 3,-0.166
+Kerim Alajbegović,Juventus,Winger,19,0.41,0.47,0.06,46.6,75.0,1 of 2,0.083
+Francisco Conceição,Juventus,Winger,24,0.55,0.47,-0.08,54.4,75.0,2 of 3,0.082
+Billy Gilmour,SSC Napoli,Defensive midfield,25,0.79,0.47,-0.32,67.5,74.9,2 of 3,0.589
+Michael Kayode,Brentford,Full back,22,-0.02,0.47,0.49,24.2,74.9,3 of 3,-0.175
+Jonathan Tah,FC Bayern München,Centre back,30,1.7,0.47,-1.24,96.2,74.8,0 of 3,0.256
+Ilias Akhomach,Villarreal,Winger,22,0.38,0.46,0.08,45.4,74.7,2 of 3,0.075
+Adam Hložek,TSG Hoffenheim,Striker,24,1.06,0.46,-0.6,80.5,74.7,1 of 3,0.151
+Angelo Stiller,VfB Stuttgart,Defensive midfield,25,0.88,0.46,-0.41,72.4,74.6,2 of 3,0.581
+Martin Baturina,Como,Attacking midfield,23,1.17,0.46,-0.71,84.6,74.5,1 of 2,0.507
+Branco Van den Boomen,Angers,Central midfield,31,0.02,0.46,0.43,26.6,74.5,2 of 3,0.384
+Jacob Ramsey,Newcastle United,Winger,25,0.51,0.46,-0.06,53.2,74.4,3 of 3,0.069
+Samir El Mourabet,RC Strasbourg,Central midfield,21,0.39,0.46,0.06,46.5,74.3,2 of 3,0.381
+Bilal El Khannouss,VfB Stuttgart,Attacking midfield,22,0.24,0.46,0.22,37.7,74.3,1 of 3,0.503
+Valentín Barco,Chelsea,Central midfield,22,0.52,0.45,-0.07,53.8,74.2,2 of 3,0.378
+Amine Adli,Bournemouth,Winger,26,0.0,0.45,0.45,25.8,74.2,3 of 3,0.064
+Estêvão,Chelsea,Winger,19,0.24,0.45,0.22,37.8,74.2,1 of 2,0.064
+Andreas Christensen,FC Barcelona,Centre back,30,1.88,0.45,-1.43,98.0,73.9,1 of 3,0.237
+Nobel Mendy,Hull City,Centre back,22,-0.81,0.45,1.25,3.6,73.9,3 of 3,0.236
+Willi Orbán,RB Leipzig,Centre back,34,1.41,0.45,-0.96,91.7,73.9,1 of 3,0.236
+Deniz Undav,VfB Stuttgart,Striker,30,0.38,0.44,0.06,46.3,73.8,1 of 3,0.132
+Alexsandro Ribeiro,LOSC Lille,Centre back,27,1.06,0.44,-0.62,81.3,73.7,2 of 3,0.232
+Giorgi Kvernadze,Frosinone,Winger,23,0.73,0.44,-0.29,65.9,73.6,2 of 2,0.053
+Federico Redondo,Elche,Defensive midfield,23,1.33,0.44,-0.89,89.8,73.6,1 of 2,0.56
+Fermín López,FC Barcelona,Attacking midfield,23,1.47,0.44,-1.03,93.0,73.5,1 of 3,0.486
+Miguel Román,Celta Vigo,Central midfield,23,0.54,0.44,-0.11,56.1,73.5,2 of 2,0.362
+Domenico Berardi,Sassuolo,Winger,32,0.33,0.43,0.11,43.8,73.4,2 of 3,0.047
+Youri Regeer,SV Werder Bremen,Defensive midfield,23,0.58,0.43,-0.15,58.7,73.2,2 of 2,0.552
+Axel Disasi,Crystal Palace,Centre back,28,0.11,0.43,0.33,32.1,73.1,2 of 3,0.221
+Angel Ortiz,Real Betis,Full back,22,-0.25,0.43,0.68,16.5,73.0,2 of 2,-0.217
+Sergio Gómez,Real Sociedad,Full back,26,0.64,0.42,-0.22,62.5,72.6,2 of 3,-0.224
+Sebastian Otoa,Genoa,Centre back,22,-0.39,0.42,0.81,12.2,72.6,2 of 2,0.21
+Josip Stanišić,FC Bayern München,Full back,26,1.56,0.42,-1.14,94.9,72.6,2 of 3,-0.225
+Diego Carlos,Parma,Centre back,33,0.44,0.42,-0.02,51.4,72.5,2 of 3,0.207
+Reinildo Mandava,Sunderland,Full back,32,0.43,0.41,-0.02,51.0,72.3,2 of 3,-0.231
+Kevin Diks,Borussia M'gladbach,Centre back,30,0.14,0.41,0.28,34.7,72.2,2 of 3,0.201
+Dayot Upamecano,FC Bayern München,Centre back,28,1.57,0.41,-1.16,95.1,72.2,1 of 3,0.201
+Bruno Guimarães,Arsenal,Central midfield,29,0.63,0.41,-0.22,62.3,72.1,1 of 3,0.334
+Aleix Febas,Celta Vigo,Central midfield,30,0.54,0.41,-0.13,57.5,72.1,2 of 3,0.333
+Nordi Mukiele,Sunderland,Full back,29,0.2,0.41,0.2,38.4,72.1,2 of 3,-0.236
+Tosin Adarabioyo,Tottenham Hotspur,Centre back,29,1.62,0.41,-1.21,95.9,72.0,0 of 3,0.197
+Patrik Schick,Bayer 04 Leverkusen,Striker,30,0.55,0.41,-0.14,58.2,72.0,1 of 3,0.094
+Omar Marmoush,Tottenham Hotspur,Striker,27,1.12,0.4,-0.71,84.6,71.9,1 of 3,0.093
+Brahim Díaz,Real Madrid,Winger,27,0.5,0.4,-0.09,55.4,71.9,1 of 3,0.016
+Josh Acheampong,Chelsea,Full back,20,0.53,0.4,-0.13,57.5,71.9,1 of 2,-0.24
+Luis Díaz,FC Bayern München,Winger,29,1.04,0.4,-0.64,82.1,71.8,1 of 3,0.015
+Yerry Mina,Cagliari,Centre back,32,-0.02,0.4,0.42,27.1,71.7,2 of 3,0.19
+Nico Elvedi,Leeds United,Centre back,30,0.56,0.39,-0.16,59.2,71.4,2 of 3,0.185
+Emil Holm,Bologna,Full back,26,0.67,0.39,-0.28,65.7,71.3,3 of 3,-0.251
+Pathé Ismaël Ciss,Rayo Vallecano,Central midfield,32,0.77,0.39,-0.38,70.4,71.3,2 of 3,0.317
+Francesco Pio Esposito,Inter,Striker,21,0.62,0.39,-0.23,62.8,71.2,1 of 2,0.079
+Gustavo Varela,Monza,Striker,21,0.3,0.39,0.09,45.0,71.2,2 of 2,0.078
+Ryan Gravenberch,Liverpool FC,Defensive midfield,24,0.6,0.39,-0.21,62.1,71.1,2 of 3,0.509
+Mariano Troilo,Parma,Centre back,23,-0.18,0.39,0.57,20.8,71.0,2 of 2,0.177
+Aymeric Laporte,Athletic Club,Centre back,32,0.57,0.39,-0.18,60.2,71.0,1 of 3,0.177
+Christos Tzolis,Arsenal,Winger,24,0.96,0.38,-0.57,79.4,71.0,1 of 2,-0.003
+Germán Valera,Elche,Winger,24,0.46,0.38,-0.08,54.5,70.8,2 of 3,-0.006
+Marcos Alonso,Celta Vigo,Centre back,35,0.62,0.38,-0.23,63.1,70.8,2 of 3,0.172
+Joachim Andersen,Fulham,Centre back,30,1.21,0.37,-0.84,88.6,70.3,1 of 3,0.162
+Robin Koch,Eintracht Frankfurt,Centre back,30,0.81,0.37,-0.44,73.5,70.2,0 of 3,0.161
+Cédric Kipré,Ipswich Town,Centre back,30,0.29,0.37,0.08,45.6,70.1,2 of 3,0.159
+Noni Madueke,Arsenal,Winger,24,0.17,0.37,0.2,38.9,70.1,2 of 3,-0.021
+Eric Dier,AS Monaco,Centre back,32,1.04,0.37,-0.67,83.3,70.0,2 of 3,0.157
+Nathan Collins,Brentford,Centre back,25,0.07,0.37,0.3,33.4,70.0,3 of 3,0.156
+Stanislav Lobotka,SSC Napoli,Defensive midfield,32,0.66,0.36,-0.29,66.2,70.0,1 of 3,0.485
+Nicolò Barella,Inter,Central midfield,29,0.83,0.36,-0.47,74.7,69.9,1 of 3,0.289
+Nicola Zalewski,Atalanta,Winger,24,0.81,0.36,-0.45,73.8,69.9,2 of 3,-0.024
+Pascal Groß,Brighton & Hove Albion,Central midfield,35,0.38,0.36,-0.02,51.1,69.9,1 of 3,0.288
+Guido Rodríguez,Valencia,Defensive midfield,32,0.18,0.36,0.18,39.6,69.8,2 of 3,0.482
+Christopher Nkunku,RB Leipzig,Striker,29,0.49,0.35,-0.14,57.8,69.5,0 of 3,0.043
+Nadiem Amiri,1. FSV Mainz 05,Central midfield,30,0.29,0.35,0.06,46.6,69.4,2 of 3,0.279
+Roberto Gagliardini,Cagliari,Defensive midfield,32,-0.3,0.35,0.65,17.5,69.4,2 of 3,0.473
+El Hadji Malick Diouf,Brentford,Full back,21,-0.08,0.35,0.43,27.0,69.3,2 of 3,-0.292
+Alejandro Grimaldo,Atlético Madrid,Winger,31,0.42,0.35,-0.07,54.1,69.3,1 of 3,-0.037
+Serge Gnabry,FC Bayern München,Striker,31,0.67,0.35,-0.32,67.6,69.2,0 of 3,0.037
+Jahmai Simpson-Pusey,1. FC Köln,Centre back,21,0.34,0.35,0.01,49.3,69.1,2 of 2,0.139
+Samson Baidoo,RC Lens,Centre back,22,0.25,0.35,0.1,44.3,69.1,3 of 3,0.138
+Yassir Zabiri,Real Racing Club,Striker,21,0.81,0.34,-0.47,75.0,69.0,2 of 2,0.033
+Ben Chilwell,Crystal Palace,Full back,30,-0.04,0.34,0.38,29.3,68.9,2 of 3,-0.3
+Julio Enciso,Ipswich Town,Attacking midfield,22,-0.08,0.34,0.42,27.1,68.7,3 of 3,0.388
+Nicolás González,Juventus,Winger,28,0.31,0.34,0.03,48.1,68.7,1 of 3,-0.048
+Riccardo Calafiori,Arsenal,Full back,24,0.58,0.33,-0.24,63.6,68.3,2 of 3,-0.311
+Jaydee Canvot,Crystal Palace,Centre back,20,-0.29,0.33,0.62,18.7,68.3,2 of 3,0.122
+José María Giménez,Deportivo de A Coruña,Centre back,31,0.26,0.33,0.07,46.2,68.3,2 of 3,0.122
+Anthony Oyono,Frosinone,Full back,25,0.33,0.33,0.0,49.8,68.1,3 of 3,-0.315
+Álex Jiménez,Fiorentina,Full back,21,-0.05,0.33,0.38,29.3,68.0,3 of 3,-0.317
+Ardian Ismajli,Torino,Centre back,30,0.48,0.32,-0.16,59.1,67.9,1 of 3,0.115
+Alex Scott,Bournemouth,Central midfield,23,0.57,0.32,-0.25,64.0,67.9,2 of 3,0.249
+Morgan Gibbs-White,Nottingham Forest,Attacking midfield,26,0.28,0.32,0.04,47.4,67.9,3 of 3,0.371
+Nemanja Matić,Sassuolo,Defensive midfield,38,0.14,0.32,0.18,39.8,67.8,2 of 3,0.443
+Tyler Dibling,Everton,Winger,20,-0.16,0.32,0.47,24.9,67.6,3 of 3,-0.069
+Sadibou Sané,AS Monaco,Centre back,22,0.79,0.32,-0.47,74.9,67.6,2 of 3,0.109
+Moi Gómez,Osasuna,Winger,32,0.69,0.32,-0.37,70.3,67.6,2 of 3,-0.07
+Ross Barkley,Aston Villa,Attacking midfield,33,0.75,0.32,-0.43,73.2,67.6,2 of 3,0.365
+Pierre-Emile Højbjerg,Olympique de Marseille,Defensive midfield,31,0.9,0.32,-0.59,80.0,67.5,1 of 3,0.437
+Mouctar Diakhaby,Valencia,Centre back,30,0.2,0.31,0.11,43.7,67.4,2 of 3,0.105
+Adrien Rabiot,AC Milan,Central midfield,31,0.59,0.31,-0.28,65.6,67.2,0 of 3,0.236
+Dilane Bakwa,LOSC Lille,Winger,24,0.13,0.31,0.18,39.9,67.2,3 of 3,-0.078
+Ezri Konsa,Arsenal,Centre back,29,0.71,0.31,-0.4,71.6,67.1,0 of 3,0.099
+Charles De Ketelaere,Atalanta,Attacking midfield,25,0.06,0.31,0.25,35.9,67.0,3 of 3,0.355
+Marcus Tavernier,Bournemouth,Winger,27,0.75,0.3,-0.45,73.9,66.9,1 of 3,-0.083
+Nicolò Fagioli,Fiorentina,Defensive midfield,25,0.4,0.3,-0.1,55.6,66.9,2 of 3,0.425
+Duje Ćaleta-Car,Sassuolo,Centre back,30,0.2,0.3,0.1,44.3,66.9,2 of 3,0.095
+Gessime Yassine,RC Strasbourg,Winger,21,0.39,0.3,-0.09,54.9,66.8,1 of 2,-0.085
+Malo Gusto,Chelsea,Full back,23,0.2,0.3,0.1,44.2,66.7,2 of 3,-0.342
+Trevoh Chalobah,Como,Centre back,27,1.28,0.3,-0.98,92.0,66.6,0 of 3,0.09
+Samuel Mbangula,Bologna,Winger,22,-0.03,0.3,0.32,32.2,66.5,2 of 3,-0.091
+Abdoulaye Ndiaye,Parma,Centre back,24,-0.43,0.3,0.72,14.9,66.5,3 of 3,0.087
+Lorenzo Amatucci,Deportivo de A Coruña,Defensive midfield,22,0.21,0.29,0.09,44.9,66.4,2 of 2,0.415
+Castello Lukeba,RB Leipzig,Centre back,24,0.83,0.29,-0.54,77.9,66.3,1 of 3,0.083
+Rico Lewis,Manchester City,Full back,22,0.51,0.29,-0.22,62.2,66.2,2 of 3,-0.352
+Issa Diop,Ipswich Town,Centre back,29,-0.05,0.29,0.33,31.6,66.0,2 of 3,0.079
+Dodô,Fiorentina,Full back,28,0.06,0.29,0.23,37.1,66.0,2 of 3,-0.356
+Waldemar Anton,Borussia Dortmund,Centre back,30,0.79,0.28,-0.5,76.5,65.8,1 of 3,0.075
+Jorge Cuenca,Fulham,Centre back,27,0.46,0.28,-0.18,60.2,65.8,1 of 3,0.074
+Rodrigo Muniz,Fulham,Striker,25,0.01,0.28,0.27,35.1,65.6,2 of 3,-0.031
+Lucas Høgsberg,RC Strasbourg,Centre back,20,0.05,0.28,0.23,37.2,65.6,1 of 3,0.071
+Moussa Niakhaté,Olympique Lyonnais,Centre back,30,0.73,0.28,-0.45,73.9,65.6,0 of 3,0.07
+Pietro Comuzzo,Torino,Centre back,21,-0.09,0.28,0.37,29.8,65.5,3 of 3,0.069
+Toni Martínez,Deportivo Alavés,Striker,29,0.48,0.28,-0.2,61.6,65.5,1 of 3,-0.034
+Jake O'Brien,Everton,Full back,25,0.01,0.28,0.27,34.8,65.5,3 of 3,-0.366
+Gabriel Suazo,Sevilla,Full back,29,0.27,0.28,0.01,49.4,65.5,2 of 3,-0.366
+Christian Pulišić,AC Milan,Winger,28,0.42,0.28,-0.14,58.1,65.4,1 of 3,-0.111
+Vanderson,AS Monaco,Full back,25,0.98,0.28,-0.7,84.2,65.4,2 of 3,-0.368
+Moustapha Mbow,Paris FC,Centre back,26,0.44,0.28,-0.17,59.4,65.4,2 of 3,0.066
+Nicolò Casale,Bologna,Centre back,28,-0.14,0.27,0.41,27.6,65.2,2 of 3,0.063
+Juan Rodríguez,Cagliari,Centre back,21,-0.38,0.27,0.65,17.5,65.1,2 of 2,0.062
+Marc Aguado,Elche,Defensive midfield,26,0.49,0.27,-0.22,62.4,65.1,2 of 3,0.39
+Nikola Milenković,Nottingham Forest,Centre back,29,0.08,0.27,0.18,39.5,65.0,2 of 3,0.06
+Jonny Otto,Deportivo Alavés,Full back,32,0.22,0.27,0.05,47.4,64.9,2 of 3,-0.377
+Lucas Beraldo,Paris Saint-Germain,Centre back,23,1.97,0.26,-1.71,99.3,64.7,2 of 3,0.054
+Harrison Armstrong,Everton,Winger,19,-0.14,0.26,0.4,28.3,64.6,2 of 2,-0.126
+Kevin Danso,Sunderland,Centre back,28,-0.2,0.26,0.46,25.6,64.6,2 of 3,0.052
+Isi Palazón,Rayo Vallecano,Striker,31,0.48,0.26,-0.22,62.5,64.6,2 of 3,-0.051
+Esteban Lepaul,Stade Rennais,Striker,26,0.29,0.26,-0.04,52.1,64.4,1 of 3,-0.055
+Marc Casadó,Deportivo de A Coruña,Defensive midfield,23,0.01,0.26,0.25,36.2,64.4,3 of 3,0.377
+Mats Wieffer,Brighton & Hove Albion,Full back,27,1.09,0.26,-0.83,88.4,64.4,1 of 3,-0.387
+Mario Gila,AC Milan,Centre back,26,0.58,0.26,-0.32,67.8,64.3,2 of 3,0.047
+Eberechi Eze,Arsenal,Attacking midfield,28,0.71,0.25,-0.46,74.5,64.2,1 of 3,0.302
+Iago Aspas,Celta Vigo,Winger,39,0.06,0.25,0.19,39.3,64.2,2 of 3,-0.134
+Riccardo Orsolini,Bologna,Winger,29,0.6,0.25,-0.34,69.0,64.2,2 of 3,-0.134
+Alphonso Davies,FC Bayern München,Full back,26,0.84,0.25,-0.58,79.8,64.2,2 of 3,-0.39
+Yéremy Pino,Crystal Palace,Winger,24,0.08,0.25,0.17,40.2,64.2,3 of 3,-0.135
+Ethan Ampadu,Leeds United,Defensive midfield,26,0.48,0.25,-0.23,62.7,64.0,2 of 3,0.371
+Mario Pašalić,Atalanta,Central midfield,31,0.37,0.25,-0.12,57.1,64.0,2 of 3,0.175
+Georges Mikautadze,Villarreal,Striker,26,0.48,0.25,-0.23,63.2,64.0,1 of 3,-0.062
+Pape Diop,RC Strasbourg,Central midfield,23,0.59,0.25,-0.34,68.7,63.9,1 of 2,0.173
+Éderson,Atalanta,Central midfield,27,0.45,0.25,-0.21,61.7,63.9,2 of 3,0.173
+Ethan Nwaneri,Borussia Dortmund,Winger,19,-0.02,0.25,0.27,35.1,63.9,2 of 3,-0.14
+Pepelu,Valencia,Defensive midfield,28,0.07,0.25,0.17,40.2,63.8,2 of 3,0.367
+Honest Ahanor,Crystal Palace,Centre back,18,-0.55,0.25,0.79,12.8,63.8,3 of 3,0.036
+Pape Gueye,Villarreal,Central midfield,27,0.69,0.24,-0.44,73.7,63.7,1 of 3,0.17
+Pedro Neto,Chelsea,Winger,26,0.22,0.24,0.02,48.8,63.7,2 of 3,-0.143
+Unai López,Rayo Vallecano,Central midfield,31,0.55,0.24,-0.31,67.1,63.7,1 of 3,0.169
+Andrija Bulatović,RC Lens,Central midfield,19,0.07,0.24,0.17,40.1,63.6,2 of 2,0.168
+Kévin Danois,AJ Auxerre,Central midfield,22,0.02,0.24,0.22,37.8,63.6,2 of 3,0.167
+Felix Nmecha,Borussia Dortmund,Central midfield,26,0.14,0.24,0.1,44.4,63.6,2 of 3,0.167
+Kike Salas,Sevilla,Centre back,24,0.02,0.24,0.22,37.8,63.5,3 of 3,0.032
+Alex Iwobi,Fulham,Winger,30,0.55,0.24,-0.31,67.1,63.5,1 of 3,-0.147
+Pablo Fornals,Real Betis,Central midfield,30,0.69,0.24,-0.45,74.1,63.5,1 of 3,0.165
+Chris Richards,Crystal Palace,Centre back,26,-0.29,0.24,0.52,22.6,63.4,2 of 3,0.029
+Ben White,Arsenal,Full back,29,1.22,0.24,-0.98,92.1,63.3,1 of 3,-0.406
+Ismaelo Ganiou,RC Lens,Centre back,21,0.17,0.23,0.07,46.2,63.2,2 of 2,0.025
+Gleison Bremer,Juventus,Centre back,29,0.39,0.23,-0.16,59.1,63.1,1 of 3,0.024
+Nicolás Domínguez,Nottingham Forest,Defensive midfield,28,0.12,0.23,0.11,43.5,63.0,2 of 3,0.351
+Marc Guéhi,Manchester City,Centre back,26,0.82,0.23,-0.59,80.1,62.9,1 of 3,0.02
+Lucas Gourna-Douath,Hull City,Defensive midfield,23,-0.66,0.23,0.89,10.1,62.8,2 of 2,0.348
+Maxence Lacroix,Chelsea,Centre back,26,0.07,0.23,0.16,41.0,62.8,1 of 3,0.018
+Aleksandr Golovin,AS Monaco,Winger,30,-0.08,0.22,0.3,33.1,62.6,2 of 3,-0.163
+Harry Winks,Cagliari,Defensive midfield,30,-0.04,0.22,0.26,35.4,62.6,2 of 3,0.345
+Gabriel Magalhães,Arsenal,Centre back,29,0.94,0.22,-0.71,84.6,62.6,1 of 3,0.015
+Petar Sučić,Inter,Central midfield,23,0.58,0.22,-0.36,69.9,62.3,1 of 2,0.144
+Enzo Le Fée,Sunderland,Central midfield,26,-0.13,0.22,0.35,31.0,62.3,3 of 3,0.143
+Franco Mastantuono,Fiorentina,Winger,19,-0.34,0.22,0.56,21.2,62.3,2 of 2,-0.17
+Bryan Zaragoza,Espanyol,Winger,25,0.06,0.22,0.16,41.1,62.2,2 of 3,-0.171
+Bilal Nadir,Hamburger SV,Attacking midfield,23,0.5,0.22,-0.28,65.6,62.2,2 of 2,0.264
+Nemanja Gudelj,Getafe,Centre back,35,-0.45,0.21,0.66,17.2,62.0,2 of 3,0.004
+Manu Koné,AS Roma,Central midfield,25,0.37,0.21,-0.16,59.0,61.7,2 of 3,0.133
+Albert Sambi Lokonga,Hamburger SV,Central midfield,27,0.02,0.21,0.19,39.3,61.7,2 of 3,0.132
+James Hill,Bournemouth,Centre back,24,0.46,0.2,-0.26,64.3,61.5,2 of 3,-0.006
+Gaëtan Perrin,LOSC Lille,Winger,30,0.33,0.2,-0.13,57.3,61.4,2 of 3,-0.186
+Andrew Omobamidele,RC Strasbourg,Centre back,24,0.57,0.2,-0.37,70.2,61.4,2 of 3,-0.008
+Bernardo,TSG Hoffenheim,Full back,31,0.35,0.2,-0.16,58.9,61.2,1 of 3,-0.445
+Loïs Openda,Olympique Lyonnais,Striker,26,-0.24,0.2,0.44,26.5,61.2,2 of 3,-0.114
+Leonardo Balerdi,AS Roma,Centre back,27,1.06,0.2,-0.86,89.1,61.0,1 of 3,-0.014
+Kostas Tsimikas,Liverpool FC,Full back,30,0.11,0.19,0.09,44.9,61.0,1 of 3,-0.449
+Ibrahim Maza,Bayer 04 Leverkusen,Attacking midfield,21,0.01,0.19,0.19,39.5,60.9,2 of 3,0.24
+Amine Gouiri,Olympique de Marseille,Striker,26,0.68,0.19,-0.49,76.0,60.8,2 of 3,-0.12
+Mathys Tel,Tottenham Hotspur,Winger,21,0.07,0.19,0.12,43.3,60.7,1 of 3,-0.198
+Beñat Turrientes,Real Sociedad,Central midfield,24,0.59,0.19,-0.4,71.7,60.6,1 of 3,0.113
+Abdessamad Ezzalzouli,Real Betis,Winger,25,0.51,0.18,-0.33,68.0,60.2,2 of 3,-0.207
+Neil El Aynaoui,RB Leipzig,Central midfield,25,0.5,0.18,-0.32,67.5,60.2,2 of 3,0.105
+Karim Dermane,Troyes,Winger,22,-0.33,0.18,0.5,23.5,60.0,2 of 2,-0.212
+Igor Matanović,SC Freiburg,Striker,23,0.46,0.17,-0.28,65.7,59.9,2 of 2,-0.137
+Sander Berge,Fulham,Defensive midfield,28,0.5,0.17,-0.33,68.0,59.9,1 of 3,0.295
+Ousmane Camara,Angers,Centre back,23,-0.53,0.17,0.7,15.6,59.9,3 of 3,-0.035
+Andrés Castrin,Sevilla,Centre back,23,0.2,0.17,-0.03,51.7,59.9,2 of 2,-0.035
+Benjamin Pavard,Inter,Centre back,30,0.72,0.17,-0.55,78.4,59.8,1 of 3,-0.036
+Joško Gvardiol,Manchester City,Centre back,24,0.91,0.17,-0.73,85.4,59.8,2 of 3,-0.037
+Michel Diaz,Troyes,Centre back,23,-0.45,0.17,0.62,18.5,59.7,2 of 2,-0.038
+Vitaly Janelt,Brentford,Defensive midfield,28,0.26,0.17,-0.09,55.3,59.7,1 of 3,0.291
+Óscar Mingueza,Crystal Palace,Full back,27,0.0,0.17,0.17,40.1,59.7,2 of 3,-0.473
+Daniel Ballard,Sunderland,Centre back,27,-0.19,0.17,0.36,30.1,59.7,2 of 3,-0.039
+Carlos Soler,Real Sociedad,Central midfield,29,0.48,0.17,-0.31,67.0,59.6,0 of 3,0.095
+Djibril Sow,Genoa,Central midfield,29,0.16,0.17,0.01,49.6,59.6,2 of 3,0.094
+Emiliano Buendía,Aston Villa,Winger,29,0.52,0.17,-0.35,69.3,59.6,2 of 3,-0.219
+Marcos Llorente,Atlético Madrid,Full back,31,0.8,0.17,-0.63,81.8,59.4,1 of 3,-0.478
+Jhon Lucumí,Juventus,Centre back,28,0.38,0.17,-0.22,62.4,59.4,1 of 3,-0.044
+Florian Sotoca,RC Lens,Striker,36,0.31,0.16,-0.15,58.4,59.3,2 of 3,-0.147
+Abdoul Ouattara,Ipswich Town,Full back,21,-0.09,0.16,0.26,35.6,59.3,2 of 3,-0.479
+Ola Aina,Nottingham Forest,Full back,30,-0.19,0.16,0.36,30.4,59.3,2 of 3,-0.479
+Noahkai Banks,FC Augsburg,Centre back,20,-0.53,0.16,0.7,15.9,59.3,3 of 3,-0.045
+Hennes Behrens,FC Augsburg,Full back,21,-0.19,0.16,0.35,30.5,59.3,2 of 2,-0.48
+Carlos Augusto,Inter,Winger,27,0.72,0.16,-0.56,79.0,59.2,1 of 3,-0.226
+Boubacar Kamara,Aston Villa,Defensive midfield,27,0.42,0.16,-0.26,64.5,59.1,2 of 3,0.281
+Henrikh Mkhitaryan,Inter,Central midfield,37,0.67,0.16,-0.52,77.0,59.0,1 of 3,0.084
+Leon Avdullahu,TSG Hoffenheim,Defensive midfield,22,0.06,0.16,0.1,44.3,59.0,2 of 3,0.279
+José Luis Gayà,Valencia,Full back,31,-0.03,0.16,0.19,39.5,58.9,2 of 3,-0.486
+Carlens Arcus,Angers,Full back,30,-0.16,0.16,0.32,32.3,58.9,2 of 3,-0.486
+Dango Ouattara,Brentford,Winger,24,0.04,0.16,0.12,43.4,58.9,3 of 3,-0.231
+Chidera Ejuke,Sevilla,Winger,28,0.05,0.16,0.11,44.0,58.9,2 of 3,-0.231
+Nuno Tavares,Lazio,Full back,26,0.28,0.16,-0.12,57.0,58.9,1 of 3,-0.487
+Alexsandro Amorim,Genoa,Central midfield,21,-0.09,0.16,0.25,36.0,58.8,2 of 2,0.081
+Mohammed Kudus,Tottenham Hotspur,Winger,26,-0.24,0.15,0.39,28.7,58.8,2 of 3,-0.233
+Sofiane Diop,OGC Nice,Winger,26,0.29,0.15,-0.14,58.0,58.6,2 of 3,-0.236
+Cucho Hernández,Real Betis,Striker,27,0.33,0.15,-0.18,60.3,58.6,2 of 3,-0.16
+Scott McTominay,SSC Napoli,Central midfield,30,0.48,0.15,-0.33,68.4,58.6,1 of 3,0.076
+Rahim Alhassane,Bologna,Full back,24,-0.08,0.15,0.23,36.9,58.6,3 of 3,-0.493
+Gautier Lloris,Stade Brestois,Centre back,31,0.14,0.15,0.01,49.1,58.5,2 of 3,-0.059
+Alexander Isak,Liverpool FC,Striker,27,0.1,0.15,0.04,47.4,58.4,1 of 3,-0.164
+Sebastiano Esposito,Sassuolo,Striker,24,-0.04,0.15,0.19,39.2,58.4,3 of 3,-0.164
+Hiroki Itō,FC Bayern München,Full back,27,1.53,0.15,-1.38,97.6,58.4,1 of 3,-0.496
+Willian Pacho,Paris Saint-Germain,Centre back,25,1.44,0.15,-1.29,96.8,58.4,2 of 3,-0.062
+Aaron Wan-Bissaka,Aston Villa,Full back,29,0.5,0.15,-0.35,69.3,58.3,2 of 3,-0.498
+Youssef Enriquez,Deportivo Alavés,Full back,21,-0.91,0.14,1.05,6.6,58.2,2 of 2,-0.499
+Mamadou Sarr,Real Sociedad,Centre back,21,-0.11,0.14,0.26,35.6,58.2,1 of 3,-0.065
+Albert Guðmundsson,Fiorentina,Striker,29,-0.19,0.14,0.33,31.7,58.0,2 of 3,-0.171
+Tyrique George,Everton,Winger,20,-0.58,0.14,0.72,15.0,58.0,2 of 2,-0.248
+Christian Kofane,Bayer 04 Leverkusen,Striker,20,-0.11,0.14,0.25,36.0,57.9,1 of 2,-0.172
+David Raum,RB Leipzig,Full back,28,0.7,0.14,-0.56,78.9,57.9,0 of 3,-0.505
+Xaver Schlager,Nottingham Forest,Central midfield,29,-0.23,0.14,0.37,29.8,57.8,2 of 3,0.063
+Mandela Keita,Parma,Defensive midfield,24,-0.59,0.14,0.72,14.9,57.8,3 of 3,0.257
+William Saliba,Arsenal,Centre back,25,0.95,0.14,-0.81,87.8,57.7,2 of 3,-0.074
+Arthur Theate,Bologna,Centre back,26,-0.31,0.14,0.45,26.0,57.7,3 of 3,-0.074
+Tyler Adams,Bournemouth,Defensive midfield,27,0.1,0.13,0.03,48.2,57.6,2 of 3,0.254
+Oussama El Azzouzi,Bologna,Defensive midfield,25,-0.16,0.13,0.29,34.0,57.4,3 of 3,0.251
+Stephan El Shaarawy,Genoa,Winger,34,0.16,0.13,-0.03,51.9,57.4,2 of 3,-0.258
+Bernardo Silva,Real Madrid,Attacking midfield,32,0.46,0.13,-0.33,68.0,57.4,1 of 3,0.177
+Chrislain Matsima,FC Augsburg,Centre back,24,0.41,0.13,-0.28,65.8,57.3,3 of 3,-0.081
+Lucas Bergvall,Tottenham Hotspur,Central midfield,20,-0.39,0.13,0.52,22.9,57.3,2 of 3,0.053
+Leif Davis,Ipswich Town,Full back,26,-0.34,0.13,0.47,25.3,57.3,3 of 3,-0.516
+David Alaba,Udinese,Centre back,34,0.02,0.13,0.1,44.1,57.2,2 of 3,-0.083
+Maxime López,Paris FC,Defensive midfield,29,0.47,0.13,-0.34,68.7,57.2,1 of 3,0.246
+Joelinton,Newcastle United,Central midfield,30,0.06,0.12,0.07,46.2,57.1,2 of 3,0.049
+Ferran Torres,Paris Saint-Germain,Striker,26,0.47,0.12,-0.35,69.4,56.9,2 of 3,-0.191
+Diego Llorente,Real Betis,Centre back,33,0.87,0.12,-0.75,86.0,56.8,1 of 3,-0.09
+Jon Aramburu,Real Sociedad,Full back,24,0.28,0.12,-0.17,59.4,56.8,2 of 3,-0.525
+Alieu Fadera,Cagliari,Winger,25,-0.01,0.12,0.13,42.8,56.7,3 of 3,-0.271
+Oliver McBurnie,Hull City,Striker,30,-0.39,0.12,0.51,23.3,56.7,2 of 3,-0.195
+Niclas Füllkrug,SV Werder Bremen,Striker,33,0.13,0.11,-0.02,51.1,56.5,1 of 3,-0.197
+Ivan Smolčić,Como,Full back,26,0.75,0.11,-0.64,82.1,56.5,2 of 3,-0.53
+Fábio Vieira,Hamburger SV,Central midfield,26,-0.09,0.11,0.2,38.6,56.4,3 of 3,0.037
+Finn Jeltsch,VfB Stuttgart,Centre back,20,-0.13,0.11,0.24,36.3,56.4,2 of 3,-0.098
+Oumar Solet,Udinese,Centre back,26,-0.1,0.11,0.21,38.1,56.3,3 of 3,-0.099
+Guéla Doué,RC Strasbourg,Centre back,24,-0.01,0.11,0.12,43.3,56.3,1 of 3,-0.099
+Iliman Ndiaye,Manchester City,Winger,26,0.38,0.11,-0.27,65.1,56.2,2 of 3,-0.279
+Facundo Buonanotte,Elche,Winger,21,-0.37,0.11,0.47,24.8,56.1,2 of 3,-0.28
+Marvin Friedrich,1. FC Union Berlin,Centre back,31,-0.27,0.11,0.38,29.4,56.1,2 of 3,-0.102
+Cristian Volpato,Sassuolo,Winger,23,0.11,0.11,0.0,50.1,56.1,2 of 3,-0.281
+Yukinari Sugawara,Cagliari,Full back,26,-0.71,0.1,0.81,12.1,56.0,3 of 3,-0.539
+Rodrigo Riquelme,Real Betis,Winger,26,-0.45,0.1,0.56,21.2,55.9,3 of 3,-0.284
+Martial Godo,RC Strasbourg,Winger,23,0.19,0.1,-0.08,54.7,55.9,1 of 2,-0.284
+Giorgio Scalvini,Atalanta,Centre back,23,0.13,0.1,-0.02,51.3,55.9,2 of 3,-0.106
+Gustav Isaksen,Lazio,Winger,25,0.34,0.1,-0.24,63.5,55.9,2 of 3,-0.285
+Matteo Ruggeri,Aston Villa,Full back,24,0.17,0.1,-0.06,53.6,55.9,3 of 3,-0.541
+Vitaliy Mykolenko,Everton,Full back,27,0.24,0.1,-0.14,57.9,55.9,2 of 3,-0.541
+Ayyoub Bouaddi,Manchester City,Central midfield,19,-0.19,0.1,0.29,33.9,55.8,1 of 3,0.027
+Yangel Herrera,Real Sociedad,Central midfield,28,-0.26,0.1,0.36,30.4,55.8,1 of 3,0.026
+Giuliano Simeone,Atlético Madrid,Winger,24,0.27,0.1,-0.17,59.7,55.8,2 of 3,-0.287
+Anthony Gordon,FC Barcelona,Winger,25,0.23,0.1,-0.13,57.6,55.8,2 of 3,-0.287
+Hugo Rincón,Athletic Club,Full back,23,0.02,0.1,0.08,45.7,55.5,1 of 2,-0.548
+Juan Jesus,Venezia,Centre back,35,-0.02,0.1,0.11,43.5,55.4,2 of 3,-0.114
+James Justin,Leeds United,Full back,28,0.11,0.09,-0.01,50.6,55.4,2 of 3,-0.549
+Morten Frendrup,Genoa,Central midfield,25,-0.31,0.09,0.4,28.1,55.3,2 of 3,0.018
+Evanilson,Bournemouth,Striker,27,0.21,0.09,-0.12,56.6,55.3,2 of 3,-0.219
+Jules Koundé,FC Barcelona,Full back,28,1.62,0.09,-1.52,98.6,55.3,1 of 3,-0.551
+Raoul Bellanova,Atalanta,Winger,26,-0.12,0.09,0.21,38.1,55.2,3 of 3,-0.296
+Afonso Moreira,Bayer 04 Leverkusen,Winger,21,0.25,0.09,-0.15,58.8,55.2,1 of 2,-0.297
+Serhou Guirassy,Borussia Dortmund,Striker,30,-0.04,0.09,0.13,42.7,55.2,1 of 3,-0.221
+Keane Lewis-Potter,Brentford,Full back,25,-0.12,0.09,0.21,38.1,55.2,3 of 3,-0.553
+Bradley Locko,Stade Brestois,Full back,24,-0.83,0.09,0.91,9.5,55.1,3 of 3,-0.554
+Neco Williams,Nottingham Forest,Full back,25,0.1,0.09,-0.01,50.7,55.1,3 of 3,-0.555
+Javi Morcillo,Elche,Central midfield,20,-0.19,0.09,0.28,34.5,55.0,1 of 2,0.012
+Armand Laurienté,Sassuolo,Winger,28,0.12,0.09,-0.03,51.9,55.0,2 of 3,-0.301
+Dan Ndoye,Nottingham Forest,Winger,26,0.14,0.09,-0.06,53.4,54.9,3 of 3,-0.302
+Jacob Murphy,Newcastle United,Winger,31,0.34,0.09,-0.26,64.4,54.9,2 of 3,-0.302
+Marc Bernal,FC Barcelona,Defensive midfield,19,1.14,0.08,-1.06,93.5,54.8,1 of 2,0.205
+Edmond Tapsoba,Bayer 04 Leverkusen,Centre back,27,0.57,0.08,-0.49,75.7,54.8,1 of 3,-0.125
+Junior Messias,Genoa,Winger,35,0.49,0.08,-0.41,72.2,54.8,1 of 3,-0.304
+Peque Fernández,Sevilla,Striker,24,0.33,0.08,-0.25,63.9,54.7,3 of 3,-0.23
+Redouane Halhal,Venezia,Centre back,23,0.04,0.08,0.04,47.5,54.6,2 of 2,-0.129
+Aaron Hickey,Brentford,Full back,24,-0.09,0.08,0.17,40.4,54.4,3 of 3,-0.567
+Conor Gallagher,Tottenham Hotspur,Central midfield,26,-0.17,0.07,0.24,36.6,54.1,2 of 3,-0.003
+Lazar Samardžić,Atalanta,Attacking midfield,24,-0.44,0.07,0.51,23.3,54.0,2 of 3,0.118
+Mohamed Abdelmonem,OGC Nice,Centre back,27,0.31,0.07,-0.24,63.4,53.9,1 of 3,-0.141
+Miloš Kerkez,Liverpool FC,Full back,23,0.41,0.07,-0.34,68.7,53.9,1 of 3,-0.576
+Yoel Lago,Celta Vigo,Centre back,22,-0.37,0.07,0.44,26.6,53.9,3 of 3,-0.142
+Lucas Vázquez,Bayer 04 Leverkusen,Full back,35,0.79,0.07,-0.73,85.2,53.8,1 of 3,-0.577
+Ilaix Moriba,Celta Vigo,Central midfield,23,-0.13,0.07,0.2,38.8,53.8,3 of 3,-0.009
+Antonino Gallo,Lecce,Full back,26,-0.81,0.06,0.88,10.4,53.7,3 of 3,-0.579
+Diego Gómez,Brighton & Hove Albion,Winger,23,0.19,0.06,-0.13,57.4,53.5,2 of 3,-0.326
+Antonee Robinson,Fulham,Full back,29,0.55,0.06,-0.49,75.7,53.5,1 of 3,-0.582
+Senny Mayulu,Paris Saint-Germain,Central midfield,20,-0.12,0.06,0.18,39.9,53.5,2 of 3,-0.014
+Dara O'Shea,Ipswich Town,Centre back,27,-0.18,0.06,0.24,36.7,53.4,2 of 3,-0.15
+Saša Lukić,Ipswich Town,Defensive midfield,30,-0.04,0.06,0.1,44.6,53.4,2 of 3,0.179
+Sinaly Diomandé,AJ Auxerre,Centre back,25,-0.72,0.06,0.78,13.2,53.3,3 of 3,-0.152
+Mikkel Damsgaard,Brentford,Attacking midfield,26,-0.2,0.06,0.26,35.6,53.2,2 of 3,0.104
+Michael Keane,Everton,Centre back,33,0.28,0.06,-0.23,62.7,53.2,1 of 3,-0.153
+Edu Expósito,Espanyol,Central midfield,30,0.06,0.06,0.0,50.2,53.2,2 of 3,-0.019
+Williot Swedberg,Celta Vigo,Winger,22,-0.17,0.05,0.22,37.6,53.1,2 of 3,-0.333
+Carlos Álvarez,Levante UD,Winger,23,-0.02,0.05,0.08,45.6,53.1,3 of 3,-0.334
+Matías Fernández-Pardo,Newcastle United,Winger,21,-0.27,0.05,0.33,32.1,53.0,3 of 3,-0.335
+Fran García,Real Betis,Full back,27,0.47,0.05,-0.42,72.6,53.0,2 of 3,-0.591
+Valentín Gómez,Real Betis,Centre back,23,0.24,0.05,-0.19,60.6,53.0,2 of 2,-0.157
+Federico Bernardeschi,Bologna,Winger,32,0.59,0.05,-0.54,77.8,53.0,1 of 2,-0.336
+Devyne Rensch,AS Roma,Winger,23,0.24,0.05,-0.19,60.8,53.0,1 of 2,-0.336
+Brajan Gruda,RB Leipzig,Attacking midfield,22,0.23,0.05,-0.18,60.2,52.9,1 of 3,0.098
+Karim Adeyemi,FC Barcelona,Striker,24,-0.03,0.05,0.08,45.7,52.9,1 of 3,-0.262
+Nayef Aguerd,Olympique de Marseille,Centre back,30,1.17,0.05,-1.12,94.6,52.7,1 of 3,-0.162
+Jamal Musiala,FC Bayern München,Attacking midfield,23,-0.23,0.05,0.28,34.6,52.7,2 of 3,0.094
+Nathan Ngoy,LOSC Lille,Centre back,23,0.19,0.05,-0.14,58.1,52.6,3 of 3,-0.164
+Rayan,Bournemouth,Winger,20,-0.37,0.04,0.42,27.5,52.6,2 of 2,-0.343
+Ignace Van der Brempt,Sassuolo,Full back,24,-0.42,0.04,0.47,25.2,52.6,3 of 3,-0.599
+Luka Sučić,Real Sociedad,Central midfield,24,-0.13,0.04,0.17,40.5,52.4,2 of 3,-0.033
+Félix Correia,Sevilla,Winger,25,-0.13,0.04,0.16,40.8,52.2,3 of 3,-0.35
+Ante Budimir,Osasuna,Striker,35,0.15,0.04,-0.11,56.4,52.2,2 of 3,-0.274
+Marvin Senaya,AJ Auxerre,Full back,25,-0.69,0.04,0.73,14.7,52.2,3 of 3,-0.606
+Florian Lejeune,Rayo Vallecano,Centre back,35,0.41,0.04,-0.37,70.4,52.1,1 of 3,-0.172
+Sergio Camello,Rayo Vallecano,Striker,25,0.32,0.04,-0.28,65.6,52.1,2 of 3,-0.275
+Nabil Bentaleb,LOSC Lille,Defensive midfield,32,0.17,0.04,-0.13,57.6,52.1,2 of 3,0.157
+Taylor Harwood-Bellis,Aston Villa,Centre back,24,-0.13,0.04,0.17,40.6,52.0,3 of 3,-0.174
+Nacho Pérez,Levante UD,Full back,18,-0.76,0.03,0.79,12.9,51.9,2 of 2,-0.61
+Adrià Altimira,Deportivo de A Coruña,Full back,25,-0.39,0.03,0.43,27.0,51.9,3 of 3,-0.61
+Eray Cömert,Torino,Centre back,28,-0.25,0.03,0.28,34.4,51.8,2 of 3,-0.178
+Chris Führich,VfB Stuttgart,Winger,28,0.23,0.03,-0.2,61.4,51.7,0 of 3,-0.359
+Pervis Estupiñán,AC Milan,Full back,28,0.45,0.03,-0.42,72.9,51.6,1 of 3,-0.615
+Alidu Seidu,OGC Nice,Centre back,26,0.29,0.03,-0.26,64.5,51.6,2 of 3,-0.182
+Ainsley Maitland-Niles,Everton,Full back,29,0.07,0.03,-0.04,52.4,51.5,2 of 3,-0.618
+Malick Fofana,Sunderland,Winger,21,-0.34,0.02,0.36,30.1,51.4,3 of 3,-0.364
+Trai Hume,Sunderland,Full back,24,-0.46,0.02,0.48,24.5,51.4,3 of 3,-0.62
+Melvin Bard,Leeds United,Full back,26,-0.18,0.02,0.2,38.5,51.3,3 of 3,-0.621
+Arnaud Nordin,Stade Rennais,Winger,28,-0.44,0.02,0.46,25.3,51.2,1 of 3,-0.367
+Keinan Davis,Udinese,Striker,28,0.11,0.02,-0.09,55.2,51.2,2 of 3,-0.291
+Ilya Zabarnyi,Paris Saint-Germain,Centre back,24,1.1,0.02,-1.08,93.9,51.1,1 of 3,-0.191
+Luca Jaquez,VfB Stuttgart,Centre back,23,0.34,0.02,-0.32,67.9,50.9,1 of 2,-0.193
+Jon Pacheco,Real Sociedad,Centre back,25,0.21,0.02,-0.19,60.7,50.9,1 of 3,-0.194
+Iñigo Ruiz de Galarreta,Athletic Club,Central midfield,33,0.45,0.01,-0.44,73.4,50.9,1 of 3,-0.06
+Tim Iroegbunam,Hull City,Defensive midfield,23,-0.99,0.01,1.01,7.5,50.8,3 of 3,0.135
+Timothy Castagne,Fulham,Full back,31,0.41,0.01,-0.4,71.4,50.8,1 of 3,-0.629
+Fisnik Asllani,TSG Hoffenheim,Striker,24,-0.02,0.01,0.03,48.1,50.7,2 of 3,-0.299
+Marin Pongračić,Fiorentina,Centre back,29,-0.41,0.01,0.42,27.2,50.7,2 of 3,-0.198
+John McGinn,Aston Villa,Central midfield,32,0.05,0.01,-0.04,52.5,50.6,2 of 3,-0.064
+Diego Moreira,AC Milan,Winger,22,0.01,0.01,-0.01,50.3,50.6,1 of 3,-0.378
+Montassar Talbi,Lorient,Centre back,28,-0.05,0.01,0.06,46.5,50.5,2 of 3,-0.2
+CJ Egan-Riley,Olympique de Marseille,Centre back,23,0.58,0.01,-0.57,79.5,50.5,1 of 2,-0.201
+James McAtee,Nottingham Forest,Winger,24,0.49,0.01,-0.48,75.6,50.4,2 of 3,-0.381
+Adrien Truffert,Bournemouth,Full back,25,0.34,0.0,-0.34,68.6,50.3,3 of 3,-0.639
+Sam Beukema,SSC Napoli,Centre back,28,0.14,0.0,-0.13,57.6,50.3,1 of 3,-0.205
+Davide Bartesaghi,AC Milan,Winger,20,-0.63,0.0,0.64,18.1,50.1,2 of 3,-0.386
+Florentino Luís,Ipswich Town,Defensive midfield,27,-0.25,0.0,0.25,35.9,50.1,2 of 3,0.122
+Ibrahim Sangaré,Nottingham Forest,Defensive midfield,29,0.12,0.0,-0.12,56.6,50.0,2 of 3,0.121
+Pierre Kalulu,Juventus,Centre back,26,-0.17,0.0,0.17,40.6,50.0,2 of 3,-0.21
+Tyrone Mings,Aston Villa,Centre back,33,0.25,0.0,-0.26,64.3,50.0,2 of 3,-0.21
+Mikey Moore,1. FC Köln,Winger,19,-0.85,0.0,0.85,11.1,49.9,2 of 2,-0.39
+Noah Sadiki,Sunderland,Central midfield,22,-0.46,0.0,0.46,25.7,49.8,3 of 3,-0.078
+Antoine Semenyo,Manchester City,Winger,26,0.13,0.0,-0.13,57.3,49.8,2 of 3,-0.391
+Assane Diao,Como,Winger,21,0.13,0.0,-0.13,57.4,49.8,1 of 3,-0.392
+Adam Wharton,Crystal Palace,Defensive midfield,22,-0.7,0.0,0.69,16.1,49.8,3 of 3,0.116
+Dwight McNeil,Crystal Palace,Winger,27,-0.74,-0.01,0.73,14.7,49.7,2 of 3,-0.393
+Achraf Hakimi,Paris Saint-Germain,Full back,28,0.86,-0.01,-0.87,89.3,49.7,1 of 3,-0.649
+Nnamdi Collins,Eintracht Frankfurt,Centre back,22,-0.5,-0.01,0.49,24.0,49.7,1 of 3,-0.215
+Farès Ghedjemis,Frosinone,Winger,24,-0.06,-0.01,0.06,46.7,49.7,2 of 2,-0.394
+Youssouf Ndayishimiye,OGC Nice,Centre back,28,0.04,-0.01,-0.05,52.7,49.6,1 of 3,-0.216
+Corrie Ndaba,Lecce,Full back,26,-0.69,-0.01,0.68,16.6,49.6,2 of 2,-0.651
+Valentin Rosier,Osasuna,Full back,30,-0.1,-0.01,0.1,44.6,49.5,2 of 3,-0.652
+Natan,Real Betis,Centre back,25,-0.05,-0.01,0.04,47.7,49.3,3 of 3,-0.221
+Mikel Merino,Arsenal,Central midfield,30,-0.05,-0.01,0.04,47.8,49.3,1 of 3,-0.087
+Alexis Saelemaekers,AC Milan,Winger,27,0.5,-0.01,-0.51,76.8,49.3,1 of 3,-0.4
+Kiernan Dewsbury-Hall,Everton,Attacking midfield,28,0.1,-0.01,-0.11,56.3,49.2,2 of 3,0.034
+Gorka Guruzeta,Athletic Club,Striker,30,-0.39,-0.02,0.37,29.8,49.1,1 of 3,-0.328
+Eli Junior Kroupi,Bournemouth,Attacking midfield,20,-0.37,-0.02,0.35,30.8,48.8,3 of 3,0.027
+Evann Guessand,Crystal Palace,Winger,25,-0.17,-0.02,0.15,41.4,48.8,3 of 3,-0.409
+Nicolai Remberg,Hamburger SV,Defensive midfield,26,-0.16,-0.02,0.14,42.1,48.8,3 of 3,0.099
+Kiko Femenía,Getafe,Full back,35,-0.5,-0.02,0.48,24.7,48.7,2 of 3,-0.666
+Calvin Bassey,Fulham,Centre back,26,0.28,-0.02,-0.3,66.5,48.7,2 of 3,-0.232
+Nahuel Tenaglia,Deportivo Alavés,Full back,30,-0.18,-0.02,0.16,40.9,48.7,2 of 3,-0.667
+Hugo Bolin,Borussia M'gladbach,Winger,23,-0.11,-0.03,0.08,45.4,48.6,2 of 2,-0.413
+Ademola Lookman,Atlético Madrid,Striker,29,-0.19,-0.03,0.16,40.7,48.6,1 of 3,-0.337
+Jean-Clair Todibo,RC Lens,Centre back,26,-0.43,-0.03,0.4,28.2,48.5,3 of 3,-0.235
+Daichi Kamada,Crystal Palace,Attacking midfield,30,-0.11,-0.03,0.08,45.5,48.4,2 of 3,0.02
+Radu Drăguşin,Fiorentina,Centre back,24,-0.62,-0.03,0.59,20.0,48.4,3 of 3,-0.238
+João Gomes,Aston Villa,Central midfield,25,-0.12,-0.03,0.09,44.7,48.2,2 of 3,-0.106
+Issa Soumaré,Stade Rennais,Winger,26,0.18,-0.03,-0.21,62.0,48.2,2 of 3,-0.419
+Arsène Kouassi,Lorient,Winger,22,-0.37,-0.03,0.34,31.3,48.1,3 of 3,-0.421
+Yann Bisseck,Inter,Centre back,26,0.56,-0.04,-0.6,80.5,47.9,2 of 3,-0.246
+Aurèle Amenda,Coventry City,Centre back,23,0.47,-0.04,-0.5,76.5,47.9,2 of 2,-0.247
+Ivan Ilić,Lecce,Central midfield,25,-0.89,-0.04,0.85,11.2,47.8,3 of 3,-0.113
+Igor Jesus,Nottingham Forest,Striker,25,-0.04,-0.04,0.0,50.1,47.8,2 of 2,-0.35
+Javi Galán,Celta Vigo,Full back,32,0.08,-0.04,-0.12,56.9,47.8,2 of 3,-0.683
+Borna Sosa,1. FC Köln,Winger,28,-0.12,-0.04,0.08,45.4,47.7,2 of 3,-0.428
+Lucien Agoumé,Sevilla,Defensive midfield,24,-0.41,-0.04,0.37,29.7,47.6,3 of 3,0.078
+Atakan Karazor,VfB Stuttgart,Defensive midfield,30,0.07,-0.04,-0.11,56.4,47.6,1 of 3,0.078
+Omar El Hilali,Espanyol,Full back,23,-0.05,-0.04,0.01,49.6,47.6,3 of 3,-0.686
+Anton Stach,Leeds United,Defensive midfield,28,-0.22,-0.04,0.17,40.1,47.5,2 of 3,0.076
+Maghnes Akliouche,Paris Saint-Germain,Winger,24,0.26,-0.05,-0.3,66.7,47.4,2 of 3,-0.433
+Michael Gregoritsch,FC Augsburg,Striker,32,0.1,-0.05,-0.14,58.0,47.4,2 of 3,-0.357
+Duván Zapata,Torino,Striker,35,-0.41,-0.05,0.36,30.4,47.4,2 of 3,-0.358
+Ramy Bensebaini,Borussia Dortmund,Centre back,31,0.37,-0.05,-0.42,72.4,47.3,1 of 3,-0.256
+Jaka Bijol,Leeds United,Centre back,27,0.18,-0.05,-0.23,62.9,47.3,2 of 3,-0.257
+Aimar Oroz,Osasuna,Attacking midfield,25,-0.06,-0.05,0.01,49.5,47.1,3 of 3,-0.003
+Aron Dønnum,Toulouse,Winger,28,0.38,-0.05,-0.43,73.0,47.1,2 of 3,-0.439
+Gonçalo Guedes,Real Sociedad,Winger,30,-0.05,-0.05,0.0,50.0,47.0,1 of 3,-0.441
+Lewis Cook,Bournemouth,Defensive midfield,29,0.35,-0.05,-0.41,72.1,47.0,1 of 3,0.067
+Junior Firpo,Real Betis,Full back,30,0.73,-0.05,-0.78,86.8,46.9,2 of 3,-0.698
+Robert Andrich,Bayer 04 Leverkusen,Centre back,32,0.31,-0.05,-0.36,69.8,46.9,1 of 3,-0.264
+Ilario Monterisi,Frosinone,Centre back,25,-1.18,-0.05,1.13,5.3,46.9,3 of 3,-0.264
+Marc Bartra,Real Betis,Centre back,35,0.25,-0.05,-0.31,67.0,46.9,2 of 3,-0.264
+Arijon Ibrahimović,FC Augsburg,Winger,21,-0.43,-0.06,0.37,29.7,46.8,2 of 3,-0.444
+Miro Muheim,Hamburger SV,Winger,28,-0.09,-0.06,0.03,48.4,46.8,2 of 3,-0.444
+Ansu Fati,AS Monaco,Winger,24,-0.09,-0.06,0.04,47.9,46.7,3 of 3,-0.445
+Nico Williams,Athletic Club,Winger,24,-0.11,-0.06,0.06,46.8,46.7,2 of 3,-0.445
+Zachary Athekame,Olympique Lyonnais,Full back,22,-0.11,-0.06,0.06,46.8,46.7,1 of 2,-0.701
+Piero Hincapié,Arsenal,Centre back,24,0.73,-0.06,-0.79,87.0,46.7,2 of 3,-0.267
+Harvey Barnes,Newcastle United,Winger,29,0.04,-0.06,-0.1,55.7,46.7,2 of 3,-0.446
+Matty Cash,Aston Villa,Full back,29,0.06,-0.06,-0.12,56.7,46.7,2 of 3,-0.702
+Shea Charles,Fulham,Defensive midfield,23,0.46,-0.06,-0.52,77.1,46.6,1 of 2,0.061
+Thomas Meunier,Sunderland,Full back,35,-0.1,-0.06,0.04,47.6,46.5,2 of 3,-0.705
+Murillo,Nottingham Forest,Centre back,24,-0.01,-0.06,-0.06,53.1,46.5,3 of 3,-0.271
+Micky van de Ven,Tottenham Hotspur,Centre back,25,0.23,-0.06,-0.29,66.1,46.5,1 of 3,-0.271
+Ángel Pérez,Deportivo Alavés,Winger,24,-0.21,-0.06,0.15,41.7,46.4,2 of 2,-0.451
+Vincenzo Grifo,SC Freiburg,Winger,33,0.18,-0.06,-0.24,63.7,46.4,2 of 3,-0.451
+Yeray Álvarez,Athletic Club,Centre back,31,0.42,-0.06,-0.49,75.7,46.4,1 of 3,-0.273
+Jonathan David,Atlético Madrid,Striker,26,-0.51,-0.07,0.45,26.0,46.3,2 of 3,-0.377
+Axel Witsel,OGC Nice,Defensive midfield,37,0.26,-0.07,-0.33,68.0,46.2,1 of 3,0.053
+Johnny Cardoso,Atlético Madrid,Defensive midfield,25,0.11,-0.07,-0.18,60.1,46.2,2 of 3,0.053
+Samuel Amo-Ameyaw,RC Strasbourg,Winger,20,-0.54,-0.07,0.46,25.4,45.8,2 of 3,-0.461
+Angel Gomes,Olympique de Marseille,Attacking midfield,26,-0.32,-0.07,0.25,36.2,45.8,2 of 3,-0.027
+Marquinhos,Paris Saint-Germain,Centre back,32,1.36,-0.07,-1.44,98.0,45.7,1 of 3,-0.284
+Olivier Boscagli,Brighton & Hove Albion,Centre back,29,1.03,-0.07,-1.1,94.3,45.7,0 of 2,-0.284
+Victor Lindelöf,Aston Villa,Centre back,32,0.02,-0.08,-0.09,55.3,45.7,2 of 3,-0.285
+David Brooks,Bournemouth,Winger,29,0.24,-0.08,-0.31,67.4,45.7,1 of 3,-0.464
+Ludovic Blas,Stade Rennais,Winger,28,0.05,-0.08,-0.12,57.1,45.7,1 of 3,-0.464
+Moise Kean,Como,Striker,26,0.05,-0.08,-0.13,57.2,45.6,2 of 3,-0.389
+Maroan Sannadi,Athletic Club,Striker,25,-0.25,-0.08,0.18,40.1,45.5,2 of 3,-0.39
+Warmed Omari,Hamburger SV,Centre back,26,-1.19,-0.08,1.11,5.5,45.5,3 of 3,-0.288
+Folarin Balogun,AS Monaco,Striker,25,0.06,-0.08,-0.14,58.0,45.4,3 of 3,-0.392
+Rubén García,Osasuna,Winger,33,0.07,-0.08,-0.15,58.5,45.4,2 of 3,-0.469
+Santi Comesaña,Villarreal,Central midfield,30,0.03,-0.08,-0.11,56.3,45.3,1 of 3,-0.157
+Iván Romero,Levante UD,Striker,25,-0.24,-0.08,0.16,41.1,45.3,3 of 3,-0.394
+Adrián de la Fuente,Levante UD,Centre back,27,-0.19,-0.08,0.11,43.8,45.3,1 of 3,-0.292
+Emerson,Olympique de Marseille,Full back,32,0.56,-0.08,-0.65,82.3,45.2,0 of 3,-0.727
+Hamed Junior Traoré,Genoa,Winger,26,-0.4,-0.09,0.31,32.7,45.1,3 of 3,-0.473
+Lassine Sinayoko,Paris FC,Striker,27,0.16,-0.09,-0.25,64.0,45.1,0 of 3,-0.398
+Mërgim Vojvoda,Udinese,Full back,31,-0.13,-0.09,0.04,47.5,45.0,2 of 3,-0.732
+Oscar Bobb,Fulham,Winger,23,0.17,-0.09,-0.26,64.4,44.9,1 of 2,-0.477
+Nikola Katić,FC Schalke 04,Centre back,30,-0.5,-0.09,0.41,27.7,44.9,1 of 2,-0.299
+Carles Aleñá,Deportivo Alavés,Winger,28,0.14,-0.09,-0.23,62.8,44.9,2 of 3,-0.478
+Ao Tanaka,Leeds United,Central midfield,28,-0.14,-0.09,0.05,47.0,44.8,1 of 2,-0.167
+Igor Thiago,Brentford,Striker,25,-0.35,-0.09,0.26,35.4,44.7,3 of 3,-0.405
+Santiago Castro,AS Roma,Striker,22,-0.25,-0.1,0.16,41.0,44.6,2 of 3,-0.407
+Aitor Ruibal,Real Betis,Full back,30,-0.14,-0.1,0.04,47.6,44.6,2 of 3,-0.739
+Ko Itakura,Borussia M'gladbach,Centre back,29,-0.92,-0.1,0.82,11.8,44.5,2 of 3,-0.306
+Otávio,Paris FC,Centre back,24,-0.06,-0.1,-0.04,52.0,44.5,2 of 3,-0.306
+Djaoui Cissé,Stade Rennais,Central midfield,22,-0.41,-0.1,0.31,32.9,44.4,2 of 3,-0.174
+Giovanni Di Lorenzo,SSC Napoli,Full back,33,-0.15,-0.1,0.05,47.0,44.3,1 of 3,-0.743
+Josh King,Fulham,Attacking midfield,19,-0.51,-0.1,0.41,27.6,44.3,2 of 3,-0.053
+Kenny Lala,Stade Brestois,Full back,35,-0.36,-0.1,0.26,35.6,44.2,2 of 3,-0.745
+Malik Tillman,Bayer 04 Leverkusen,Attacking midfield,24,-0.08,-0.1,-0.02,51.3,44.2,2 of 3,-0.055
+Toma Bašić,Venezia,Central midfield,30,0.04,-0.1,-0.14,58.3,44.1,2 of 3,-0.178
+Matteo Politano,SSC Napoli,Winger,33,-0.06,-0.1,-0.05,52.7,44.1,1 of 3,-0.492
+Matías Moreno,Venezia,Centre back,23,-0.34,-0.1,0.23,36.9,44.0,3 of 3,-0.314
+Jonathan Clauss,OGC Nice,Winger,34,0.08,-0.11,-0.18,60.3,44.0,1 of 3,-0.493
+Mahamadou Nagida,Stade Rennais,Full back,21,-0.1,-0.11,-0.01,50.6,44.0,1 of 2,-0.749
+Johan Vásquez,Genoa,Centre back,28,-0.48,-0.11,0.38,29.5,44.0,2 of 3,-0.315
+Enes Ünal,Getafe,Striker,29,-1.29,-0.11,1.19,4.5,44.0,2 of 3,-0.418
+Jordan Teze,AS Monaco,Full back,27,0.24,-0.11,-0.34,68.8,43.9,2 of 3,-0.75
+Pedro Bigas,Elche,Centre back,36,0.33,-0.11,-0.43,73.3,43.9,1 of 3,-0.316
+Strahinja Pavlović,AC Milan,Centre back,25,0.03,-0.11,-0.14,57.9,43.9,2 of 3,-0.317
+Ebenezer Akinsanmiro,Monza,Central midfield,22,-0.69,-0.11,0.58,20.1,43.8,3 of 3,-0.183
+Jamie Leweling,VfB Stuttgart,Winger,25,-0.07,-0.11,-0.04,52.3,43.8,2 of 3,-0.496
+Cyril Ngonge,Monza,Winger,26,-0.37,-0.11,0.26,35.2,43.8,3 of 3,-0.496
+Rasmus Nicolaisen,Toulouse,Centre back,29,-0.44,-0.11,0.33,31.6,43.8,2 of 3,-0.318
+Albian Hajdari,TSG Hoffenheim,Centre back,23,-0.27,-0.11,0.16,41.0,43.8,2 of 3,-0.318
+Luca Ranieri,Fiorentina,Centre back,27,-0.47,-0.11,0.36,30.4,43.8,2 of 3,-0.318
+Romain Del Castillo,Stade Brestois,Winger,30,-0.56,-0.11,0.45,26.1,43.8,2 of 3,-0.497
+Zian Flemming,Ipswich Town,Striker,28,0.02,-0.11,-0.13,57.3,43.8,1 of 2,-0.421
+Pablo Maffeo,Valencia,Full back,29,-0.19,-0.11,0.08,45.3,43.8,2 of 3,-0.753
+Unai Núñez,Espanyol,Centre back,29,-0.86,-0.11,0.75,14.2,43.6,2 of 3,-0.321
+Maxim De Cuyper,Brighton & Hove Albion,Full back,25,0.31,-0.11,-0.42,72.9,43.6,2 of 3,-0.756
+Lucas Boyé,Deportivo Alavés,Striker,30,-0.26,-0.11,0.15,41.6,43.6,2 of 3,-0.425
+Emirhan İlkhan,Torino,Defensive midfield,22,-0.46,-0.11,0.35,30.9,43.6,2 of 2,0.007
+Evan Ndicka,AS Roma,Centre back,27,0.07,-0.11,-0.19,60.5,43.5,1 of 3,-0.323
+Osame Sahraoui,LOSC Lille,Winger,25,-0.01,-0.12,-0.11,56.1,43.3,3 of 3,-0.505
+Vladimír Coufal,TSG Hoffenheim,Full back,34,0.65,-0.12,-0.77,86.6,43.3,0 of 3,-0.761
+Fikayo Tomori,AC Milan,Centre back,29,-0.06,-0.12,-0.06,53.3,43.3,1 of 3,-0.327
+Alessandro Bastoni,Inter,Centre back,27,0.62,-0.12,-0.74,85.5,43.3,1 of 3,-0.327
+Ruben Aguilar,RC Lens,Winger,33,-0.04,-0.12,-0.08,54.4,43.3,1 of 3,-0.506
+Héctor Fort,Real Sociedad,Full back,20,-0.32,-0.12,0.2,38.8,43.3,2 of 3,-0.762
+Niccolò Fortini,Torino,Winger,20,-0.76,-0.12,0.64,18.0,43.2,2 of 2,-0.507
+Anthony Elanga,Newcastle United,Winger,24,-0.06,-0.12,-0.06,53.6,43.2,3 of 3,-0.507
+Iñigo Vicente,Real Racing Club,Winger,28,0.43,-0.12,-0.55,78.4,43.2,1 of 2,-0.507
+Pierre Lees Melou,Paris FC,Defensive midfield,33,-0.01,-0.12,-0.11,56.3,43.2,1 of 3,0.001
+Antoine Hainaut,Venezia,Full back,24,-0.33,-0.12,0.21,38.1,43.2,3 of 3,-0.763
+Maxime Estève,RB Leipzig,Centre back,24,0.82,-0.12,-0.94,91.1,43.1,1 of 3,-0.331
+Yann Gboho,Coventry City,Winger,25,0.19,-0.12,-0.32,67.4,43.1,3 of 3,-0.51
+Lucas Stassin,Sevilla,Striker,22,0.11,-0.12,-0.23,63.2,43.0,3 of 3,-0.435
+Giovanni Reyna,RC Strasbourg,Winger,24,-0.22,-0.12,0.1,44.4,42.9,1 of 3,-0.512
+Alexander Prass,TSG Hoffenheim,Winger,25,0.0,-0.13,-0.13,57.3,42.8,1 of 3,-0.514
+Nick Woltemade,Juventus,Striker,24,-0.22,-0.13,0.1,44.4,42.8,2 of 3,-0.438
+Richarlison,Tottenham Hotspur,Striker,29,0.07,-0.13,-0.2,61.2,42.8,1 of 3,-0.438
+Saúl Coco,Torino,Centre back,27,-0.51,-0.13,0.38,29.2,42.7,2 of 3,-0.337
+Andrea Cambiaso,Juventus,Winger,26,-0.22,-0.13,0.09,45.0,42.7,2 of 3,-0.516
+Ragnar Ache,1. FC Köln,Striker,28,0.08,-0.13,-0.21,62.0,42.7,1 of 2,-0.44
+Gonzalo Villar,Elche,Defensive midfield,28,-0.17,-0.13,0.04,47.5,42.7,1 of 3,-0.008
+Ferrán Jutglà,Celta Vigo,Striker,27,-0.19,-0.13,0.06,46.5,42.7,2 of 3,-0.441
+Adrien Thomasson,Stade Rennais,Central midfield,33,0.1,-0.13,-0.23,62.9,42.5,1 of 3,-0.207
+Rolando Mandragora,Torino,Central midfield,29,-0.18,-0.13,0.05,47.0,42.5,2 of 3,-0.207
+Jon Gorrotxategi,Real Sociedad,Defensive midfield,24,-0.03,-0.13,-0.1,55.7,42.5,1 of 3,-0.012
+Lloyd Kelly,Juventus,Centre back,28,-0.14,-0.13,0.01,49.4,42.5,0 of 3,-0.342
+Adam Daghim,TSG Hoffenheim,Winger,21,-0.76,-0.13,0.62,18.6,42.4,1 of 2,-0.522
+Amine Harit,Olympique de Marseille,Attacking midfield,29,-0.31,-0.14,0.17,40.1,42.3,1 of 3,-0.089
+Said El Mala,1. FC Köln,Striker,20,-0.74,-0.14,0.6,19.3,42.1,2 of 2,-0.45
+Amadou Haidara,RC Lens,Central midfield,28,-0.71,-0.14,0.57,20.6,41.9,2 of 3,-0.217
+Alexis Claude-Maurice,FC Augsburg,Attacking midfield,28,-0.37,-0.14,0.23,37.1,41.9,1 of 3,-0.095
+Justin Kluivert,Bournemouth,Attacking midfield,27,0.13,-0.14,-0.27,65.2,41.9,1 of 3,-0.096
+Matthias Ginter,SC Freiburg,Centre back,32,-0.02,-0.14,-0.12,56.7,41.8,1 of 3,-0.353
+Robin Le Normand,Atlético Madrid,Centre back,30,-0.31,-0.14,0.17,40.6,41.8,0 of 3,-0.353
+Nikolas Nartey,VfB Stuttgart,Attacking midfield,26,0.15,-0.14,-0.3,66.5,41.8,1 of 3,-0.097
+Jeremie Frimpong,Liverpool FC,Winger,26,-0.52,-0.15,0.37,29.7,41.8,2 of 3,-0.533
+Wesley,AS Roma,Winger,23,-0.14,-0.15,-0.01,50.4,41.8,2 of 3,-0.533
+Dan Burn,Newcastle United,Centre back,34,-0.18,-0.15,0.03,48.1,41.7,2 of 3,-0.355
+Daniel Muñoz,Nottingham Forest,Winger,30,-0.09,-0.15,-0.06,53.3,41.7,2 of 3,-0.534
+Samuele Ricci,Como,Defensive midfield,25,0.17,-0.15,-0.32,67.6,41.6,1 of 3,-0.027
+Pablo Martínez,Málaga CF,Central midfield,28,-0.26,-0.15,0.12,43.5,41.6,1 of 2,-0.223
+Frank Anguissa,SSC Napoli,Central midfield,31,-0.26,-0.15,0.12,43.5,41.6,1 of 3,-0.223
+Jan-Niklas Beste,SC Freiburg,Winger,27,-0.43,-0.15,0.28,34.3,41.6,2 of 3,-0.536
+Antonio Rüdiger,Real Madrid,Centre back,33,0.19,-0.15,-0.34,68.9,41.6,1 of 3,-0.358
+Ian Maatsen,Aston Villa,Full back,24,-0.23,-0.15,0.08,45.4,41.5,3 of 3,-0.793
+Robin Hack,Borussia M'gladbach,Winger,28,-0.38,-0.15,0.23,37.0,41.5,2 of 3,-0.538
+Danny Welbeck,Chelsea,Striker,36,-0.09,-0.15,-0.06,53.4,41.5,1 of 3,-0.462
+João Cancelo,FC Barcelona,Full back,32,0.82,-0.15,-0.97,91.8,41.4,1 of 3,-0.796
+Oihan Sancet,Athletic Club,Attacking midfield,26,-0.41,-0.15,0.25,35.9,41.3,2 of 3,-0.106
+Ozan Kabak,TSG Hoffenheim,Centre back,26,0.28,-0.15,-0.44,73.5,41.2,1 of 3,-0.364
+Mathias Jensen,Brentford,Central midfield,30,-0.18,-0.16,0.02,48.8,41.2,2 of 3,-0.23
+Philipp Sander,Borussia M'gladbach,Centre back,28,-0.68,-0.16,0.52,22.9,41.0,2 of 3,-0.368
+Tommaso Baldanzi,Genoa,Attacking midfield,23,-0.36,-0.16,0.2,38.5,41.0,2 of 3,-0.112
+Rodrigo Mendoza,Atlético Madrid,Central midfield,21,-0.76,-0.16,0.6,19.6,40.9,1 of 2,-0.235
+Pierre-Emerick Aubameyang,Deportivo de A Coruña,Striker,37,-0.34,-0.16,0.18,39.6,40.9,2 of 3,-0.472
+Kristoffer Ajer,Brentford,Centre back,28,-0.43,-0.16,0.27,35.1,40.8,1 of 3,-0.371
+Younes Ebnoutalib,Eintracht Frankfurt,Striker,23,-0.2,-0.17,0.03,48.2,40.6,1 of 2,-0.477
+Nicolás Tagliafico,Olympique Lyonnais,Full back,34,-0.15,-0.17,-0.02,50.9,40.6,1 of 3,-0.809
+Andy Robertson,Tottenham Hotspur,Full back,32,0.48,-0.17,-0.64,82.2,40.6,1 of 3,-0.81
+Jesús Rodriguez,Como,Winger,21,-0.34,-0.17,0.17,40.3,40.5,2 of 3,-0.555
+Niko Sigur,Toulouse,Full back,23,-0.12,-0.17,-0.05,52.7,40.5,2 of 2,-0.811
+Ramon Hendriks,VfB Stuttgart,Centre back,25,0.0,-0.17,-0.17,59.8,40.5,2 of 3,-0.378
+Luis Milla,Como,Central midfield,32,0.11,-0.17,-0.28,65.7,40.4,1 of 3,-0.245
+Bradley Barcola,Liverpool FC,Winger,24,-0.23,-0.17,0.06,46.6,40.3,2 of 3,-0.559
+Ellyes Skhiri,1. FC Köln,Defensive midfield,31,-0.28,-0.17,0.11,43.9,40.2,2 of 3,-0.053
+Miguel Gutiérrez,Bayer 04 Leverkusen,Full back,25,0.08,-0.17,-0.25,64.2,40.2,2 of 3,-0.817
+Geoffrey Kondogbia,Olympique de Marseille,Defensive midfield,33,0.97,-0.17,-1.15,95.0,40.1,1 of 3,-0.054
+Beñat Prados,Athletic Club,Central midfield,25,-0.48,-0.18,0.3,33.1,40.0,2 of 3,-0.252
+Hugo Álvarez,Celta Vigo,Winger,23,-0.42,-0.18,0.23,36.9,39.6,3 of 3,-0.571
+Robert Navarro,Athletic Club,Winger,24,-0.22,-0.18,0.03,48.2,39.6,2 of 3,-0.571
+Ernest Nuamah,Olympique Lyonnais,Winger,23,0.06,-0.18,-0.25,63.8,39.6,2 of 3,-0.572
+Marc Oliver Kempf,Como,Centre back,31,0.48,-0.18,-0.66,82.9,39.6,1 of 3,-0.394
+Enrico Delprato,Parma,Centre back,27,-1.09,-0.18,0.9,9.8,39.6,2 of 3,-0.394
+Olivier Giroud,LOSC Lille,Striker,40,-0.43,-0.19,0.25,36.0,39.5,2 of 3,-0.497
+Ruben Loftus-Cheek,AC Milan,Attacking midfield,30,-0.54,-0.19,0.36,30.4,39.5,1 of 3,-0.138
+Florian Thauvin,RC Lens,Attacking midfield,33,0.12,-0.19,-0.3,66.7,39.5,1 of 3,-0.138
+Axel Tuanzebe,AJ Auxerre,Centre back,29,-0.74,-0.19,0.56,21.2,39.5,2 of 3,-0.395
+Adam Obert,Cagliari,Centre back,24,-0.87,-0.19,0.68,16.5,39.4,3 of 3,-0.397
+Jefferson Lerma,Crystal Palace,Defensive midfield,32,-0.43,-0.19,0.24,36.5,39.3,2 of 3,-0.069
+Leopold Querfeld,1. FC Union Berlin,Centre back,23,-0.65,-0.19,0.46,25.4,39.2,3 of 3,-0.4
+Enzo Tchato Mbiayi,Frosinone,Full back,24,-0.33,-0.19,0.14,42.0,39.0,2 of 3,-0.838
+Yoane Wissa,Newcastle United,Striker,30,0.03,-0.2,-0.22,62.5,39.0,2 of 3,-0.507
+Oliver Provstgaard,Lazio,Centre back,23,0.0,-0.2,-0.2,61.3,39.0,1 of 2,-0.405
+Álex Valle,Como,Full back,22,0.13,-0.2,-0.33,68.1,38.8,2 of 3,-0.842
+Sergio Carreira,Celta Vigo,Full back,26,-0.29,-0.2,0.09,44.8,38.8,2 of 3,-0.843
+Abdoulaye Faye,Celta Vigo,Centre back,22,-0.63,-0.2,0.43,26.8,38.7,2 of 2,-0.409
+Denis Zakaria,AS Monaco,Defensive midfield,30,0.01,-0.2,-0.21,62.0,38.6,2 of 3,-0.082
+André Almeida,Real Racing Club,Attacking midfield,26,0.19,-0.21,-0.39,71.3,38.4,3 of 3,-0.158
+Gvidas Gineitis,Torino,Central midfield,22,-0.75,-0.21,0.54,21.8,38.4,3 of 3,-0.281
+José Copete,Valencia,Centre back,27,-0.17,-0.21,-0.03,51.9,38.3,2 of 3,-0.417
+Kevin,Fulham,Winger,23,-0.25,-0.21,0.04,47.6,38.3,1 of 2,-0.596
+Joe Rodon,Leeds United,Centre back,29,-0.38,-0.21,0.17,40.4,38.2,2 of 3,-0.418
+Ibrahim Mbaye,Aston Villa,Winger,18,-0.42,-0.21,0.21,38.0,38.2,2 of 3,-0.597
+Santiago Mouriño,Villarreal,Full back,24,0.42,-0.21,-0.63,81.7,38.2,2 of 3,-0.853
+Noa Lang,SSC Napoli,Winger,27,0.04,-0.21,-0.26,64.3,38.2,0 of 2,-0.598
+Samuel Chukwueze,AC Milan,Winger,27,0.07,-0.21,-0.28,65.7,38.1,1 of 3,-0.599
+Aitor Paredes,Athletic Club,Centre back,26,-0.26,-0.21,0.05,47.3,38.1,1 of 3,-0.421
+Jarell Quansah,Bayer 04 Leverkusen,Centre back,23,-0.48,-0.21,0.27,35.1,38.1,2 of 3,-0.421
+Kevin Stöger,Borussia M'gladbach,Attacking midfield,33,-0.36,-0.21,0.15,41.4,38.0,2 of 3,-0.165
+Ahmed Touba,Le Havre,Centre back,28,-0.37,-0.21,0.15,41.2,38.0,1 of 2,-0.422
+Hans Nicolussi Caviglia,Parma,Defensive midfield,26,-1.1,-0.21,0.88,10.2,38.0,3 of 3,-0.093
+Clinton Mata,Olympique Lyonnais,Centre back,34,0.12,-0.21,-0.33,68.3,38.0,1 of 3,-0.423
+Rubén Vargas,Sevilla,Winger,28,-0.11,-0.22,-0.1,55.9,37.9,2 of 3,-0.603
+Lennon Miller,Udinese,Central midfield,20,-0.87,-0.22,0.65,17.4,37.8,2 of 2,-0.291
+Martín Satriano,Getafe,Striker,25,-0.58,-0.22,0.36,30.4,37.8,3 of 3,-0.528
+Timothy Weah,Olympique de Marseille,Winger,26,-0.19,-0.22,-0.02,51.4,37.8,2 of 3,-0.605
+Lilian Brassier,Eintracht Frankfurt,Centre back,27,-0.06,-0.22,-0.15,58.8,37.8,1 of 3,-0.427
+Johan Mojica,Getafe,Full back,34,-0.96,-0.22,0.74,14.5,37.7,2 of 3,-0.862
+Jurriën Timber,Arsenal,Full back,25,0.53,-0.22,-0.75,85.9,37.7,2 of 3,-0.863
+Andrea Carboni,Monza,Centre back,25,-1.0,-0.22,0.78,13.3,37.6,3 of 3,-0.43
+Vitinha,Genoa,Striker,26,-0.84,-0.22,0.62,18.8,37.5,3 of 3,-0.535
+Alejandro Catena,Osasuna,Centre back,32,-0.39,-0.22,0.17,40.5,37.4,2 of 3,-0.434
+Yan Couto,Como,Winger,24,-0.14,-0.23,-0.09,55.1,37.3,2 of 3,-0.613
+Tidiam Gomis,RB Leipzig,Winger,20,-0.73,-0.23,0.5,23.5,37.3,1 of 2,-0.614
+Ryan Christie,Bournemouth,Defensive midfield,31,0.01,-0.23,-0.23,63.1,37.3,2 of 3,-0.106
+Dany Mota,Monza,Striker,28,-0.59,-0.23,0.36,30.2,37.2,2 of 3,-0.539
+Benjamin André,LOSC Lille,Defensive midfield,36,0.03,-0.23,-0.26,64.5,37.2,2 of 3,-0.107
+Anthony Rouault,Stade Rennais,Centre back,25,0.01,-0.23,-0.24,63.5,37.2,2 of 3,-0.438
+Mitchell Weiser,SV Werder Bremen,Winger,32,-0.24,-0.23,0.01,49.2,37.1,2 of 3,-0.617
+Nathaniel Brown,FC Bayern München,Winger,23,-0.21,-0.23,-0.02,51.1,37.1,2 of 3,-0.618
+Angeliño,Deportivo de A Coruña,Winger,29,-0.48,-0.23,0.25,36.0,37.0,2 of 3,-0.619
+Joris Chotard,Stade Brestois,Defensive midfield,25,-1.0,-0.23,0.76,13.7,37.0,3 of 3,-0.112
+Luís Henrique,Inter,Winger,25,-0.12,-0.23,-0.11,56.3,36.9,2 of 3,-0.621
+Marco Grüll,SV Werder Bremen,Winger,28,-0.36,-0.23,0.13,42.6,36.9,2 of 3,-0.621
+Habib Diarra,Sunderland,Central midfield,22,-0.62,-0.23,0.39,28.9,36.9,3 of 3,-0.309
+Eddy Kouadio,Monza,Winger,20,-1.11,-0.24,0.88,10.4,36.8,2 of 2,-0.623
+Eliezer Mayenda,Stade Rennais,Striker,21,-0.68,-0.24,0.44,26.4,36.8,1 of 2,-0.547
+Gabriel Gudmundsson,Leeds United,Full back,27,-0.13,-0.24,-0.1,55.8,36.8,2 of 3,-0.879
+Thomas Lemar,Elche,Attacking midfield,31,-0.3,-0.24,0.07,46.3,36.8,1 of 3,-0.188
+Fabio Chiarodia,Borussia M'gladbach,Centre back,21,-0.84,-0.24,0.61,19.2,36.8,2 of 2,-0.445
+Cher Ndour,Fiorentina,Central midfield,22,-0.76,-0.24,0.52,22.7,36.8,2 of 2,-0.311
+Juan Cruz,Málaga CF,Winger,26,-0.51,-0.24,0.28,34.5,36.8,3 of 3,-0.624
+Pedro Porro,Tottenham Hotspur,Full back,27,0.42,-0.24,-0.66,82.6,36.7,1 of 3,-0.88
+Philipp Lienhart,SC Freiburg,Centre back,30,-0.12,-0.24,-0.11,56.4,36.7,2 of 3,-0.446
+Alejandro Balde,FC Barcelona,Full back,23,1.12,-0.24,-1.36,97.4,36.7,1 of 3,-0.881
+Fernando Calero,Málaga CF,Centre back,31,-0.43,-0.24,0.19,39.1,36.7,2 of 3,-0.447
+César Tárrega,Valencia,Centre back,24,-0.53,-0.24,0.29,33.7,36.7,3 of 3,-0.447
+Iván Martín,Real Racing Club,Central midfield,27,-0.12,-0.24,-0.12,56.9,36.6,2 of 3,-0.313
+Máximo Perrone,Como,Defensive midfield,23,0.34,-0.24,-0.58,79.7,36.6,2 of 3,-0.118
+Rodrigo Bentancur,Tottenham Hotspur,Defensive midfield,29,0.47,-0.24,-0.71,84.4,36.6,1 of 3,-0.118
+Lautaro Valenti,Parma,Centre back,27,-1.21,-0.24,0.97,8.2,36.6,1 of 3,-0.449
+Matteo Cancellieri,Lazio,Winger,24,-0.03,-0.24,-0.22,62.1,36.5,2 of 3,-0.628
+Andrej Kramarić,TSG Hoffenheim,Attacking midfield,35,-0.3,-0.24,0.06,46.5,36.5,1 of 3,-0.193
+Renato Veiga,Villarreal,Centre back,23,0.3,-0.24,-0.54,78.1,36.5,2 of 3,-0.45
+Brian Brobbey,Sunderland,Striker,24,-0.43,-0.24,0.19,39.2,36.5,2 of 2,-0.553
+Sebastian Szymański,Stade Rennais,Attacking midfield,27,0.05,-0.24,-0.29,66.1,36.4,0 of 2,-0.195
+Thijs Dallinga,1. FC Köln,Striker,26,-0.72,-0.25,0.47,25.0,36.3,3 of 3,-0.557
+Maxence Caqueret,Como,Central midfield,26,-0.31,-0.25,0.06,46.6,36.1,2 of 3,-0.323
+Brooke Norton-Cuffy,Hull City,Winger,22,-0.94,-0.25,0.69,16.2,36.1,3 of 3,-0.636
+Benjamín Domínguez,Sassuolo,Winger,23,-0.33,-0.25,0.08,45.7,36.1,3 of 3,-0.637
+Anthony Caci,1. FSV Mainz 05,Winger,29,-0.44,-0.25,0.19,39.2,36.1,2 of 3,-0.637
+Jørgen Strand Larsen,Crystal Palace,Striker,26,-0.76,-0.25,0.51,23.3,36.0,3 of 3,-0.561
+Abel Bretones,Osasuna,Full back,26,-0.58,-0.25,0.33,31.8,36.0,3 of 3,-0.893
+Nathaniel Adjei,Lorient,Centre back,24,-0.84,-0.25,0.59,19.8,36.0,3 of 3,-0.459
+Mikel Oyarzabal,Real Sociedad,Striker,29,-0.01,-0.25,-0.24,63.6,35.9,1 of 3,-0.563
+Jonathan Gradit,RC Lens,Centre back,34,-0.11,-0.25,-0.14,58.0,35.9,2 of 3,-0.461
+Dro Fernández,Paris Saint-Germain,Attacking midfield,18,-0.25,-0.25,-0.01,50.4,35.9,1 of 2,-0.205
+Beto,Fiorentina,Striker,28,-0.43,-0.25,0.18,40.0,35.8,1 of 3,-0.565
+Hamari Traoré,Paris FC,Full back,34,0.17,-0.25,-0.42,72.7,35.8,1 of 3,-0.898
+Lukas Nmecha,Leeds United,Striker,28,-0.21,-0.26,-0.05,52.8,35.6,1 of 2,-0.57
+Ryan Yates,Nottingham Forest,Defensive midfield,29,-0.58,-0.26,0.33,32.0,35.6,2 of 3,-0.138
+Adam Aznou,Málaga CF,Full back,20,-0.97,-0.26,0.71,15.3,35.6,3 of 3,-0.902
+Elias Baum,Eintracht Frankfurt,Full back,21,-0.66,-0.26,0.4,28.3,35.6,1 of 2,-0.902
+Thomas Kristensen,Atalanta,Centre back,24,-0.48,-0.26,0.22,37.8,35.5,2 of 3,-0.468
+M'bala Nzola,Cagliari,Striker,30,-0.7,-0.26,0.44,26.3,35.5,1 of 3,-0.571
+Mark McKenzie,Toulouse,Centre back,27,-0.31,-0.26,0.04,47.4,35.4,1 of 3,-0.47
+Jeanuël Belocian,Real Racing Club,Centre back,21,-0.7,-0.26,0.44,26.3,35.4,3 of 3,-0.47
+Ludovic Ajorque,Stade Brestois,Striker,32,-0.19,-0.26,-0.07,54.3,35.3,2 of 3,-0.575
+Sebastian Walukiewicz,Sassuolo,Full back,26,-0.74,-0.26,0.47,24.8,35.2,3 of 3,-0.908
+Noah Okafor,Leeds United,Striker,26,-0.26,-0.27,-0.01,50.3,35.2,2 of 3,-0.577
+Ezequiel Fernández,Bayer 04 Leverkusen,Defensive midfield,24,0.45,-0.27,-0.72,84.9,35.2,1 of 2,-0.145
+Ferdi Kadıoğlu,Brighton & Hove Albion,Full back,27,0.29,-0.27,-0.56,79.0,35.1,1 of 3,-0.911
+Lorenzo Pellegrini,AS Roma,Attacking midfield,30,-0.43,-0.27,0.16,40.7,35.1,1 of 3,-0.22
+Tanner Tessmann,Olympique Lyonnais,Defensive midfield,25,-0.28,-0.27,0.01,49.3,35.0,2 of 3,-0.149
+Gianluca Busio,Venezia,Central midfield,24,-0.62,-0.27,0.35,30.9,34.9,2 of 3,-0.345
+Senne Lynen,SV Werder Bremen,Defensive midfield,27,-0.64,-0.27,0.37,29.7,34.9,2 of 3,-0.15
+Antonio Blanco,Deportivo Alavés,Defensive midfield,26,-0.79,-0.27,0.52,22.9,34.9,3 of 3,-0.15
+Ally Samatta,Le Havre,Striker,33,-0.76,-0.27,0.49,24.0,34.9,1 of 2,-0.583
+Jordan Lefort,Angers,Centre back,33,-0.71,-0.27,0.44,26.3,34.9,2 of 3,-0.481
+Nico O'Reilly,Manchester City,Full back,21,0.11,-0.27,-0.38,70.7,34.8,2 of 3,-0.916
+Pablo Pagis,Paris FC,Attacking midfield,23,0.16,-0.27,-0.43,73.1,34.8,1 of 3,-0.226
+Nazinho,AS Monaco,Full back,23,-0.18,-0.27,-0.09,55.3,34.7,2 of 2,-0.918
+Rafa Marín,SSC Napoli,Centre back,24,-0.26,-0.28,-0.02,50.9,34.6,2 of 3,-0.485
+Pascal Struijk,Brighton & Hove Albion,Centre back,27,0.18,-0.28,-0.46,74.5,34.5,1 of 3,-0.487
+Martin Vitík,Bologna,Centre back,23,-0.75,-0.28,0.48,24.7,34.5,2 of 2,-0.487
+Kenneth Taylor,Lazio,Central midfield,24,-0.34,-0.28,0.06,46.4,34.5,1 of 2,-0.354
+Abdallah Sima,RC Lens,Winger,25,-0.26,-0.28,-0.03,51.7,34.2,2 of 3,-0.671
+Paul Mendy,Cagliari,Striker,19,-1.16,-0.28,0.88,10.4,34.2,2 of 2,-0.595
+Liam Delap,Nottingham Forest,Striker,23,-0.28,-0.28,0.0,50.2,34.2,3 of 3,-0.595
+Alberto Moleiro,Villarreal,Winger,23,-0.26,-0.28,-0.02,51.4,34.2,2 of 3,-0.672
+Hakon Arnar Haraldsson,LOSC Lille,Attacking midfield,23,-0.37,-0.28,0.08,45.2,34.2,3 of 3,-0.237
+Giorgio Cittadini,Frosinone,Centre back,24,-0.91,-0.29,0.62,18.5,34.1,2 of 2,-0.495
+Nathan Tella,Bayer 04 Leverkusen,Striker,27,-0.46,-0.29,0.18,40.0,34.1,0 of 3,-0.598
+Quilindschy Hartman,Espanyol,Full back,25,-0.41,-0.29,0.12,42.9,34.1,3 of 3,-0.93
+Pau Torres,Aston Villa,Centre back,29,-0.38,-0.29,0.09,44.6,34.0,2 of 3,-0.497
+Jair,Nottingham Forest,Centre back,21,-0.92,-0.29,0.63,18.4,34.0,2 of 2,-0.497
+Joane Gadou,Borussia Dortmund,Centre back,19,-0.68,-0.29,0.4,28.5,34.0,1 of 2,-0.498
+Tim Kleindienst,Borussia M'gladbach,Striker,31,-0.34,-0.29,0.05,47.1,33.9,2 of 3,-0.601
+Víctor Chust,Elche,Centre back,26,0.05,-0.29,-0.34,68.7,33.9,2 of 3,-0.499
+Logan Costa,Villarreal,Centre back,25,0.32,-0.29,-0.61,81.0,33.7,1 of 3,-0.502
+Carlos Dotor,Málaga CF,Central midfield,25,-0.44,-0.3,0.14,41.9,33.5,2 of 2,-0.372
+Hwang Hee-chan,FC Schalke 04,Striker,30,-0.53,-0.3,0.23,36.8,33.5,2 of 3,-0.609
+Raúl Moro,Osasuna,Winger,24,-0.71,-0.3,0.41,27.9,33.5,3 of 3,-0.686
+Aarón Martín,Real Racing Club,Full back,29,0.05,-0.3,-0.35,69.3,33.3,2 of 3,-0.944
+Hugo Larsson,Fulham,Defensive midfield,22,-0.42,-0.3,0.11,43.5,33.3,1 of 3,-0.181
+Ridgeciano Haps,Venezia,Full back,33,-0.13,-0.3,-0.17,59.8,33.3,1 of 3,-0.945
+Sergio Canales,Real Racing Club,Attacking midfield,35,0.04,-0.31,-0.34,68.8,33.1,2 of 3,-0.258
+Torbjørn Heggem,Bologna,Centre back,27,-0.65,-0.31,0.34,31.1,32.9,2 of 3,-0.519
+Niccolò Pisilli,AS Roma,Central midfield,22,-0.72,-0.31,0.41,28.1,32.8,2 of 3,-0.386
+Diego Coppola,Paris FC,Centre back,22,-0.11,-0.31,-0.2,61.5,32.8,1 of 3,-0.521
+Rubén Sánchez,Elche,Full back,25,0.08,-0.31,-0.39,71.2,32.7,2 of 3,-0.956
+Ruben Kluivert,Olympique Lyonnais,Centre back,25,-0.16,-0.31,-0.15,58.6,32.7,1 of 2,-0.523
+Igor Paixão,Olympique de Marseille,Winger,26,-0.35,-0.31,0.03,48.2,32.6,2 of 3,-0.702
+Tajon Buchanan,Villarreal,Winger,27,-0.27,-0.32,-0.04,52.5,32.6,1 of 3,-0.703
+Sheraldo Becker,1. FSV Mainz 05,Winger,31,-0.45,-0.32,0.13,42.4,32.5,2 of 3,-0.704
+Anton Kade,FC Augsburg,Winger,22,-0.64,-0.32,0.32,32.3,32.5,2 of 2,-0.704
+Robin Gosens,FC Schalke 04,Winger,32,-0.45,-0.32,0.13,42.5,32.5,2 of 3,-0.704
+Destiny Udogie,Tottenham Hotspur,Full back,24,0.23,-0.32,-0.54,78.2,32.4,2 of 3,-0.962
+Lukas Kübler,SC Freiburg,Full back,34,0.39,-0.32,-0.71,84.6,32.4,2 of 3,-0.963
+Alisson Santos,SSC Napoli,Attacking midfield,24,-0.33,-0.32,0.01,49.6,32.3,1 of 2,-0.273
+Filip Ugrinić,Valencia,Central midfield,27,-0.44,-0.32,0.12,43.2,32.3,1 of 2,-0.396
+Santiago Hidalgo,Toulouse,Winger,21,-0.77,-0.32,0.45,25.8,32.3,2 of 2,-0.709
+Romano Schmid,Frosinone,Attacking midfield,26,-0.54,-0.32,0.22,37.5,32.2,3 of 3,-0.274
+Alieu Njie,Fiorentina,Striker,21,-0.85,-0.32,0.53,22.6,32.2,2 of 2,-0.634
+Gonçalo Ramos,AC Milan,Striker,25,-0.69,-0.32,0.37,29.7,32.2,2 of 3,-0.634
+Justin Njinmah,SV Werder Bremen,Striker,26,-0.56,-0.32,0.24,36.7,32.2,2 of 3,-0.634
+Tyler Morton,Olympique Lyonnais,Defensive midfield,24,-0.34,-0.32,0.02,48.7,32.2,2 of 3,-0.202
+Kevin Schade,Brentford,Winger,25,-0.4,-0.32,0.08,45.4,32.1,3 of 3,-0.712
+Daniel Bragança,Torino,Central midfield,27,-0.38,-0.33,0.06,46.6,32.1,1 of 2,-0.4
+Noah Cadiou,Lorient,Central midfield,28,-0.38,-0.33,0.06,46.8,32.1,1 of 2,-0.4
+Florian Neuhaus,Borussia M'gladbach,Central midfield,29,-0.73,-0.33,0.4,28.2,32.0,2 of 3,-0.402
+Ezechiel Banzuzi,RB Leipzig,Central midfield,21,-0.33,-0.33,0.0,50.2,31.9,1 of 2,-0.403
+Georginio Rutter,Brighton & Hove Albion,Striker,24,-0.19,-0.33,-0.14,57.8,31.8,2 of 3,-0.641
+Luca Lipani,Sassuolo,Defensive midfield,21,-1.09,-0.33,0.76,13.8,31.7,2 of 2,-0.212
+Chema Andrés,Brighton & Hove Albion,Defensive midfield,21,0.58,-0.33,-0.92,90.5,31.7,1 of 2,-0.212
+Roy Revivo,Elche,Full back,23,-0.21,-0.33,-0.12,57.0,31.7,1 of 2,-0.976
+Jesús Vázquez,Valencia,Full back,23,-0.66,-0.33,0.33,31.7,31.7,3 of 3,-0.976
+Fabian Schär,Newcastle United,Centre back,35,-0.39,-0.33,0.05,47.0,31.6,2 of 3,-0.543
+Patrizio Masini,Frosinone,Central midfield,25,-0.62,-0.34,0.29,34.0,31.5,3 of 3,-0.41
+Sean Longstaff,Leeds United,Central midfield,29,0.52,-0.34,-0.86,89.1,31.5,2 of 3,-0.41
+Tom Krauß,1. FC Köln,Defensive midfield,25,-0.16,-0.34,-0.18,60.0,31.5,2 of 3,-0.216
+Morgan Rogers,Chelsea,Attacking midfield,24,-0.62,-0.34,0.28,34.4,31.5,2 of 3,-0.289
+Jaidon Anthony,Brentford,Winger,27,-0.3,-0.34,-0.04,52.4,31.3,1 of 3,-0.727
+Lorenzo Lucca,SSC Napoli,Striker,26,-0.49,-0.34,0.15,41.6,31.3,2 of 3,-0.651
+Jonathan Burkardt,Eintracht Frankfurt,Striker,26,-0.28,-0.34,-0.06,53.3,31.3,2 of 3,-0.652
+Pep Chavarría,Chelsea,Full back,28,-0.27,-0.34,-0.07,54.2,31.3,1 of 3,-0.984
+Ethan Pinnock,Coventry City,Centre back,33,-0.44,-0.34,0.1,44.1,31.3,2 of 3,-0.55
+Thierno Barry,Everton,Striker,24,-0.68,-0.34,0.34,31.2,31.2,3 of 3,-0.653
+Simon Sohm,Venezia,Central midfield,25,-0.64,-0.34,0.3,33.3,31.2,3 of 3,-0.417
+Cesare Casadei,Torino,Central midfield,23,-0.6,-0.34,0.25,35.8,31.2,3 of 3,-0.417
+Jonathan Ikoné,Paris FC,Winger,28,-0.62,-0.34,0.28,34.5,31.2,1 of 3,-0.73
+Ayoze Pérez,Villarreal,Striker,33,0.19,-0.34,-0.53,77.6,31.2,1 of 3,-0.654
+Marius Bülter,1. FC Köln,Winger,33,-0.16,-0.34,-0.18,60.4,31.1,2 of 3,-0.731
+Tiago Tomás,VfB Stuttgart,Winger,24,-0.46,-0.34,0.12,43.4,31.1,2 of 3,-0.731
+Yuito Suzuki,SC Freiburg,Striker,25,-0.56,-0.34,0.22,37.6,31.1,2 of 2,-0.655
+Pau Navarro,Villarreal,Full back,21,-0.21,-0.34,-0.13,57.4,31.1,2 of 3,-0.987
+Tanguy Nianzou,LOSC Lille,Centre back,24,-0.67,-0.34,0.32,32.1,31.1,3 of 3,-0.553
+Stefan Posch,1. FSV Mainz 05,Centre back,29,-0.89,-0.34,0.54,21.8,31.1,2 of 3,-0.553
+Jordy Makengo,SC Freiburg,Full back,25,-0.31,-0.35,-0.04,52.0,31.0,2 of 3,-0.99
+Ramón Terrats,Getafe,Central midfield,26,-1.09,-0.35,0.74,14.4,30.9,3 of 3,-0.422
+Thiago Fernández,Levante UD,Winger,22,-0.91,-0.35,0.56,20.9,30.9,2 of 2,-0.735
+Jay Robinson,Monza,Winger,19,-1.25,-0.35,0.9,9.9,30.9,2 of 2,-0.736
+Yunus Musah,AC Milan,Central midfield,24,-0.28,-0.35,-0.07,54.2,30.8,1 of 3,-0.424
+Matteo Darmian,Bologna,Full back,37,-0.83,-0.35,0.48,24.5,30.8,2 of 3,-0.993
+Federico Gatti,Juventus,Centre back,28,-0.27,-0.35,-0.09,54.9,30.8,1 of 3,-0.56
+Enzo Boyomo,Osasuna,Centre back,25,-0.97,-0.35,0.62,18.6,30.8,3 of 3,-0.56
+Odilon Kossounou,Atalanta,Centre back,25,-0.98,-0.35,0.63,18.4,30.7,3 of 3,-0.562
+John Yeboah,Venezia,Winger,26,-0.51,-0.35,0.16,41.0,30.6,2 of 3,-0.742
+Kristian Thorstvedt,Sassuolo,Central midfield,27,-0.27,-0.36,-0.09,55.1,30.5,1 of 3,-0.43
+Teun Koopmeiners,Juventus,Defensive midfield,28,-0.51,-0.36,0.16,41.0,30.5,1 of 3,-0.235
+Cristhian Mosquera,Arsenal,Centre back,22,0.13,-0.36,-0.48,75.5,30.5,2 of 3,-0.565
+Conrad Harder,RC Strasbourg,Striker,21,-0.8,-0.36,0.45,26.2,30.4,1 of 2,-0.669
+Marc Roca,Real Betis,Defensive midfield,30,0.02,-0.36,-0.38,70.6,30.4,1 of 3,-0.237
+Jens Castrop,Borussia M'gladbach,Winger,23,-0.92,-0.36,0.56,21.1,30.3,2 of 2,-0.747
+Jack Hinshelwood,Brighton & Hove Albion,Full back,21,0.11,-0.36,-0.47,74.9,30.3,2 of 3,-1.003
+Mohamed Kaba,Lecce,Central midfield,25,-0.66,-0.36,0.3,33.3,30.3,3 of 3,-0.435
+Eljif Elmas,Atalanta,Central midfield,27,-0.58,-0.36,0.22,37.8,30.3,2 of 3,-0.435
+Sandro Tonali,Tottenham Hotspur,Defensive midfield,26,0.25,-0.36,-0.62,81.2,30.2,2 of 3,-0.242
+Mario Hermoso,AS Roma,Centre back,31,-0.05,-0.36,-0.32,67.6,30.1,1 of 3,-0.574
+Semi Ajayi,Hull City,Centre back,33,-1.57,-0.37,1.2,4.3,29.9,1 of 2,-0.577
+Mohamed Ali Cho,Hull City,Winger,22,-1.09,-0.37,0.72,15.2,29.8,3 of 3,-0.757
+El Bilal Touré,Parma,Striker,25,-1.66,-0.37,1.29,3.2,29.8,3 of 3,-0.681
+Livan Burcu,1. FC Union Berlin,Winger,22,-1.02,-0.37,0.65,17.7,29.7,2 of 2,-0.759
+Mateo Pellegrino,Fiorentina,Striker,25,-0.62,-0.37,0.25,36.0,29.6,3 of 3,-0.685
+Tijjani Noslin,Lazio,Winger,27,-0.34,-0.37,-0.04,52.0,29.6,1 of 3,-0.762
+Javi Rodríguez,Celta Vigo,Centre back,23,-0.68,-0.38,0.3,33.4,29.5,3 of 3,-0.585
+Quinten Timber,Crystal Palace,Central midfield,25,-0.7,-0.38,0.32,32.3,29.5,2 of 2,-0.451
+Joe Willock,Newcastle United,Central midfield,27,-0.78,-0.38,0.4,28.4,29.5,2 of 3,-0.451
+Fisayo Dele-Bashiru,Lazio,Central midfield,25,-0.58,-0.38,0.2,38.5,29.4,1 of 3,-0.453
+Ludovit Reis,SV Werder Bremen,Central midfield,26,-0.69,-0.38,0.31,32.6,29.4,2 of 2,-0.453
+Vincent Sierro,Parma,Central midfield,31,-0.94,-0.38,0.56,21.1,29.3,2 of 3,-0.455
+Oumar Ngom,Lecce,Defensive midfield,22,-1.69,-0.38,1.3,3.1,29.3,2 of 2,-0.26
+Dembo Sylla,Lorient,Winger,24,-0.65,-0.38,0.27,34.8,29.2,2 of 2,-0.77
+Hicham Boudaoui,OGC Nice,Central midfield,27,-0.48,-0.38,0.1,44.4,29.1,1 of 3,-0.459
+Przemysław Frankowski,Stade Rennais,Winger,31,-0.11,-0.38,-0.27,65.2,29.1,1 of 3,-0.772
+Oso,RC Strasbourg,Full back,23,-0.44,-0.38,0.06,46.9,29.1,1 of 2,-1.028
+Sékou Mara,RC Strasbourg,Striker,24,-0.66,-0.39,0.28,34.5,29.0,1 of 3,-0.697
+Marcel Sabitzer,Borussia Dortmund,Central midfield,32,-0.2,-0.39,-0.18,60.4,29.0,1 of 3,-0.461
+Charalampos Kostoulas,Brighton & Hove Albion,Attacking midfield,19,-0.79,-0.39,0.4,28.2,28.9,1 of 2,-0.34
+Nikola Vlašić,Torino,Attacking midfield,29,-0.59,-0.39,0.2,38.7,28.9,2 of 3,-0.341
+Kacper Potulski,1. FSV Mainz 05,Centre back,19,-1.14,-0.39,0.75,14.2,28.8,2 of 2,-0.599
+Christian Kabasele,Udinese,Centre back,35,-0.46,-0.39,0.07,46.1,28.8,2 of 3,-0.599
+Abdul Fatawu Issahaku,Ipswich Town,Winger,22,-0.98,-0.39,0.59,19.8,28.8,2 of 2,-0.778
+Chemsdine Talbi,Sunderland,Winger,21,-1.08,-0.39,0.69,16.3,28.7,2 of 2,-0.78
+Lukas Klostermann,RB Leipzig,Centre back,30,-0.02,-0.39,-0.37,70.1,28.7,1 of 3,-0.602
+Ayumu Seko,Le Havre,Centre back,26,-0.76,-0.39,0.37,29.8,28.7,2 of 3,-0.602
+Ricardo Rodríguez,Torino,Full back,34,-0.1,-0.39,-0.3,66.4,28.6,2 of 3,-1.037
+Zaid Romero,Getafe,Centre back,27,-1.38,-0.39,0.99,7.8,28.6,1 of 2,-0.603
+Anastasios Douvikas,Como,Striker,27,-0.4,-0.39,0.01,49.5,28.6,1 of 3,-0.706
+Emmanuel Emegha,Chelsea,Striker,23,-0.2,-0.4,-0.2,61.1,28.5,1 of 3,-0.709
+Reda Belahyane,Lazio,Defensive midfield,22,-0.55,-0.4,0.15,41.7,28.3,1 of 3,-0.28
+Orel Mangala,Getafe,Defensive midfield,28,-1.27,-0.4,0.87,10.6,28.3,2 of 3,-0.281
+Kamory Doumbia,Stade Brestois,Attacking midfield,23,-0.78,-0.4,0.38,29.5,28.2,3 of 3,-0.354
+Danilo Veiga,Lecce,Full back,24,-1.15,-0.4,0.74,14.3,28.2,2 of 3,-1.046
+Michel Adopo,Cagliari,Central midfield,26,-0.92,-0.4,0.52,22.8,28.2,3 of 3,-0.478
+Michel Aebischer,1. FC Union Berlin,Central midfield,29,-0.78,-0.4,0.37,29.6,28.2,2 of 3,-0.478
+Gideon Mensah,1. FC Köln,Full back,28,-0.48,-0.4,0.08,45.5,28.2,2 of 3,-1.047
+Ander Barrenetxea,Real Sociedad,Winger,24,-0.43,-0.4,0.03,48.3,28.1,2 of 3,-0.792
+Dominic Solanke,Tottenham Hotspur,Striker,29,-0.41,-0.4,0.01,49.6,28.1,1 of 3,-0.716
+Iker Muñoz,Osasuna,Defensive midfield,24,-1.05,-0.41,0.65,17.6,28.1,3 of 3,-0.285
+Nahuel Molina,AS Roma,Full back,28,0.13,-0.41,-0.54,78.0,28.1,0 of 3,-1.049
+Ville Koski,Deportivo Alavés,Centre back,24,-1.28,-0.41,0.87,10.6,28.0,2 of 2,-0.616
+Denis Suárez,Deportivo Alavés,Winger,32,-0.37,-0.41,-0.04,52.4,28.0,2 of 3,-0.795
+Giovanni Fabbian,Parma,Attacking midfield,23,-0.89,-0.41,0.49,24.3,27.9,3 of 3,-0.361
+Olivier Deman,SV Werder Bremen,Winger,26,-0.45,-0.41,0.04,48.0,27.8,2 of 3,-0.798
+Boulaye Dia,Stade Rennais,Striker,30,-0.81,-0.41,0.4,28.1,27.8,1 of 3,-0.722
+Saba Goglichidze,Monza,Centre back,22,-1.58,-0.41,1.17,4.7,27.8,2 of 3,-0.62
+Ethan Mbappé,LOSC Lille,Winger,19,-0.67,-0.41,0.26,35.7,27.8,2 of 2,-0.799
+Rudy Matondo,Paris FC,Central midfield,18,-1.19,-0.41,0.78,13.2,27.7,1 of 2,-0.488
+Jürgen Ekkelenkamp,Udinese,Attacking midfield,26,-0.63,-0.42,0.21,38.1,27.5,3 of 3,-0.369
+John Egan,Hull City,Centre back,34,-1.65,-0.42,1.24,3.8,27.5,1 of 2,-0.626
+Tyrick Mitchell,Crystal Palace,Winger,27,-0.67,-0.42,0.25,35.9,27.5,2 of 3,-0.805
+Koni De Winter,AC Milan,Centre back,24,-0.3,-0.42,-0.12,56.8,27.5,1 of 3,-0.627
+Dominic Calvert-Lewin,Leeds United,Striker,29,-0.58,-0.42,0.16,40.8,27.4,2 of 3,-0.73
+Dávid Hancko,Atlético Madrid,Centre back,29,-0.14,-0.42,-0.28,65.5,27.4,0 of 3,-0.629
+Yannik Keitel,FC Augsburg,Defensive midfield,26,-0.15,-0.42,-0.28,65.3,27.3,2 of 3,-0.3
+Djed Spence,Inter,Full back,26,0.1,-0.42,-0.52,77.1,27.3,2 of 3,-1.065
+Kai Havertz,Arsenal,Attacking midfield,27,-0.65,-0.42,0.22,37.4,27.3,1 of 3,-0.374
+Arnaut Danjuma,Valencia,Winger,29,-0.51,-0.42,0.09,44.8,27.2,2 of 3,-0.811
+Giacomo Quagliata,Deportivo de A Coruña,Full back,26,-0.96,-0.43,0.54,22.0,27.1,2 of 2,-1.069
+Oscar Højlund,Eintracht Frankfurt,Central midfield,21,-1.01,-0.43,0.58,20.1,27.0,2 of 3,-0.502
+Che Adams,Torino,Striker,30,-0.48,-0.43,0.05,47.1,27.0,2 of 3,-0.739
+Clemens Riedel,Espanyol,Centre back,23,-1.07,-0.43,0.65,17.7,27.0,3 of 3,-0.637
+Jayden Addai,Como,Winger,21,-0.71,-0.43,0.28,34.5,27.0,1 of 2,-0.816
+Arouna Sangante,Sevilla,Centre back,24,-0.8,-0.43,0.37,29.6,26.9,3 of 3,-0.638
+Fabio Gruber,1. FSV Mainz 05,Centre back,24,-0.79,-0.43,0.36,30.4,26.9,2 of 2,-0.64
+Amir Richardson,Le Havre,Central midfield,24,-0.72,-0.43,0.29,34.1,26.7,3 of 3,-0.508
+Nicolás Valentini,Deportivo Alavés,Centre back,25,-1.18,-0.43,0.75,14.1,26.7,3 of 3,-0.643
+Sandi Lovrić,Udinese,Central midfield,28,-0.65,-0.43,0.21,38.0,26.7,2 of 3,-0.509
+Jobe Bellingham,Borussia Dortmund,Defensive midfield,21,-0.43,-0.43,0.0,50.1,26.7,1 of 2,-0.314
+Mert Kömür,FC Augsburg,Attacking midfield,21,-0.95,-0.43,0.52,22.9,26.7,3 of 3,-0.387
+Wael Mohya,Borussia M'gladbach,Attacking midfield,17,-1.24,-0.44,0.8,12.5,26.6,2 of 2,-0.388
+Sead Kolašinac,Atalanta,Centre back,33,-0.67,-0.44,0.24,36.7,26.6,2 of 3,-0.645
+Bryan Cristante,AS Roma,Defensive midfield,31,-0.4,-0.44,-0.03,51.9,26.5,1 of 3,-0.318
+Youssouf Fofana,Sevilla,Central midfield,27,-0.89,-0.44,0.45,26.1,26.5,2 of 3,-0.514
+Christian Ordoñez,Parma,Central midfield,22,-1.48,-0.44,1.04,6.9,26.4,2 of 2,-0.515
+Han-Noah Massengo,FC Augsburg,Central midfield,25,-0.77,-0.44,0.33,32.0,26.4,3 of 3,-0.516
+Jim Allevinah,Angers,Winger,31,-1.03,-0.44,0.58,20.1,26.3,1 of 3,-0.83
+Franck Honorat,Borussia M'gladbach,Winger,30,-0.93,-0.44,0.49,24.1,26.3,2 of 3,-0.831
+Roger Hinojo,Espanyol,Full back,21,-1.0,-0.44,0.55,21.4,26.3,2 of 2,-1.087
+Danny Namaso,AJ Auxerre,Winger,26,-0.78,-0.45,0.33,31.7,26.2,3 of 3,-0.833
+Lassana Coulibaly,Lecce,Central midfield,30,-1.08,-0.45,0.63,18.4,26.0,2 of 3,-0.524
+Sergi Cardona,Villarreal,Full back,27,-0.21,-0.45,-0.24,63.6,26.0,1 of 3,-1.093
+Weston McKennie,Juventus,Central midfield,28,-0.54,-0.45,0.09,44.8,25.9,1 of 3,-0.525
+Andrei Rațiu,Rayo Vallecano,Full back,28,-0.3,-0.45,-0.15,58.8,25.9,2 of 3,-1.094
+Martim Neto,Elche,Central midfield,23,-0.54,-0.45,0.09,45.1,25.9,1 of 2,-0.526
+Nicolò Zaniolo,Udinese,Striker,27,-0.27,-0.45,-0.18,60.4,25.8,1 of 3,-0.764
+Fabian Rieder,FC Augsburg,Attacking midfield,24,-0.55,-0.45,0.09,44.7,25.8,2 of 3,-0.406
+Tiago Santos,LOSC Lille,Full back,24,-1.19,-0.45,0.74,14.5,25.7,3 of 3,-1.098
+Raphael Onyedika,Eintracht Frankfurt,Defensive midfield,25,-0.57,-0.46,0.11,43.7,25.7,1 of 2,-0.336
+Peio Canales,Athletic Club,Attacking midfield,21,-0.86,-0.46,0.41,28.0,25.6,1 of 2,-0.411
+Matthis Abline,AS Monaco,Striker,23,-0.59,-0.46,0.13,42.6,25.5,3 of 3,-0.771
+Callum Wilson,Brentford,Striker,34,-0.96,-0.46,0.5,23.7,25.5,2 of 3,-0.771
+Casper Tengstedt,Toulouse,Striker,26,-0.65,-0.46,0.19,39.1,25.5,2 of 3,-0.772
+Rodrigo Ribeiro,FC Augsburg,Striker,21,-1.07,-0.46,0.61,18.9,25.5,2 of 2,-0.772
+Wilson Isidor,Sunderland,Striker,26,-0.82,-0.46,0.36,30.2,25.4,3 of 3,-0.773
+Mahdi Camara,Stade Rennais,Central midfield,28,-0.51,-0.47,0.05,47.2,25.2,1 of 3,-0.54
+Óscar Valentín,Rayo Vallecano,Central midfield,32,-0.25,-0.47,-0.22,62.2,25.2,1 of 3,-0.541
+Mikel Jauregizar,Athletic Club,Central midfield,23,-0.57,-0.47,0.1,44.1,25.2,2 of 3,-0.541
+Samuele Birindelli,Monza,Winger,27,-0.9,-0.47,0.43,26.7,25.2,2 of 3,-0.854
+Diego Rico,Osasuna,Full back,33,-1.08,-0.47,0.61,19.1,25.1,2 of 3,-1.112
+Daniel Svensson,Borussia Dortmund,Winger,24,-0.66,-0.47,0.19,39.2,25.0,2 of 3,-0.858
+Fábio Silva,Borussia Dortmund,Striker,24,-0.61,-0.47,0.14,42.0,25.0,2 of 3,-0.782
+Sebastiaan Bornauw,Hamburger SV,Centre back,27,-1.13,-0.47,0.66,17.2,25.0,2 of 3,-0.68
+Maximilian Beier,Borussia Dortmund,Striker,24,-0.65,-0.47,0.18,39.8,25.0,2 of 3,-0.783
+Quentin Merlin,Stade Rennais,Full back,24,-0.39,-0.47,-0.08,54.4,25.0,2 of 3,-1.115
+Himad Abdelli,Olympique de Marseille,Attacking midfield,27,-0.5,-0.47,0.03,48.4,25.0,1 of 3,-0.424
+Hugo Magnetti,Stade Brestois,Central midfield,28,-0.77,-0.47,0.3,33.4,24.9,2 of 3,-0.547
+Carlos Martín,Atlético Madrid,Winger,24,-0.86,-0.47,0.38,29.2,24.9,2 of 3,-0.86
+Jorge de Frutos,Rayo Vallecano,Winger,29,-0.76,-0.48,0.28,34.2,24.8,1 of 3,-0.863
+Amine Sbai,Angers,Winger,26,-1.09,-0.48,0.61,19.1,24.7,2 of 2,-0.864
+Rasmus Højlund,SSC Napoli,Striker,23,-0.81,-0.48,0.33,31.6,24.7,2 of 3,-0.789
+Sorba Thomas,Hull City,Winger,27,-0.73,-0.48,0.25,35.9,24.6,2 of 3,-0.868
+Omari Hutchinson,AC Milan,Winger,23,-0.56,-0.48,0.08,45.3,24.5,2 of 3,-0.87
+Kieron Bowie,Sassuolo,Striker,24,-0.85,-0.48,0.37,29.9,24.5,2 of 2,-0.794
+Josh Maja,Le Havre,Striker,27,-0.64,-0.48,0.16,40.9,24.4,1 of 2,-0.796
+Arthur Atta,Fiorentina,Central midfield,23,-0.72,-0.49,0.23,36.9,24.3,3 of 3,-0.56
+Víctor Muñoz,Liverpool FC,Winger,23,-0.57,-0.49,0.08,45.2,24.3,1 of 3,-0.873
+Ridle Baku,RB Leipzig,Full back,28,0.34,-0.49,-0.83,88.3,24.3,0 of 3,-1.129
+Oriol Rey,Levante UD,Central midfield,28,-0.68,-0.49,0.19,39.2,24.3,1 of 2,-0.561
+Jamil Siebert,Lecce,Centre back,24,-1.84,-0.49,1.35,2.6,24.2,2 of 2,-0.698
+Tommaso Pobega,Bologna,Central midfield,27,-0.79,-0.49,0.3,33.2,24.2,2 of 3,-0.564
+Simon Ebonog,Le Havre,Central midfield,22,-1.1,-0.49,0.61,19.0,24.1,2 of 2,-0.565
+Giorgi Tsitaishvili,Rayo Vallecano,Winger,26,-0.77,-0.49,0.28,34.5,24.1,3 of 3,-0.879
+Saud Abdulhamid,RC Lens,Winger,27,-0.66,-0.49,0.16,40.7,24.0,1 of 2,-0.88
+Matthieu Udol,RC Lens,Winger,30,-0.33,-0.49,-0.16,59.3,24.0,2 of 3,-0.88
+Luis Rioja,Valencia,Winger,33,-0.38,-0.49,-0.11,56.4,24.0,2 of 3,-0.88
+Sascha Britschgi,Parma,Winger,20,-1.39,-0.49,0.9,9.8,24.0,3 of 3,-0.881
+Karim Coulibaly,RC Strasbourg,Centre back,19,-1.03,-0.49,0.54,21.9,24.0,1 of 3,-0.703
+Pol Lozano,Espanyol,Central midfield,27,-0.66,-0.49,0.17,40.5,23.9,2 of 3,-0.569
+Lucas Cepeda,Elche,Central midfield,24,-0.68,-0.49,0.19,39.4,23.9,1 of 2,-0.569
+Álex Berenguer,Athletic Club,Winger,31,-0.54,-0.49,0.04,47.6,23.9,1 of 3,-0.882
+Lorenzo Colombo,Genoa,Striker,24,-0.8,-0.5,0.3,33.3,23.9,3 of 3,-0.807
+Junior Mwanga,Le Havre,Defensive midfield,23,-1.04,-0.5,0.55,21.6,23.9,2 of 3,-0.375
+Robin Hranáč,TSG Hoffenheim,Centre back,26,-0.55,-0.5,0.05,47.0,23.9,2 of 3,-0.705
+Calvin Verdonk,LOSC Lille,Full back,29,0.03,-0.5,-0.52,77.3,23.8,1 of 2,-1.14
+Stefano Sabelli,Genoa,Full back,33,-0.68,-0.5,0.18,39.7,23.8,2 of 3,-1.14
+Javi Puado,Espanyol,Winger,28,-0.73,-0.5,0.23,36.9,23.8,2 of 3,-0.885
+Lorenzo Bernasconi,Atalanta,Winger,23,-0.72,-0.5,0.22,37.7,23.8,2 of 2,-0.886
+Ismael Doukouré,RC Strasbourg,Centre back,23,-0.55,-0.5,0.05,47.0,23.7,1 of 3,-0.708
+Wouter Burger,TSG Hoffenheim,Defensive midfield,25,-0.53,-0.5,0.03,48.3,23.6,1 of 3,-0.381
+Matt Grimes,Coventry City,Central midfield,31,-0.23,-0.5,-0.28,65.3,23.5,1 of 2,-0.578
+Gauthier Hein,OGC Nice,Attacking midfield,30,0.0,-0.5,-0.5,76.3,23.5,1 of 3,-0.456
+Marten de Roon,AS Roma,Defensive midfield,35,0.16,-0.5,-0.67,83.1,23.5,1 of 3,-0.384
+Jayden Bogle,Leeds United,Winger,26,-0.78,-0.51,0.27,35.1,23.3,2 of 3,-0.897
+Taiwo Awoniyi,Coventry City,Striker,29,-0.47,-0.51,-0.04,52.3,23.1,2 of 3,-0.824
+Brennan Johnson,Everton,Winger,25,-0.89,-0.51,0.37,29.7,23.1,3 of 3,-0.901
+Gaetano Oristanio,Torino,Striker,24,-1.23,-0.51,0.71,15.3,23.1,3 of 3,-0.825
+Rayan Fofana,Le Havre,Striker,20,-0.92,-0.51,0.41,28.0,23.1,2 of 2,-0.825
+Jordan Henderson,Chelsea,Defensive midfield,36,-0.69,-0.51,0.18,39.8,23.1,1 of 3,-0.393
+Hassane Kamara,Udinese,Winger,32,-0.49,-0.51,-0.03,51.4,23.1,2 of 3,-0.902
+Eric Martel,1. FSV Mainz 05,Defensive midfield,24,-0.76,-0.52,0.25,36.2,23.0,3 of 3,-0.395
+Samir Chergui,Paris FC,Full back,27,-0.31,-0.52,-0.2,61.5,23.0,1 of 3,-1.159
+Chuki,SV Werder Bremen,Attacking midfield,22,-1.03,-0.52,0.51,23.2,23.0,2 of 2,-0.469
+Patrick Wimmer,TSG Hoffenheim,Winger,25,-0.58,-0.52,0.06,46.6,22.8,2 of 3,-0.907
+Amar Dedić,Newcastle United,Full back,24,-0.92,-0.52,0.4,28.4,22.8,2 of 2,-1.163
+Dani Vivian,Athletic Club,Centre back,27,-0.45,-0.52,-0.07,54.0,22.7,1 of 3,-0.731
+Keito Nakamura,Olympique Lyonnais,Winger,26,-0.66,-0.52,0.13,42.4,22.7,2 of 3,-0.911
+Joe Scally,Borussia M'gladbach,Full back,23,-1.01,-0.53,0.49,24.2,22.6,3 of 3,-1.169
+Alfonso Pedraza,Lazio,Full back,30,-0.54,-0.53,0.01,49.3,22.4,1 of 3,-1.172
+Charlie Cresswell,Stade Rennais,Centre back,24,-0.52,-0.53,-0.01,50.8,22.3,2 of 3,-0.74
+David Neres,SSC Napoli,Winger,29,-0.64,-0.53,0.11,43.8,22.3,1 of 3,-0.919
+Josip Juranović,1. FC Union Berlin,Winger,31,-0.83,-0.53,0.29,33.6,22.3,2 of 3,-0.92
+Gonzalo García,Fulham,Striker,22,-1.06,-0.53,0.53,22.6,22.3,1 of 2,-0.844
+Patrick Cutrone,Monza,Striker,28,-1.05,-0.53,0.51,23.1,22.3,2 of 3,-0.844
+Farès Chaïbi,Eintracht Frankfurt,Attacking midfield,24,-0.61,-0.54,0.08,45.7,22.1,2 of 3,-0.49
+Andy Diouf,Inter,Central midfield,23,-0.74,-0.54,0.2,38.7,22.0,1 of 3,-0.613
+Dženan Pejčinović,VfB Stuttgart,Striker,21,-0.75,-0.54,0.21,37.9,22.0,1 of 2,-0.85
+Isaac Romero,Sevilla,Striker,26,-1.08,-0.54,0.54,22.0,22.0,3 of 3,-0.85
+Sebastian Nanasi,RC Strasbourg,Attacking midfield,24,-0.74,-0.54,0.2,38.5,22.0,2 of 3,-0.492
+Christopher Trimmel,1. FC Union Berlin,Winger,39,-0.61,-0.54,0.07,46.0,21.9,2 of 3,-0.928
+Álvaro García,Rayo Vallecano,Winger,34,-0.49,-0.54,-0.05,52.8,21.9,2 of 3,-0.928
+Marius Wolf,FC Augsburg,Winger,31,-1.08,-0.54,0.54,21.8,21.9,2 of 3,-0.93
+Gabriel Vidović,SC Paderborn 07,Winger,23,-0.87,-0.54,0.33,31.7,21.8,2 of 2,-0.931
+Víctor García,Levante UD,Winger,29,-0.99,-0.54,0.44,26.2,21.8,1 of 2,-0.931
+Brenden Aaronson,Leeds United,Attacking midfield,26,-0.66,-0.54,0.12,43.3,21.8,3 of 3,-0.497
+Kaishu Sano,1. FSV Mainz 05,Defensive midfield,25,-0.73,-0.55,0.19,39.4,21.7,3 of 3,-0.426
+Joaquín Muñoz,Málaga CF,Winger,27,-0.73,-0.55,0.18,39.9,21.6,1 of 2,-0.935
+Gianluca Gaetano,Atalanta,Attacking midfield,26,-0.7,-0.55,0.15,41.3,21.5,3 of 3,-0.503
+Lucas Digne,Paris Saint-Germain,Full back,33,0.52,-0.55,-1.07,93.8,21.4,0 of 3,-1.196
+Antoine Mendy,OGC Nice,Centre back,22,-0.86,-0.55,0.31,32.8,21.4,2 of 3,-0.762
+Luca Netz,Nottingham Forest,Winger,23,-0.98,-0.55,0.42,27.1,21.4,3 of 3,-0.941
+Jan Uwe Thielmann,1. FC Köln,Winger,24,-0.76,-0.55,0.21,38.1,21.4,3 of 3,-0.941
+Pere Milla,Espanyol,Winger,34,-0.03,-0.56,-0.53,77.6,21.3,2 of 3,-0.943
+Djené,Getafe,Centre back,34,-1.48,-0.56,0.93,9.2,21.3,2 of 3,-0.765
+Omar Alderete,Sunderland,Centre back,29,-1.0,-0.56,0.45,26.1,21.2,1 of 3,-0.767
+Kenan Karaman,FC Schalke 04,Winger,32,-0.71,-0.56,0.15,41.4,21.1,1 of 2,-0.949
+Ísak Bergmann Jóhannesson,1. FC Köln,Central midfield,23,-0.87,-0.56,0.3,33.2,20.9,3 of 3,-0.639
+Tyrhys Dolan,Espanyol,Winger,24,-0.86,-0.56,0.3,33.4,20.9,3 of 3,-0.952
+Jean Victor Makengo,Lorient,Attacking midfield,28,-0.59,-0.56,0.03,48.4,20.9,2 of 3,-0.517
+Maximilian Eggestein,SC Freiburg,Central midfield,30,-0.69,-0.57,0.13,42.6,20.9,2 of 3,-0.64
+Ameen Al-Dakhil,VfB Stuttgart,Centre back,24,-0.17,-0.57,-0.4,71.7,20.8,1 of 3,-0.776
+Roberto Fernández,Espanyol,Striker,24,-0.84,-0.57,0.27,34.7,20.8,3 of 3,-0.879
+Jay Idzes,Sassuolo,Centre back,26,-1.25,-0.57,0.68,16.5,20.8,2 of 3,-0.778
+Denzel Dumfries,Real Madrid,Winger,30,-0.63,-0.57,0.06,46.6,20.6,1 of 3,-0.959
+Ardon Jashari,AC Milan,Defensive midfield,24,-0.38,-0.57,-0.2,61.1,20.6,1 of 2,-0.453
+Odsonne Édouard,RC Lens,Striker,28,-0.54,-0.57,-0.03,51.8,20.5,2 of 3,-0.886
+Thierry Correia,Venezia,Full back,27,-1.19,-0.57,0.62,18.7,20.5,2 of 3,-1.218
+Pedro Díaz,Rayo Vallecano,Central midfield,28,-0.71,-0.58,0.13,42.4,20.4,2 of 3,-0.651
+Luke O'Nien,Sunderland,Centre back,32,-1.13,-0.58,0.56,21.3,20.3,1 of 2,-0.788
+Mousa Al-Tamari,Stade Rennais,Winger,29,-0.68,-0.58,0.1,44.4,20.3,1 of 3,-0.967
+Tammy Abraham,Aston Villa,Striker,29,-0.83,-0.58,0.24,36.4,20.2,2 of 3,-0.895
+Alessio Castro-Montes,1. FC Köln,Winger,29,-0.77,-0.59,0.19,39.4,20.1,1 of 2,-0.973
+Héctor Bellerín,Real Betis,Full back,31,-0.08,-0.59,-0.51,76.8,20.0,2 of 3,-1.231
+Rômulo,RB Leipzig,Striker,24,-0.77,-0.59,0.18,39.9,19.9,2 of 3,-0.901
+Jorge Herrando,Osasuna,Centre back,25,-1.08,-0.59,0.49,23.9,19.9,3 of 3,-0.8
+Khalis Merah,Olympique Lyonnais,Attacking midfield,19,-1.52,-0.59,0.93,9.2,19.8,1 of 2,-0.544
+Jon Moncayola,Osasuna,Central midfield,28,-0.87,-0.59,0.28,34.7,19.8,2 of 3,-0.668
+Haris Belkebla,Angers,Central midfield,32,-0.58,-0.6,-0.02,51.2,19.7,2 of 3,-0.67
+Elye Wahi,OGC Nice,Striker,23,-1.1,-0.6,0.5,23.8,19.6,2 of 3,-0.91
+Jacopo Fazzini,Cagliari,Attacking midfield,23,-1.06,-0.6,0.46,25.4,19.5,3 of 3,-0.552
+Loum Tchaouna,Coventry City,Winger,23,-0.86,-0.6,0.26,35.6,19.5,2 of 3,-0.988
+Jean-Philippe Mateta,Crystal Palace,Striker,29,-0.48,-0.6,-0.12,56.8,19.4,2 of 3,-0.913
+Pavel Šulc,Olympique Lyonnais,Attacking midfield,25,-0.72,-0.6,0.12,43.4,19.4,1 of 2,-0.554
+Dário Essugo,RC Strasbourg,Defensive midfield,21,-1.41,-0.6,0.8,12.5,19.4,2 of 3,-0.483
+Timothee Pembele,Le Havre,Full back,24,-0.92,-0.6,0.32,32.5,19.4,3 of 3,-1.247
+Akor Adams,Venezia,Striker,26,-0.94,-0.6,0.34,31.5,19.3,3 of 3,-0.916
+Rafik Belghali,Torino,Winger,24,-0.97,-0.61,0.36,30.2,19.2,3 of 3,-0.995
+Davide Zappacosta,Atalanta,Winger,34,-0.67,-0.61,0.07,46.2,19.2,2 of 3,-0.996
+Kike Pérez,Venezia,Central midfield,29,-0.77,-0.61,0.16,41.1,19.1,2 of 3,-0.684
+Derry Scherhant,SC Freiburg,Winger,24,-0.67,-0.61,0.06,46.4,19.1,2 of 2,-0.997
+Ermedin Demirović,VfB Stuttgart,Striker,28,-0.84,-0.61,0.22,37.4,19.0,1 of 3,-0.925
+Romain Perraud,LOSC Lille,Full back,29,-0.26,-0.62,-0.35,69.3,18.9,2 of 3,-1.259
+Neal Maupay,Olympique de Marseille,Striker,30,-1.15,-0.62,0.53,22.3,18.9,1 of 3,-0.928
+Prosper Peter,Angers,Striker,19,-1.7,-0.62,1.08,6.1,18.8,2 of 2,-0.929
+Giovanni Simeone,Torino,Striker,31,-0.72,-0.62,0.1,44.3,18.8,2 of 3,-0.929
+Andrés García,Getafe,Full back,23,-1.87,-0.62,1.25,3.6,18.8,2 of 2,-1.262
+Clement Akpa,AJ Auxerre,Centre back,25,-1.21,-0.62,0.59,20.0,18.6,3 of 3,-0.832
+Eric Ebimbe,FC Schalke 04,Winger,26,-1.37,-0.62,0.75,14.2,18.6,3 of 3,-1.011
+Luc Zogbé,Stade Brestois,Full back,21,-1.21,-0.62,0.59,20.1,18.5,2 of 2,-1.268
+Josh Doig,Sassuolo,Full back,24,-0.95,-0.62,0.33,32.1,18.5,3 of 3,-1.268
+Abde Rebbach,Deportivo Alavés,Winger,28,-0.7,-0.63,0.08,45.6,18.5,2 of 3,-1.013
+Ritsu Doan,Eintracht Frankfurt,Winger,28,-0.59,-0.63,-0.04,52.1,18.5,1 of 3,-1.014
+Archie Gray,Tottenham Hotspur,Centre back,20,-0.78,-0.63,0.15,41.2,18.4,2 of 3,-0.837
+Emanuele Valeri,Parma,Winger,28,-0.94,-0.63,0.31,32.8,18.4,2 of 3,-1.017
+Juan Iglesias,Sevilla,Full back,28,-1.13,-0.63,0.5,23.5,18.3,2 of 3,-1.273
+Jakub Piotrowski,Udinese,Central midfield,29,-0.72,-0.63,0.09,44.7,18.3,1 of 2,-0.705
+Adama Camara,Paris FC,Central midfield,30,-0.81,-0.63,0.18,39.6,18.3,1 of 3,-0.705
+Mohamed Amoura,OGC Nice,Striker,26,-0.98,-0.63,0.35,30.6,18.3,2 of 3,-0.942
+Emmanuel Biumla,Angers,Centre back,21,-1.74,-0.63,1.11,5.6,18.2,3 of 3,-0.842
+Ricardo Mangas,Monza,Winger,28,-1.07,-0.63,0.44,26.4,18.2,1 of 2,-1.021
+Hugo Duro,Valencia,Striker,27,-0.98,-0.63,0.34,31.2,18.2,2 of 3,-0.945
+Phillip Tietz,1. FSV Mainz 05,Striker,29,-0.6,-0.63,-0.03,51.9,18.2,2 of 3,-0.945
+Grischa Prömel,VfB Stuttgart,Central midfield,31,-0.45,-0.64,-0.18,60.4,18.1,1 of 3,-0.711
+Roberto Piccoli,Bologna,Striker,25,-1.1,-0.64,0.46,25.3,18.1,3 of 3,-0.948
+Seny Koumbassa,Toulouse,Centre back,19,-1.52,-0.64,0.88,10.4,18.1,2 of 2,-0.846
+Pathé Mboup,Stade Brestois,Winger,23,-1.29,-0.64,0.65,17.7,18.0,2 of 2,-1.027
+Lilian Raolisoa,Angers,Winger,26,-1.12,-0.64,0.48,24.4,17.9,3 of 3,-1.028
+Iñaki Williams,Athletic Club,Winger,32,-0.99,-0.64,0.35,30.9,17.9,1 of 3,-1.03
+Mikael Ellertsson,Genoa,Winger,24,-1.14,-0.64,0.5,23.7,17.9,3 of 3,-1.03
+Iván Balliu,Rayo Vallecano,Full back,34,-0.01,-0.64,-0.64,81.9,17.8,2 of 3,-1.288
+Facundo Medina,Bayer 04 Leverkusen,Centre back,27,-0.38,-0.64,-0.27,64.8,17.8,1 of 3,-0.854
+Fernando Niño,Elche,Striker,26,-0.96,-0.65,0.31,32.9,17.7,1 of 2,-0.958
+Daniel Maldini,Cagliari,Attacking midfield,25,-1.07,-0.65,0.42,27.2,17.7,3 of 3,-0.6
+Nicolas Seiwald,RB Leipzig,Defensive midfield,25,-0.42,-0.65,-0.23,62.8,17.6,2 of 3,-0.528
+Jens-Lys Cajuste,Málaga CF,Defensive midfield,27,-0.89,-0.65,0.24,36.7,17.6,2 of 3,-0.528
+Zeki Çelik,Juventus,Winger,29,-0.67,-0.65,0.02,49.0,17.6,1 of 3,-1.037
+Jon Ander Olasagasti,Levante UD,Central midfield,26,-1.12,-0.65,0.47,25.1,17.6,3 of 3,-0.725
+Idrissa Touré,Monza,Winger,28,-1.02,-0.65,0.36,30.0,17.5,2 of 3,-1.039
+Jesús Areso,Athletic Club,Full back,27,-0.66,-0.65,0.01,49.6,17.5,1 of 3,-1.295
+Rassoul Ndiaye,Le Havre,Central midfield,25,-0.99,-0.66,0.34,31.3,17.4,3 of 3,-0.73
+Pablo Ibáñez,Deportivo Alavés,Central midfield,28,-0.99,-0.66,0.33,31.6,17.4,2 of 3,-0.73
+Habibou Diallo,Le Mans,Striker,31,-1.01,-0.66,0.35,30.6,17.4,2 of 3,-0.967
+Jon Guridi,Sevilla,Attacking midfield,31,-1.34,-0.66,0.68,16.3,17.4,2 of 3,-0.608
+Julian Ryerson,Borussia Dortmund,Winger,29,-0.6,-0.66,-0.06,53.5,17.2,1 of 3,-1.047
+Elliot Stroud,Hull City,Winger,24,-1.48,-0.66,0.82,11.9,17.2,2 of 2,-1.047
+Pablo Durán,Celta Vigo,Striker,25,-1.01,-0.66,0.35,30.8,17.2,2 of 3,-0.973
+Rafael Obrador,Sassuolo,Winger,22,-1.46,-0.66,0.8,12.6,17.1,2 of 2,-1.051
+Moses Simon,Paris FC,Winger,31,-0.95,-0.66,0.28,34.2,17.1,1 of 3,-1.051
+Diogo Leite,Lazio,Centre back,27,-0.89,-0.67,0.22,37.5,17.0,0 of 3,-0.875
+Viktor Gyökeres,Arsenal,Striker,28,-0.7,-0.67,0.03,48.3,17.0,1 of 3,-0.978
+Yannick Engelhardt,SC Freiburg,Defensive midfield,25,-1.0,-0.67,0.33,31.8,16.8,3 of 3,-0.55
+Enzo Ebosse,Udinese,Centre back,27,-1.29,-0.67,0.62,18.7,16.8,1 of 2,-0.881
+Jeremy Toljan,Levante UD,Full back,32,-0.98,-0.67,0.3,33.1,16.7,2 of 3,-1.317
+Philipp Treu,SC Freiburg,Winger,26,-0.93,-0.68,0.25,35.9,16.6,3 of 3,-1.064
+Nilson Angulo,Sunderland,Winger,23,-1.27,-0.68,0.59,19.7,16.6,2 of 2,-1.065
+Rafik Messali,Toulouse,Winger,23,-1.06,-0.68,0.38,29.1,16.6,2 of 2,-1.065
+Lucas Torró,Osasuna,Defensive midfield,32,-0.85,-0.68,0.18,40.0,16.6,2 of 3,-0.557
+Manuel Sánchez,Levante UD,Full back,26,-1.3,-0.68,0.62,18.7,16.6,3 of 3,-1.321
+Takumi Minamino,AS Monaco,Winger,31,-1.01,-0.68,0.33,32.1,16.4,2 of 3,-1.069
+Josha Vagnoman,VfB Stuttgart,Full back,26,-0.64,-0.68,-0.04,52.4,16.4,2 of 3,-1.326
+Kingsley Ehizibue,Genoa,Winger,31,-1.04,-0.68,0.36,30.3,16.4,2 of 3,-1.071
+Ryan Giles,Hull City,Winger,26,-1.52,-0.68,0.84,11.4,16.3,2 of 2,-1.072
+Nesta Elphege,Parma,Striker,25,-1.4,-0.69,0.71,15.4,16.3,2 of 2,-0.997
+Lorenz Assignon,VfB Stuttgart,Winger,26,-1.16,-0.69,0.48,24.7,16.2,2 of 3,-1.075
+Rocco Reitz,RB Leipzig,Central midfield,24,-0.85,-0.69,0.16,40.8,16.2,2 of 3,-0.763
+Jeffrey Gouweleeuw,FC Augsburg,Centre back,35,-0.51,-0.69,-0.18,60.1,16.1,2 of 3,-0.899
+Ansgar Knauff,Eintracht Frankfurt,Winger,24,-0.5,-0.69,-0.19,60.6,16.1,2 of 3,-1.078
+Ander Guevara,Deportivo Alavés,Central midfield,29,-1.17,-0.69,0.48,24.5,16.1,2 of 3,-0.767
+Abner Vinícius,Olympique Lyonnais,Full back,26,-0.87,-0.69,0.17,40.2,16.0,2 of 3,-1.336
+Lucas Höler,SC Freiburg,Striker,32,-0.89,-0.69,0.2,38.7,16.0,2 of 3,-1.005
+Naouirou Ahamada,AJ Auxerre,Central midfield,24,-1.3,-0.7,0.6,19.3,15.9,2 of 2,-0.771
+Oier Zarraga,Udinese,Central midfield,27,-1.29,-0.7,0.59,19.7,15.8,2 of 3,-0.773
+Lamine Sy,AJ Auxerre,Full back,24,-1.44,-0.7,0.74,14.4,15.8,2 of 2,-1.342
+Ryan Sessegnon,Fulham,Full back,26,-0.66,-0.7,-0.04,52.4,15.8,2 of 3,-1.343
+Jordan Torunarigha,Hamburger SV,Centre back,29,-0.99,-0.7,0.29,33.8,15.8,1 of 2,-0.91
+Merlin Röhl,Everton,Winger,24,-1.29,-0.7,0.59,20.1,15.7,3 of 3,-1.089
+Ibrahim Sulemana,Sassuolo,Defensive midfield,23,-0.97,-0.7,0.27,35.0,15.7,2 of 3,-0.582
+Javier Rueda,Celta Vigo,Full back,24,-1.06,-0.7,0.36,30.3,15.7,2 of 2,-1.346
+Adrià Pedrosa,Rayo Vallecano,Full back,28,-0.91,-0.7,0.21,38.1,15.7,2 of 3,-1.346
+Ngal'ayel Mukau,LOSC Lille,Defensive midfield,22,-1.24,-0.71,0.53,22.4,15.5,3 of 3,-0.588
+Remy Labeau Lascary,AJ Auxerre,Winger,23,-1.17,-0.71,0.46,25.7,15.4,2 of 2,-1.1
+Tete Morente,Elche,Winger,30,-0.77,-0.71,0.06,46.8,15.3,1 of 3,-1.101
+Łukasz Poręba,SV 07 Elversberg,Central midfield,26,-0.79,-0.72,0.07,46.0,15.2,2 of 2,-0.793
+Javier Guerra,Valencia,Central midfield,23,-1.06,-0.72,0.34,31.5,15.2,3 of 3,-0.793
+Aljoscha Kemlein,1. FC Union Berlin,Defensive midfield,22,-1.67,-0.72,0.95,8.6,15.2,2 of 3,-0.598
+Leonardo Spinazzola,SSC Napoli,Winger,33,-0.8,-0.72,0.08,45.3,15.1,1 of 3,-1.107
+Shuto Machino,Borussia M'gladbach,Striker,27,-0.92,-0.72,0.2,38.9,15.0,2 of 3,-1.034
+Konrad Laimer,FC Bayern München,Full back,29,0.07,-0.72,-0.79,87.1,15.0,1 of 3,-1.366
+Robin Fellhauer,FC Augsburg,Winger,28,-1.15,-0.73,0.42,27.2,14.8,2 of 3,-1.118
+Lennart Karl,FC Bayern München,Attacking midfield,18,-0.92,-0.73,0.18,39.5,14.7,1 of 2,-0.684
+Fali Candé,Sassuolo,Centre back,28,-1.33,-0.73,0.6,19.4,14.7,2 of 3,-0.941
+Pontus Almqvist,Parma,Winger,27,-1.52,-0.74,0.78,13.0,14.6,2 of 3,-1.123
+Randal Kolo Muani,Juventus,Striker,28,-1.14,-0.74,0.4,28.3,14.6,1 of 3,-1.047
+Luca Marianucci,SSC Napoli,Centre back,22,-1.23,-0.74,0.49,24.0,14.5,2 of 3,-0.948
+Cameron Archer,AJ Auxerre,Striker,25,-1.41,-0.74,0.68,16.7,14.5,3 of 3,-1.051
+Derrick Köhn,1. FC Union Berlin,Winger,27,-1.24,-0.74,0.5,23.7,14.4,2 of 3,-1.13
+Terem Moffi,Hamburger SV,Striker,27,-1.52,-0.74,0.77,13.4,14.3,2 of 3,-1.056
+Nicolò Bertola,Udinese,Centre back,23,-1.31,-0.74,0.57,20.7,14.3,3 of 3,-0.954
+Yassin Belkhdim,Angers,Winger,24,-1.25,-0.75,0.5,23.5,14.2,3 of 3,-1.134
+Aihen Muñoz,Real Sociedad,Full back,29,-0.71,-0.75,-0.03,51.9,14.2,1 of 3,-1.39
+Milutin Osmajić,Genoa,Striker,27,-1.25,-0.75,0.5,23.8,14.2,1 of 2,-1.059
+Alexis Vossah,Toulouse,Central midfield,18,-1.89,-0.75,1.14,5.1,14.2,2 of 2,-0.823
+Arthur,SV Werder Bremen,Winger,23,-1.25,-0.75,0.51,23.4,14.2,3 of 3,-1.136
+Oliver Burke,1. FC Union Berlin,Striker,29,-1.01,-0.75,0.26,35.3,14.2,2 of 3,-1.06
+Jacen Russell Rowe,Toulouse,Striker,24,-1.2,-0.75,0.45,26.0,14.1,2 of 2,-1.061
+Carlos Romero,Villarreal,Full back,25,-0.41,-0.75,-0.34,68.7,14.1,1 of 3,-1.393
+Nathan Patterson,Torino,Full back,25,-1.2,-0.75,0.44,26.2,14.0,2 of 3,-1.396
+Zé Pedro,Cagliari,Centre back,29,-1.84,-0.75,1.09,5.9,14.0,1 of 2,-0.962
+Fredrik Oppegård,AJ Auxerre,Full back,24,-1.77,-0.75,1.02,7.2,14.0,2 of 2,-1.397
+Andrea Pinamonti,Lazio,Striker,27,-0.86,-0.76,0.1,44.3,13.9,1 of 3,-1.067
+Christian Mawissa,AS Monaco,Centre back,21,-0.81,-0.76,0.06,46.8,13.9,3 of 3,-0.965
+Andrej Ilić,1. FC Union Berlin,Striker,26,-1.23,-0.76,0.47,25.2,13.7,2 of 3,-1.075
+Théo Le Bris,Lorient,Winger,24,-1.11,-0.77,0.34,31.1,13.5,3 of 3,-1.158
+Adil Aouchiche,FC Schalke 04,Attacking midfield,24,-1.32,-0.77,0.55,21.4,13.4,2 of 2,-0.724
+Lukas Ullrich,Borussia M'gladbach,Full back,22,-1.64,-0.77,0.87,10.7,13.3,3 of 3,-1.418
+Giovane,SSC Napoli,Striker,23,-0.76,-0.78,-0.02,51.0,13.3,2 of 3,-1.089
+Jacques Ekomié,Angers,Full back,23,-1.44,-0.78,0.66,17.3,13.2,3 of 3,-1.422
+Gianluca Mancini,AS Roma,Centre back,30,-0.59,-0.78,-0.19,60.6,13.1,1 of 3,-0.991
+Igor Zubeldia,Real Sociedad,Centre back,29,-0.94,-0.79,0.15,41.7,12.9,1 of 3,-0.999
+Linton Maina,1. FC Köln,Winger,27,-0.74,-0.79,-0.06,53.1,12.8,1 of 3,-1.18
+Daniele Ghilardi,AS Roma,Centre back,23,-1.14,-0.79,0.35,30.7,12.8,1 of 3,-1.002
+Tom Alexander Rothe,1. FC Union Berlin,Winger,22,-1.58,-0.79,0.79,13.0,12.8,3 of 3,-1.181
+Dayann Methalie,Sunderland,Winger,20,-1.77,-0.79,0.98,8.1,12.7,2 of 3,-1.182
+Jay DaSilva,Coventry City,Full back,28,-0.78,-0.8,-0.01,50.8,12.7,1 of 2,-1.44
+Davide Frattesi,Lazio,Central midfield,27,-1.49,-0.8,0.69,16.0,12.7,1 of 3,-0.872
+Eren Dinkçi,SV Werder Bremen,Winger,25,-1.58,-0.8,0.78,13.0,12.6,3 of 3,-1.188
+András Schäfer,1. FC Union Berlin,Central midfield,27,-1.38,-0.8,0.58,20.3,12.5,2 of 3,-0.877
+Luka Lochoshvili,1. FC Köln,Centre back,28,-0.14,-0.8,-0.67,83.1,12.4,1 of 3,-1.014
+Paul Nebel,1. FSV Mainz 05,Attacking midfield,24,-1.35,-0.81,0.54,21.8,12.4,3 of 3,-0.759
+Emersonn,Ipswich Town,Striker,22,-1.45,-0.81,0.64,17.9,12.4,2 of 2,-1.119
+Willem Geubbels,Lecce,Striker,25,-1.59,-0.81,0.78,13.3,12.3,2 of 2,-1.122
+Marcos Senesi,Tottenham Hotspur,Centre back,29,0.12,-0.81,-0.93,90.9,12.3,1 of 3,-1.02
+Niels Nkounkou,OGC Nice,Full back,26,-0.96,-0.81,0.15,41.5,12.2,2 of 3,-1.455
+Aiyegun Tosin,Lorient,Winger,28,-1.18,-0.81,0.37,29.7,12.2,2 of 3,-1.2
+Lucas Buades,Le Mans,Winger,28,-0.81,-0.82,-0.01,50.6,12.1,1 of 2,-1.205
+Nadir Zortea,Bologna,Winger,27,-1.25,-0.82,0.43,27.1,11.9,2 of 3,-1.21
+Alessandro Marcandalli,Genoa,Centre back,24,-1.55,-0.82,0.72,15.0,11.9,2 of 3,-1.033
+Phillipp Mwene,1. FSV Mainz 05,Winger,32,-1.05,-0.82,0.22,37.6,11.9,2 of 3,-1.212
+Romano Floriani Mussolini,Lazio,Winger,23,-1.34,-0.83,0.51,23.3,11.8,1 of 2,-1.215
+Ulisses Garcia,Olympique de Marseille,Full back,30,-0.56,-0.83,-0.27,65.1,11.8,1 of 3,-1.471
+Orri Óskarsson,Real Sociedad,Striker,22,-0.86,-0.83,0.04,48.0,11.8,1 of 3,-1.14
+Jae-sung Lee,1. FSV Mainz 05,Attacking midfield,34,-1.0,-0.83,0.16,40.9,11.6,2 of 3,-0.787
+Panos Katseris,Lorient,Winger,25,-0.52,-0.84,-0.32,67.5,11.5,2 of 3,-1.224
+Lukas Petkov,SV 07 Elversberg,Attacking midfield,26,-0.89,-0.84,0.05,47.0,11.5,2 of 2,-0.789
+Unai Gómez,Udinese,Attacking midfield,23,-1.3,-0.84,0.46,25.6,11.4,3 of 3,-0.792
+Konan N'Dri,Lecce,Winger,26,-1.78,-0.84,0.94,8.8,11.4,2 of 2,-1.228
+Jesper Karlström,Udinese,Defensive midfield,31,-1.25,-0.84,0.41,28.0,11.3,2 of 3,-0.723
+Nikola Štulić,Lecce,Striker,25,-1.45,-0.85,0.6,19.3,11.3,3 of 3,-1.157
+Ilyas Ansah,Hull City,Winger,22,-1.63,-0.85,0.79,13.0,11.2,3 of 3,-1.235
+Jens Odgaard,Bologna,Attacking midfield,27,-1.15,-0.85,0.29,33.6,11.1,2 of 3,-0.805
+Tim Lemperle,TSG Hoffenheim,Striker,24,-1.28,-0.86,0.42,27.2,10.9,2 of 3,-1.171
+Sacha Boey,FC Bayern München,Full back,26,-0.52,-0.86,-0.34,68.5,10.8,2 of 3,-1.505
+Alessandro Deiola,Cagliari,Central midfield,31,-1.07,-0.86,0.21,38.4,10.8,2 of 3,-0.938
+Roger Brugué,Levante UD,Winger,30,-1.19,-0.86,0.33,32.0,10.8,2 of 3,-1.251
+Abdel Abqar,Getafe,Centre back,27,-1.3,-0.87,0.43,26.7,10.7,2 of 3,-1.078
+Albert Grønbæk,Hamburger SV,Central midfield,25,-0.98,-0.87,0.11,43.8,10.6,2 of 3,-0.946
+Louis Mafouta,Le Mans,Striker,32,-0.7,-0.87,-0.17,59.9,10.6,1 of 2,-1.183
+Carney Chukwuemeka,Borussia Dortmund,Attacking midfield,23,-1.6,-0.87,0.72,15.0,10.5,2 of 3,-0.826
+Mama Baldé,Stade Brestois,Winger,31,-0.58,-0.88,-0.29,66.4,10.5,2 of 3,-1.264
+Zakaria El Ouahdi,Hamburger SV,Full back,24,-1.82,-0.88,0.93,9.1,10.2,2 of 2,-1.528
+William Osula,Newcastle United,Striker,23,-0.63,-0.89,-0.26,64.3,10.1,2 of 3,-1.2
+Frank Onyeka,Coventry City,Central midfield,28,-0.91,-0.89,0.02,49.0,10.1,2 of 3,-0.964
+Zakaria Aboukhlal,Torino,Winger,26,-1.6,-0.89,0.71,15.5,10.1,3 of 3,-1.277
+Leandro Cabrera,Espanyol,Centre back,35,-1.05,-0.89,0.16,41.0,10.1,2 of 3,-1.099
+Davinchi,Getafe,Full back,19,-2.95,-0.89,2.06,0.2,10.1,2 of 2,-1.534
+Þórir Jóhann Helgason,Venezia,Attacking midfield,26,-1.25,-0.89,0.36,30.3,10.1,3 of 3,-0.843
+Adam Smith,Bournemouth,Full back,35,-0.9,-0.9,0.0,50.1,9.8,1 of 3,-1.545
+Ange-Yoan Bonny,Inter,Striker,23,-0.79,-0.9,-0.12,56.5,9.8,2 of 3,-1.214
+Felix Bacher,Olympique Lyonnais,Centre back,26,-1.39,-0.91,0.48,24.5,9.6,1 of 2,-1.12
+Marco Brescianini,Fiorentina,Central midfield,26,-1.59,-0.91,0.68,16.5,9.5,3 of 3,-0.988
+Konstantinos Koulierakis,AS Roma,Centre back,23,-0.98,-0.92,0.07,46.2,9.5,2 of 3,-1.125
+Timo Becker,FC Schalke 04,Centre back,29,-1.67,-0.92,0.75,14.0,9.4,2 of 3,-1.126
+Louis Mouton,Angers,Attacking midfield,24,-1.43,-0.93,0.51,23.4,9.2,3 of 3,-0.879
+Yasin Ayari,Brighton & Hove Albion,Defensive midfield,23,-0.78,-0.93,-0.15,58.7,9.0,2 of 3,-0.814
+Christoph Baumgartner,RB Leipzig,Attacking midfield,27,-0.84,-0.94,-0.1,55.7,8.9,1 of 3,-0.893
+Buba Sangaré,Elche,Centre back,19,-1.86,-0.94,0.92,9.5,8.8,1 of 2,-1.153
+Ransford Yeboah Königsdörffer,1. FSV Mainz 05,Striker,25,-1.33,-0.94,0.38,29.2,8.8,3 of 3,-1.256
+Mamadou Coulibaly,AS Monaco,Defensive midfield,22,-1.37,-0.95,0.42,27.5,8.7,3 of 3,-0.828
+Santiago Pierotti,Lecce,Winger,25,-1.63,-0.95,0.68,16.6,8.7,3 of 3,-1.337
+Fodé Doucouré,Le Havre,Winger,25,-1.0,-0.95,0.05,47.1,8.7,2 of 2,-1.338
+Luca Koleosho,Paris FC,Winger,22,-1.26,-0.95,0.31,32.7,8.7,2 of 3,-1.338
+Antonio Vergara,SSC Napoli,Attacking midfield,23,-1.45,-0.95,0.49,23.9,8.6,1 of 2,-0.906
+Martin Adeline,Hamburger SV,Winger,23,-1.71,-0.95,0.75,14.1,8.6,2 of 2,-1.342
+Lucas Tousart,Stade Brestois,Defensive midfield,29,-1.19,-0.96,0.22,37.4,8.3,1 of 3,-0.844
+Youssef Maleh,Lecce,Central midfield,28,-1.65,-0.97,0.68,16.5,8.2,2 of 3,-1.045
+Urko González,Espanyol,Defensive midfield,25,-1.39,-0.98,0.41,27.9,8.0,3 of 3,-0.862
+Thomas Jørgensen,Toulouse,Central midfield,21,-1.88,-0.98,0.9,9.9,7.9,2 of 2,-1.058
+Randy Nteka,Rayo Vallecano,Striker,29,-1.38,-0.99,0.39,28.6,7.8,2 of 3,-1.299
+Umar Sadiq,Valencia,Striker,29,-1.48,-0.99,0.49,24.0,7.8,2 of 3,-1.301
+Tim Skarke,1. FC Union Berlin,Winger,30,-1.99,-1.0,1.0,7.7,7.7,2 of 3,-1.383
+Alessio Zerbin,Frosinone,Winger,27,-1.33,-1.0,0.33,31.9,7.5,2 of 3,-1.392
+Sidiki Cherif,Coventry City,Striker,20,-1.56,-1.01,0.55,21.3,7.4,3 of 3,-1.32
+Tani Oluwaseyi,Villarreal,Striker,26,-1.63,-1.01,0.62,18.6,7.4,1 of 2,-1.32
+Joel Schmied,1. FC Köln,Centre back,28,-1.44,-1.02,0.42,27.4,7.2,1 of 3,-1.228
+David Mokwa,SV 07 Elversberg,Winger,22,-1.62,-1.02,0.6,19.5,7.1,2 of 2,-1.41
+Iñigo Arguibide,Osasuna,Full back,21,-2.59,-1.02,1.57,1.2,7.1,2 of 2,-1.667
+Danilho Doekhi,Lazio,Centre back,28,-1.36,-1.03,0.33,31.6,7.1,1 of 3,-1.235
+Danny da Costa,1. FSV Mainz 05,Centre back,33,-1.26,-1.03,0.23,37.2,7.0,1 of 3,-1.238
+Fran Pérez,Rayo Vallecano,Winger,24,-1.37,-1.04,0.33,31.9,6.8,3 of 3,-1.429
+Rayan Philippe,SC Paderborn 07,Winger,26,-1.48,-1.05,0.43,27.0,6.6,3 of 3,-1.437
+David Møller Wolfe,Hamburger SV,Full back,24,-1.53,-1.05,0.48,24.7,6.6,2 of 2,-1.697
+Silvan Widmer,1. FSV Mainz 05,Winger,33,-1.42,-1.06,0.36,30.1,6.5,2 of 3,-1.444
+Grady Diangana,Elche,Attacking midfield,28,-1.48,-1.06,0.42,27.6,6.4,0 of 2,-1.012
+Woo-Yeong Jeong,1. FC Union Berlin,Attacking midfield,27,-1.86,-1.06,0.8,12.6,6.4,2 of 3,-1.012
+Nicolás Capaldo,Hamburger SV,Centre back,28,-1.73,-1.07,0.66,17.3,6.2,2 of 3,-1.283
+Marvin Pieringer,SC Paderborn 07,Striker,27,-1.36,-1.07,0.29,33.9,6.2,2 of 3,-1.386
+Tochukwu Nnadi,Olympique de Marseille,Defensive midfield,23,-1.12,-1.08,0.04,47.4,6.1,1 of 2,-0.959
+Matteo Prati,Real Racing Club,Defensive midfield,22,-1.32,-1.08,0.24,36.5,6.1,2 of 3,-0.96
+Lasse Günther,SV 07 Elversberg,Full back,23,-1.48,-1.09,0.39,28.8,5.9,2 of 2,-1.735
+Zeno Van Den Bosch,1. FC Union Berlin,Centre back,23,-2.46,-1.1,1.36,2.5,5.7,2 of 2,-1.31
+Janik Haberer,1. FC Union Berlin,Central midfield,32,-1.41,-1.11,0.3,33.1,5.6,2 of 3,-1.181
+Alemão,Rayo Vallecano,Striker,28,-1.67,-1.12,0.56,21.2,5.5,1 of 2,-1.428
+Dominik Kohr,1. FSV Mainz 05,Centre back,32,-0.84,-1.12,-0.28,65.5,5.4,2 of 3,-1.328
+Michael Folorunsho,Monza,Central midfield,28,-1.61,-1.13,0.48,24.4,5.3,2 of 3,-1.202
+Mariano Díaz,Deportivo Alavés,Striker,33,-1.72,-1.13,0.58,20.1,5.2,1 of 2,-1.445
+James Abankwah,Udinese,Centre back,22,-2.4,-1.14,1.26,3.5,5.1,2 of 2,-1.348
+Patrick Osterhage,SC Freiburg,Defensive midfield,26,-1.51,-1.15,0.36,30.3,5.0,3 of 3,-1.029
+Pablo Marín,Real Sociedad,Attacking midfield,23,-1.33,-1.15,0.18,40.0,4.9,2 of 3,-1.106
+Mario Götze,Eintracht Frankfurt,Attacking midfield,34,-1.28,-1.16,0.12,43.2,4.8,1 of 3,-1.111
+Mario Martín,Getafe,Defensive midfield,22,-2.73,-1.16,1.57,1.2,4.8,3 of 3,-1.04
+Kaïl Boudache,Olympique Lyonnais,Striker,20,-2.55,-1.22,1.33,2.8,4.0,1 of 2,-1.536
+Bakery Jatta,Hamburger SV,Winger,28,-1.95,-1.24,0.71,15.5,3.8,1 of 2,-1.624
+Djibril Sidibé,Le Mans,Centre back,34,-1.43,-1.25,0.19,39.5,3.7,2 of 3,-1.456
+Sebastian Sebulonsen,1. FC Köln,Winger,26,-1.86,-1.26,0.6,19.5,3.5,3 of 3,-1.648
+Willy Kambwala,Como,Centre back,22,-1.62,-1.28,0.34,31.5,3.3,2 of 3,-1.492
+Marcus Pedersen,Torino,Winger,26,-2.27,-1.29,0.98,8.0,3.2,3 of 3,-1.678
+Joel Schingtienne,Venezia,Centre back,24,-1.95,-1.3,0.64,17.8,3.1,3 of 3,-1.513
+Patson Daka,Hamburger SV,Striker,28,-2.0,-1.34,0.66,17.2,2.7,2 of 3,-1.652
+Junior Adamu,FC Schalke 04,Striker,25,-2.25,-1.35,0.9,9.9,2.7,3 of 3,-1.661
+Omri Gandelman,Lecce,Attacking midfield,26,-2.6,-1.42,1.18,4.6,2.1,2 of 2,-1.376
+Sebastián Boselli,Getafe,Centre back,23,-3.63,-1.56,2.07,0.2,1.3,2 of 2,-1.769
+Rani Khedira,1. FC Union Berlin,Defensive midfield,32,-2.49,-1.65,0.83,11.6,0.9,2 of 3,-1.531

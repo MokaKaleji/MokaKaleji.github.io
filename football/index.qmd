@@ -151,9 +151,9 @@ The reason is that our results are very far from what our money buys, and such a
 
 That we do better than until now has a chance of 99%. To stay up is harder, and 85% also means that in one of six or seven cases we go down. I tested the same rule on 64 past league seasons: of the 97 teams with a chance between 10% and 20%, 15% really ended in the last three.
 
-### The January moves
+### My January prediction for United
 
-I wrote down the level I expect from 1,445 players at each of 92 clubs. These are five I would look at for United.
+I wrote down the level I expect from 1,445 players at each of 92 clubs, and the United part is public from today. If we sign one of these five, this is what I expect from him:
 
 | Player | Now at | Rules kept | Last two years | Expected at United | Chance to be above average |
 |:--|:--|--:|--:|--:|--:|
@@ -163,9 +163,11 @@ I wrote down the level I expect from 1,445 players at each of 92 clubs. These ar
 | Aleix García | Leverkusen | 1 of 3 | +2.25 | +1.54 | 99% |
 | Maximilian Mittelstädt | Stuttgart | 0 of 3 | +2.44 | +1.40 | 98% |
 
-The rules say who will fall, and the expected level says where he lands. Tiago Gabriel and Juan Miranda keep all three rules, and Gabriel would be my first call. Mittelstädt breaks all three and I expect him to fall a lot, but he starts so high that he would still be far above average. The model has no idea if their clubs want to sell, and knowing us we will sign somebody else anyway.
+The rules say who will fall, and the expected level says where he lands. Tiago Gabriel and Juan Miranda keep all three rules, and Gabriel would be my first call. Mittelstädt breaks all three and I expect him to fall a lot, but he starts so high that he would still be far above average. My usual error is 0.70, and the model has no idea if their clubs want to sell.
 
-In May I will publish the file and check every January move between two clubs of the five big leagues, for players with 8 or more matches. The rules of the bet are fixed:
+Knowing us, we will sign somebody else anyway. So the other 1,420 players are also online, and you can type a name in the [dashboard](dashboard.html#january) or take the [whole list](january_united.csv). It has players from the five big leagues with 10 or more matches in the last two years, and no goalkeepers.
+
+In May I will publish the rest of the file and check every January move between two clubs of the five big leagues, for players with 8 or more matches. The rules of the bet are fixed:
 
 1. The main bet: my error is smaller than the error of simply trusting the player's form.
 2. Expected and real change go together, with a correlation above 0.20.
@@ -186,7 +188,7 @@ The January moves:
 
 [d16e5a28cbe874108bd0e6dcdfab1e284bf6d07ddac88ddeaa2bbed3e6ec7d72]{.code}
 
-The January file holds the raw score. In the table I show it minus the average of the role, so zero is an average player. The rules of the bet use only changes, so this step does not touch them.
+The January file holds the raw score. Here I show it minus the average of the role, so zero is an average player. The United list has both, so in May you can compare it with the locked file. The rules of the bet use only changes, so this step does not touch them.
 
 ## What this cannot tell you {#limits}
 
@@ -204,6 +206,6 @@ This page is the short version. The [full PDF](United_full_study.pdf) has the sa
 
 Transfermarkt data from the transfermarkt-datasets project (dcaribou), match statistics from Sofascore, shots from Understat through worldfootballR, and wages from Villa and Lozano (2026, Annals of Operations Research).
 
-The idea and the choices behind the formulas are mine, and I ran the code. Claude helped me write the code, checked them, and polished and produced the writing. The mistakes are mine, so if you find one, please [tell me](mailto:mo.kaleji@postgrad.manchester.ac.uk) before May.
+The idea and the choices behind the formulas are mine, and I ran the code. Claude helped me write the code, and polished and produced the writing. All the errors are mine. If you find one, please [tell me](mailto:mo.kaleji@postgrad.manchester.ac.uk) before May.
 
 :::
