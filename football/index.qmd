@@ -25,6 +25,7 @@ format:
 .study .pn { color: #C4161C; margin-right: .35em; }
 .study h2 { font-size: 1.45rem; font-weight: 700; margin-top: 2.6rem; }
 .study h3 { font-size: 1.05rem; font-weight: 600; color: #161616; margin-top: 1.7rem; }
+.study h3.big { font-size: 1.45rem; font-weight: 700; margin-top: 2.6rem; border-top: 1.5px solid #161616; padding-top: .7rem; }
 .study .fig, .four, .rules { font-family: "PT Sans Narrow", "Arial Narrow", sans-serif; font-kerning: none; color: #161616; line-height: 1.32; }
 .study .fig { margin: 1.9rem 0; border-top: 1.5px solid #161616; padding-top: .5rem; }
 .study .fig p { margin: 0; line-height: 1.32; }
@@ -134,6 +135,26 @@ This is how it looks player by player:
 ```
 
 Age, a big fee, a new league or a coach who leaves explain almost nothing. I am also not saying that we are the worst club of all, Atlético's signings fell nearly as much.
+
+### Did United learn? {.big}
+
+The mistakes above were already in the past data. A club that learns should make them less over the years. So I put our 30 signings in order of time and made three groups of ten.
+
+```{=html}
+<div class="four"><div><b>Rules kept</b><strong>57%</strong><span>of my signing rules at United, against 69% at the 15 other big clubs in the same years</span></div><div><b>Since 2021</b><strong>18 of 20</strong><span>of our signings got worse. At the other big clubs it is half</span></div></div>
+```
+
+```{=html}
+<div class="two"><figure class="fig "><p class="ft">Signing rules kept</p><picture><source media="(max-width: 576px)" srcset="figures/learn_kept_phone.svg"><img src="figures/learn_kept.svg" alt="2016 to 2020: United 57%, others 72%, 2021 to 2023: United 47%, others 68%, 2024 to 2026: United 67%, others 69%"></picture><p class="fc">Red is United, black the 15 other big clubs.</p></figure><figure class="fig "><p class="ft">Signings who got worse</p><picture><source media="(max-width: 576px)" srcset="figures/learn_worse_phone.svg"><img src="figures/learn_worse.svg" alt="2016 to 2020: United 50%, others 39%, 2021 to 2023: United 100%, others 49%, 2024 to 2026: United 80%, others 50%"></picture><p class="fc">Ten United signings in each row.</p></figure></div>
+```
+
+If we had chosen like the other big clubs, 30 signings would keep so few rules about once in 100 tries. The first two groups show no learning at all, and the second is even worse than the first. Since 2024 we choose about like the others, but eight of ten still got worse. Ten signings are few, so I wait before I call it learning.
+
+I see this as an institutional factor, and it sits behind the other reasons. Less of the ball and buying at the best moment are what went wrong. This is why it went wrong again and again. So I don't add it to the 100%, because I would count it twice.
+
+The other clubs are not better students. They kept 72% of the rules until 2020 and 68% after, and clubs whose signings got worse did not keep more rules two years later. It looks like a habit: clubs that broke the rules early also broke them later (a correlation of 0.31 over 85 clubs). Ours just started from a worse place.
+
+And the data team? United [announced](https://www.manutd.com/en/news/detail/manchester-united-appoints-first-director-of-data-science-8-october-2021) their first director of data science in October 2021, and he [started](https://trainingground.guru/manchester-united-appoint-sansoni-as-new-director-of-data/) in March 2022. 13 of the 30 signings came before him. I also only see what the club decided. If somebody warned them and nobody listened, my data don't know.
 
 ## [4]{.pn} My predictions {#predictions}
 
