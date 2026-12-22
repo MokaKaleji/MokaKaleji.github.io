@@ -1,5 +1,11 @@
 project:
   type: website
+  resources:
+    - football/dashboard.html
+    - football/United_full_study.pdf
+    - football/cover.png
+    - football/figures/*.svg
+    - football/fonts/*
 
 website:
   search: false

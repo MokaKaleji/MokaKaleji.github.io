@@ -44,4 +44,14 @@ Machine learning forecasts of key macroeconomic series before and during COVID-1
 PCA, factor analysis and clustering to find latent structure and city typologies in housing data.
 :::
 
+## For fun
+
+::: {.project}
+[[Is it the coach or the signings? Why Manchester United failed](football/index.qmd)]{.title}
+
+[Christmas break, 2026]{.meta}
+
+What a coach is worth when the money is equal, three rules for a signing, and two locked predictions, from 25,981 football matches.
+:::
+
 :::

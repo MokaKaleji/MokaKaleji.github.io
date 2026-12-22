@@ -1,0 +1,209 @@
+---
+title: "Is it the coach or the signings? Why Manchester United failed"
+pagetitle: "Is it the coach or the signings? Why Manchester United failed"
+description: "A Christmas break project for my favourite club: what a coach is worth, three rules for a signing, why United failed, and two locked predictions."
+author-meta: "Moka Kaleji"
+format:
+  html:
+    include-in-header:
+      - text: |
+          <meta property="og:title" content="Is it the coach or the signings? Why Manchester United failed">
+          <meta property="og:description" content="A Christmas break project for my favourite club: what a coach is worth, three rules for a signing, why United failed, and two locked predictions.">
+          <meta property="og:image" content="https://mokakaleji.github.io/football/cover.png">
+          <meta property="og:url" content="https://mokakaleji.github.io/football/">
+---
+
+```{=html}
+<style>
+@font-face { font-family: "PT Sans Narrow"; font-weight: 400; src: url(fonts/text.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "PT Sans Narrow"; font-weight: 700; src: url(fonts/bold.woff2) format("woff2"); font-display: swap; }
+@font-face { font-family: "PT Serif"; font-weight: 700; src: url(fonts/title.woff2) format("woff2"); font-display: swap; }
+.study h1 { font-size: 1.9rem; line-height: 1.2; margin: 1.5rem 0 .4rem; }
+.study .meta { font-family: Inter, system-ui, sans-serif; font-size: .78rem; color: #5A5F6B; }
+.study .go { font-family: Inter, system-ui, sans-serif; font-size: .85rem; margin: 1rem 0 1.6rem; }
+.study .go a { display: inline-block; margin-right: 1rem; }
+.study .pn { color: #C4161C; margin-right: .35em; }
+.study h2 { font-size: 1.45rem; font-weight: 700; margin-top: 2.6rem; }
+.study h3 { font-size: 1.05rem; font-weight: 600; color: #161616; margin-top: 1.7rem; }
+.study .fig, .four, .rules { font-family: "PT Sans Narrow", "Arial Narrow", sans-serif; font-kerning: none; color: #161616; line-height: 1.32; }
+.study .fig { margin: 1.9rem 0; border-top: 1.5px solid #161616; padding-top: .5rem; }
+.study .fig p { margin: 0; line-height: 1.32; }
+.study .fig .ft { font-weight: 700; font-size: 1.2rem; margin-bottom: .7rem; }
+.study .fig .fc { color: #5c5c5c; font-size: .98rem; margin-top: .55rem; }
+.study .fig img { display: block; width: 100%; height: auto; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; margin: 1.9rem 0; } .study .two .fig { margin: 0; }
+.four { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 28px; margin: 1.9rem 0; }
+.four > * { border-top: 1.5px solid #161616; border-bottom: 0; padding-top: .4rem; color: inherit; text-decoration: none; font-size: 1.05rem; }
+.study .four a, .study .four a:hover { border-bottom: 0; color: inherit; background: none; }
+.four b, .four span { display: block; } .four b { font-size: 1.15rem; } .four span { color: #5c5c5c; }
+.four strong { display: block; font-size: 2.5rem; line-height: 1.1; color: #C4161C; }
+.rules { margin: 1.9rem 0; border-bottom: 1.5px solid #161616; }
+.rules .hd, .rules .row { display: grid; grid-template-columns: 2.4rem 1fr 6rem 6rem; gap: 0 .8rem; margin: 0; }
+.rules .hd { color: #5c5c5c; font-size: .98rem; text-align: right; line-height: 1.15; padding-bottom: .4rem; align-items: end; }
+.rules .row { border-top: 1.5px solid #161616; padding: .55rem 0 .7rem; }
+.rules .row > strong { font-family: "PT Serif", Georgia, serif; font-size: 2.3rem; line-height: 1; color: #C4161C; }
+.rules b { display: block; font-size: 1.2rem; line-height: 1.2; } .rules span { color: #5c5c5c; font-size: 1.02rem; }
+.rules em { font-style: normal; font-weight: 700; font-size: 2.2rem; line-height: 1.1; text-align: right; } .rules .x { color: #C4161C; } .rules small { display: none; }
+.study table td { white-space: nowrap; }
+.study table { font-family: "PT Sans Narrow", "Arial Narrow", sans-serif; font-size: 1.05rem; margin: 1.2rem 0; }
+.study .code { display: block; font-family: ui-monospace, Menlo, monospace; font-size: .72rem; overflow-wrap: anywhere; border-top: 1px solid #161616; border-bottom: 1px solid #161616; padding: .5rem 0; }
+@media (max-width: 576px) { .two, .four { grid-template-columns: 1fr; } .rules .hd { display: none; } .rules .row { grid-template-columns: 2.2rem 1fr 1fr; } .rules .row > div { grid-column: 2 / 4; } .rules em { text-align: left; font-size: 1.9rem; grid-column: 2; } .rules em.x { grid-column: 3; } .rules small { display: block; font-size: .95rem; font-weight: 400; color: #5c5c5c; } .study table { font-size: .98rem; } .study table td:first-child { white-space: normal; } .study table th, .study table td { padding: .45rem .25rem; } .study table th:nth-child(4), .study table td:nth-child(4), .study table col:nth-child(4) { display: none; } .study table col { width: auto !important; } }
+</style>
+```
+
+::: {.bio .study}
+
+# Is it the coach or the signings? Why Manchester United failed {.unnumbered .unlisted}
+
+[Moka Kaleji, 22 December 2026. A hobby project for my favourite club.]{.meta}
+
+[[The full study with all formulas (PDF)](United_full_study.pdf) [All the numbers (dashboard)](dashboard.html)]{.go}
+
+I spent the first week of my Christmas break on a question that every Manchester United fan has: is it the coach, or the players we buy?
+
+It is only a hobby, for my favourite club. But I study econometrics, so I know how easy it is to find a nice story in data that is only luck. I tried to break every result here, and I kept the ones that survived.
+
+It took around a week, because every answer needed another one first. I had to start from the coaches, then go to the signings, and then to United and why it went wrong. At the end there are two predictions, so you can also laugh at me in May.
+
+```{=html}
+<div class="four"><a href="#coaches"><b>1. Coaches</b><strong>19%</strong><span>of what is left between big clubs with the same money goes with the coach and his fit</span></a><a href="#rules"><b>2. Signing rules</b><strong>35% or 84%</strong><span>of signings got worse, with all three of my rules kept or with none</span></a><a href="#why"><b>3. Why United failed</b><strong>16 of 16</strong><span>signings who came from a team with more of the ball than ours got worse</span></a><a href="#predictions"><b>4. My predictions</b><strong>85%</strong><span>is the chance that United stay up, from the last place</span></a></div>
+```
+
+## [1]{.pn} Coaches {#coaches}
+
+Rich teams win more, and rich teams also hire the famous coaches, so just looking at the results tells you nothing.
+
+The way out is that coaches change clubs. I used every league match of the five big leagues since 2012, 25,981 of them, and valued each squad before the coach worked with it. Then I followed all 714 coaches, also when they changed clubs. What moves with the coach is his, and what stays behind belongs to the club or its money.
+
+```{=html}
+<figure class="fig "><p class="ft">All five leagues: what goes with the differences between teams</p><picture><source media="(max-width: 576px)" srcset="figures/all_clubs_phone.svg"><img src="figures/all_clubs.svg" alt="Money 60%, Luck 15%, One-off season (form, injuries) 13%, Coach and club fit 4%, Club 4%, Coach himself 3%"></picture><p class="fc">Shares of the variation in goal difference between club seasons, 25,981 matches, 2012/13 to 20 December 2026.</p></figure>
+```
+
+In all five leagues together the coach looks small. But this is not the question a big club has, because its rivals are rich as well. So I held the money equal and looked at what is left.
+
+```{=html}
+<div class="two"><figure class="fig "><p class="ft">Big clubs, same money</p><picture><source media="(max-width: 576px)" srcset="figures/same_money_phone.svg"><img src="figures/same_money.svg" alt="Luck 38%, That one season 32%, The coach and his fit 19%, The club itself 11%"></picture><p class="fc">What the rest goes with in one season, 16 big clubs.</p></figure><figure class="fig "><p class="ft">If the same coach stays</p><picture><source media="(max-width: 576px)" srcset="figures/coach_years_phone.svg"><img src="figures/coach_years.svg" alt="1 season 21%, 2 seasons 32%, 3 seasons 39%, 5 seasons 46%"></picture><p class="fc">Coach and fit, in % of what is left.</p></figure></div>
+```
+
+Between big clubs with the same money, the coach and his fit with the club go with **19%** of what is left (90% range 14% to 24%). That is about 4.6 points a season for a typical step up or down. Luck and that one season are still bigger, so one bad season says little about a coach. A coach needs time to show in the results. By the sizes in my model, if the same coach stays for five seasons, his part grows to 46%.
+
+Now look at us. United had 12 coaches since summer 2012, also counting the ones for a few games. City had 4 and Liverpool 3.
+
+```{=html}
+<figure class="fig "><p class="ft">The coaches of United, points a season</p><picture><source media="(max-width: 576px)" srcset="figures/united_coaches_phone.svg"><img src="figures/united_coaches.svg" alt="Sir Alex Ferguson +2.5 (−4.1 to +9.2), José Mourinho +2.0 (−3.6 to +7.5), Ole Gunnar Solskjær +1.8 (−3.8 to +7.4), Michael Carrick +1.6 (−5.0 to +8.1), David Moyes −0.2 (−6.4 to +6.0), Louis van Gaal −0.4 (−6.6 to +5.7), Mauricio Pochettino −0.5 (−7.2 to +6.2), Ralf Rangnick −1.3 (−8.0 to +5.4), Erik ten Hag −2.2 (−8.2 to +3.7), Rúben Amorim −2.8 (−9.0 to +3.4)"></picture><p class="fc">The coach himself plus his fit with United, against an average coach with the same money. The lines are 90% ranges. I show those with 24 or more games since 2012, and Pochettino with 6.</p></figure>
+```
+
+All the lines cross zero. None of our coaches was clearly better or worse than an average coach with the same money, so we changed him again and again and the results stayed. I hope this comforts all the coaches we fired.
+
+What a coach does take with him is his style, and the ball more than anything else (a correlation of 0.31 between one club and the next, against 0.01 for the results). Keep this in mind, because the ball comes back in part 3.
+
+## [2]{.pn} Signing rules {#rules}
+
+For the players I did not use ratings or team results. I counted only what a player does himself: tackles, duels, passes, chances, dribbles, shots and mistakes, against others in his role. Then I compared his first two years at a new club with the two years before.
+
+From 2,101 moves between clubs of the five big leagues, without United, I get three rules. A club can check all of them before the player signs.
+
+```{=html}
+<div class="rules"><p class="hd"><span></span><span></span><span>got worse, rule kept</span><span>got worse, rule broken</span></p><div class="row"><strong>1</strong><div><b>Give him at least as much of the ball as at his old club</b><span>By the last season of both teams, so a club knows it before he signs. United kept it 14 of 30 times, the 15 other big clubs 68% of the time.</span></div><em><small>kept </small>40%</em><em class="x"><small>broken </small>62%</em></div><div class="row"><strong>2</strong><div><b>Don’t pay for one great season</b><span>His last season is less than 0.5 above his three years before. United kept it 15 of 22 times, the 15 other big clubs 73% of the time.</span></div><em><small>kept </small>52%</em><em class="x"><small>broken </small>60%</em></div><div class="row"><strong>3</strong><div><b>Buy him at 26 or younger</b><span>Older players gain less and lose more from year to year. United kept it 17 of 30 times, the 15 other big clubs 67% of the time.</span></div><em><small>kept </small>46%</em><em class="x"><small>broken </small>59%</em></div></div>
+```
+
+```{=html}
+<figure class="fig "><p class="ft">How many signings got worse, by the rules kept</p><picture><source media="(max-width: 576px)" srcset="figures/rule_steps_phone.svg"><img src="figures/rule_steps.svg" alt="0 rules kept 84% of 79, 1 rules kept 65% of 623, 2 rules kept 50% of 922, 3 rules kept 35% of 477"></picture><p class="fc">Moves between clubs of the five big leagues since 2016, without United. Worse means that he did less on the pitch in his first two years than in the two years before.</p></figure>
+```
+
+The order is the same until 2020 and from 2021, and also at the 15 other big clubs alone. I found the rules on these same moves, so January is the clean test.
+
+The rules say who will get worse. They don't say who is good, so a club still needs scouts.
+
+## [3]{.pn} Why United failed {#why}
+
+We did have good scouts. 27 of the 30 players we signed from these leagues since 2016 were above average before they came. Still, 23 of the 30 got worse. At 15 other big clubs it was 246 of 550, which is 45%. If I draw 30 signings at random, I get a gap this big about once in 1,000 tries.
+
+```{=html}
+<figure class="fig "><p class="ft">Why our signings fell more than those of other big clubs</p><picture><source media="(max-width: 576px)" srcset="figures/why_phone.svg"><img src="figures/why.svg" alt="Less of the ball 50%, bought at their best 20%, not explained and mostly attackers 26%, other 4%"></picture><p class="fc">The difference is 0.50, where 1 is the usual distance between two players. All reasons are measured together, with effects learned from the other 15 clubs only.</p></figure>
+```
+
+```{=html}
+<div class="four"><div><b>The ball</b><span>16 of our 30 signings came from a team with more of the ball than ours, and all 16 got worse. All 7 who got better came from a team with less of it. We broke rule 1 with half of our signings, the other big clubs with a third.</span></div><div><b>The moment</b><span>We buy players at their best moment. Ours arrived at +1.05, those of the other clubs at +0.60. From there the way is mostly down.</span></div><div><b>The attackers</b><span>This part I cannot explain well. Our strikers get about half a shot less per match from a pass of a teammate, and that is only a hint.</span></div><div><b>The coach</b><span>In 10 seasons the coach who started the season never had a better record than the median of the league. And a new coach brings a new style, and with it changes how much of the ball a new player gets.</span></div></div>
+```
+
+This is how it looks player by player:
+
+```{=html}
+<figure class="fig "><p class="ft">What 30 signings did before and at United</p><picture><source media="(max-width: 576px)" srcset="figures/signings_phone.svg"><img src="figures/signings.svg" alt="Zlatan Ibrahimović −2.61, Henrikh Mkhitaryan −1.75, Manuel Ugarte −1.32, Jadon Sancho −1.30, Joshua Zirkzee −1.30, Cristiano Ronaldo −1.05, Alexis Sánchez −1.03, Matthijs de Ligt −1.01, Mason Mount −1.00, Casemiro −0.99, Rasmus Højlund −0.86, Bryan Mbeumo −0.66, Noussair Mazraoui −0.64, Wout Weghorst −0.60, Jonny Evans −0.58, Edinson Cavani −0.49, Romelu Lukaku −0.45, Sofyan Amrabat −0.44, Christian Eriksen −0.38, Matheus Cunha −0.17, Raphaël Varane −0.16, Youri Tielemans −0.06, Leny Yoro −0.01, Nemanja Matić +0.29, Benjamin Sesko +0.32, Aaron Wan-Bissaka +0.36, Harry Maguire +0.67, Patrick Dorgu +0.95, Paul Pogba +1.21, Eric Bailly +1.24"></picture><p class="fc">Hollow dot: the two years before. Full dot: his first two years at United, or until now, red if he got worse. Own actions against the average player of the role in the five big leagues, where +1 is better than about 84 of 100.</p></figure>
+```
+
+Age, a big fee, a new league or a coach who leaves explain almost nothing. I am also not saying that we are the worst club of all, Atlético's signings fell nearly as much.
+
+## [4]{.pn} My predictions {#predictions}
+
+It is easy to explain the past, so I also want to be wrong in public. I locked both predictions on 22 December 2026, and I will check them in May 2027.
+
+### United will not go down
+
+We are last, with 11 points from 16 matches. In the past, 74% of the teams with so few points at this moment (0.8 a match or less) ended in the last three. I still give us **85%** to stay up.
+
+```{=html}
+<figure class="fig "><p class="ft">Points at the end of the season, the eight lowest</p><picture><source media="(max-width: 576px)" srcset="figures/table_phone.svg"><img src="figures/table.svg" alt="Everton 47 points, 4%, Nottingham Forest 47 points, 4%, Manchester United 42 points, 15%, Sunderland 37 points, 34%, Crystal Palace 37 points, 38%, Fulham 36 points, 42%, Coventry City 31 points, 79%, Ipswich Town 30 points, 81%"></picture><p class="fc">The dot is what I expect, the line a 90% range, and on the right the chance to end in the last three. The rest of the season played 20,000 times.</p></figure>
+```
+
+The reason is that our results are very far from what our money buys, and such a distance comes back towards the average. I found 40 teams that were about as far below their money at Christmas, and 36 of them took more points per match in the rest of the season. I expect 1.40 points a match from here, against 0.69 until now, and about 42 points at the end.
+
+That we do better than until now has a chance of 99%. To stay up is harder, and 85% also means that in one of six or seven cases we go down. I tested the same rule on 64 past league seasons: of the 97 teams with a chance between 10% and 20%, 15% really ended in the last three.
+
+### The January moves
+
+I wrote down the level I expect from 1,445 players at each of 92 clubs. These are five I would look at for United.
+
+| Player | Now at | Rules kept | Last two years | Expected at United | Chance to be above average |
+|:--|:--|--:|--:|--:|--:|
+| Tiago Gabriel | Lecce | 3 of 3 | +0.22 | +1.09 | 94% |
+| Juan Miranda | Bologna | 3 of 3 | +0.86 | +0.81 | 88% |
+| Sven Botman | Newcastle | 2 of 3 | +1.26 | +0.98 | 92% |
+| Aleix García | Leverkusen | 1 of 3 | +2.25 | +1.54 | 99% |
+| Maximilian Mittelstädt | Stuttgart | 0 of 3 | +2.44 | +1.40 | 98% |
+
+The rules say who will fall, and the expected level says where he lands. Tiago Gabriel and Juan Miranda keep all three rules, and Gabriel would be my first call. Mittelstädt breaks all three and I expect him to fall a lot, but he starts so high that he would still be far above average. The model has no idea if their clubs want to sell, and knowing us we will sign somebody else anyway.
+
+In May I will publish the file and check every January move between two clubs of the five big leagues, for players with 8 or more matches. The rules of the bet are fixed:
+
+1. The main bet: my error is smaller than the error of simply trusting the player's form.
+2. Expected and real change go together, with a correlation above 0.20.
+3. Of the drops of 0.3 or more that I expect, at least 55% happen.
+4. Of the rises of 0.3 or more that I expect, at most 45% turn into a fall.
+
+In the last seven winters the model would have won the main bet five times. If it loses this time, I will write it here.
+
+### The two fingerprints
+
+If one number in a locked file changes, its fingerprint (SHA-256) changes too.
+
+United and the Premier League table:
+
+[07de7a66aee5c20a65e1c61669914ee4aad85fc1a430f265bbdface35fb61bed]{.code}
+
+The January moves:
+
+[d16e5a28cbe874108bd0e6dcdfab1e284bf6d07ddac88ddeaa2bbed3e6ec7d72]{.code}
+
+The January file holds the raw score. In the table I show it minus the average of the role, so zero is an average player. The rules of the bet use only changes, so this step does not touch them.
+
+## What this cannot tell you {#limits}
+
+These are reasons that go with the results. I have no experiment, so I cannot prove that they cause them.
+
+The weights of the actions are my own judgment. They did better than the alternatives in most tests, but with weights from PCA the gap of our signings is smaller, 0.28 against 0.50. Next to signings who arrived equally good it is 0.36, and less certain.
+
+Players who came from other leagues, like Antony, Onana or Lisandro Martínez, are not in the 30, because I cannot follow them match by match before United.
+
+## The full study {#full}
+
+This page is the short version. The [full PDF](United_full_study.pdf) has the same story, and then every formula, every table and the weak points at the end. If you want to play with the numbers, with 223 coaches and 139 clubs, they are in the [dashboard](dashboard.html).
+
+## Data and credits {#credits}
+
+Transfermarkt data from the transfermarkt-datasets project (dcaribou), match statistics from Sofascore, shots from Understat through worldfootballR, and wages from Villa and Lozano (2026, Annals of Operations Research).
+
+The idea and the choices behind the formulas are mine, and I ran the code. Claude helped me write the code, checked them, and polished and produced the writing. The mistakes are mine, so if you find one, please [tell me](mailto:mo.kaleji@postgrad.manchester.ac.uk) before May.
+
+:::
