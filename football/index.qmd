@@ -206,6 +206,6 @@ This page is the short version. The [full PDF](United_full_study.pdf) has the sa
 
 Transfermarkt data from the transfermarkt-datasets project (dcaribou), match statistics from Sofascore, shots from Understat through worldfootballR, and wages from Villa and Lozano (2026, Annals of Operations Research).
 
-The idea and the choices behind the formulas are mine, and I ran the code. Claude helped me write the code, and polished and produced the writing. All the errors are mine. If you find one, please [tell me](mailto:mo.kaleji@postgrad.manchester.ac.uk) before May.
+Claude helped me write the code, and polished and produced the writing. All the errors are mine. If you find one, please [tell me](mailto:mo.kaleji@postgrad.manchester.ac.uk) before May.
 
 :::
